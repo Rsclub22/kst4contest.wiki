@@ -1,5 +1,7 @@
 # Changelog
 
+> 🇬🇧 [English version](../en/Changelog) | 🇩🇪 Du liest gerade die deutsche Version
+
 Versionsverlauf von KST4Contest / PraktiKST.
 
 ---

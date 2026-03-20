@@ -1,5 +1,7 @@
 # Installation
 
+> 🇬🇧 [English version](../en/Installation) | 🇩🇪 Du liest gerade die deutsche Version
+
 ## Voraussetzungen
 
 ### Java

@@ -1,5 +1,7 @@
 # Log-Synchronisation
 
+> 🇬🇧 [English version](../en/Log-Sync) | 🇩🇪 Du liest gerade die deutsche Version
+
 KST4Contest markiert gearbeitete Stationen automatisch in der Chat-Benutzerliste. Dafür gibt es zwei grundlegende Methoden:
 
 ---

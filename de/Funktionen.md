@@ -1,5 +1,7 @@
 # Funktionen
 
+> 🇬🇧 [English version](../en/Features) | 🇩🇪 Du liest gerade die deutsche Version
+
 Übersicht aller Hauptfunktionen von KST4Contest.
 
 ---

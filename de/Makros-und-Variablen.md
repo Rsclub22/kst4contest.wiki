@@ -1,5 +1,7 @@
 # Makros und Variablen
 
+> 🇬🇧 [English version](../en/Macros-and-Variables) | 🇩🇪 Du liest gerade die deutsche Version
+
 KST4Contest bietet ein flexibles System aus Text-Snippets, Shortcuts und eingebauten Variablen, die den Chat-Workflow im Contest erheblich beschleunigen.
 
 ---

@@ -1,5 +1,7 @@
 # Integrierter DX-Cluster-Server
 
+> 🇬🇧 [English version](../en/DX-Cluster-Server) | 🇩🇪 Du liest gerade die deutsche Version
+
 Ab **Version 1.23** enthält KST4Contest einen integrierten DX-Cluster-Server. Dieser sendet Spots direkt an das Logprogramm, wenn eine Richtungs-Warnung ausgelöst wird.
 
 *(Idee von OM0AAO, Viliam Petrik – danke!)*

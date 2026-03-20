@@ -1,5 +1,7 @@
 # Benutzeroberfläche
 
+> 🇬🇧 [English version](../en/User-Interface) | 🇩🇪 Du liest gerade die deutsche Version
+
 ## Verbinden mit dem Chat
 
 1. Im Einstellungsfenster eine **Chat-Kategorie** auswählen (z. B. 144 MHz VHF, 432 MHz UHF, …).
