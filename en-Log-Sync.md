@@ -1,6 +1,6 @@
 # Log Synchronisation
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/Log-Synchronisation)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-Log-Synchronisation)
 
 KST4Contest automatically marks worked stations in the chat user list. Two basic methods are available:
 

@@ -1,6 +1,6 @@
 # Konfiguration
 
-> 🇬🇧 [English version](../en/Configuration) | 🇩🇪 Du liest gerade die deutsche Version
+> 🇬🇧 [English version](en-Configuration) | 🇩🇪 Du liest gerade die deutsche Version
 
 Nach dem ersten Start öffnet sich das **Einstellungsfenster** – dieses ist der zentrale Ausgangspunkt für alle Konfigurationen. Es empfiehlt sich, das Einstellungsfenster während des Betriebs geöffnet zu lassen (z. B. um den Beacon schnell ein- und auszuschalten).
 
@@ -32,7 +32,7 @@ Maximale Entfernung (in km), für die Richtungs-Warnungen ausgelöst werden soll
 
 ## Log-Sync-Einstellungen
 
-Zwei Methoden stehen zur Verfügung, um gearbeitete Stationen automatisch zu markieren. Details: [Log-Synchronisation](Log-Synchronisation).
+Zwei Methoden stehen zur Verfügung, um gearbeitete Stationen automatisch zu markieren. Details: [Log-Synchronisation](de-Log-Synchronisation).
 
 ### Universal File Based Callsign Interpreter (Simplelogfile)
 
@@ -57,7 +57,7 @@ Empfängt die aktuelle Frequenz des Transceivers vom Logprogramm via UDP. Ermög
 
 ## AirScout-Einstellungen
 
-Konfiguration der Schnittstelle zu AirScout für die Flugzeug-Scatter-Erkennung. Details: [AirScout-Integration](AirScout-Integration).
+Konfiguration der Schnittstelle zu AirScout für die Flugzeug-Scatter-Erkennung. Details: [AirScout-Integration](de-AirScout-Integration).
 
 ---
 

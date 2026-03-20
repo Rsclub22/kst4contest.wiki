@@ -1,6 +1,6 @@
 # User Interface
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/Benutzeroberflaeche)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-Benutzeroberflaeche)
 
 ## Connecting to the Chat
 

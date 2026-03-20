@@ -1,6 +1,6 @@
 # Benutzeroberfläche
 
-> 🇬🇧 [English version](../en/User-Interface) | 🇩🇪 Du liest gerade die deutsche Version
+> 🇬🇧 [English version](en-User-Interface) | 🇩🇪 Du liest gerade die deutsche Version
 
 ## Verbinden mit dem Chat
 

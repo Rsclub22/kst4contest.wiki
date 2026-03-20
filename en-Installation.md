@@ -1,6 +1,6 @@
 # Installation
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/Installation)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-Installation)
 
 ## Prerequisites
 

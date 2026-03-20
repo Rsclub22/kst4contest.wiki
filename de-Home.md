@@ -1,6 +1,6 @@
 # KST4Contest – Wiki
 
-> 🇬🇧 [English version](../en/Home) | 🇩🇪 Du liest gerade die deutsche Version
+> 🇬🇧 [English version](en-Home) | 🇩🇪 Du liest gerade die deutsche Version
 
 **KST4Contest** (auch bekannt als *PraktiKST*) ist ein Java-basierter Chat-Client für den [ON4KST-Chat](http://www.on4kst.info/chat/), der speziell für den Contest-Betrieb auf den VHF/UHF/SHF-Bändern (144 MHz und aufwärts) entwickelt wurde.
 
@@ -12,15 +12,15 @@ Entwickelt von **DO5AMF (Marc Fröhlich)**, Operator bei DM5M.
 
 | Seite | Inhalt |
 |---|---|
-| [Installation](Installation) | Download, Java-Voraussetzungen, Update |
-| [Konfiguration](Konfiguration) | Alle Einstellungen im Detail |
-| [Log-Synchronisation](Log-Synchronisation) | UCXLog, N1MM+, QARTest, DXLog.net, WinTest |
-| [AirScout-Integration](AirScout-Integration) | Flugzeug-Scatter-Erkennung |
-| [DX-Cluster-Server](DX-Cluster-Server) | Integrierter DX-Cluster für das Log-Programm |
-| [Funktionen](Funktionen) | Alle Features im Überblick |
-| [Makros und Variablen](Makros-und-Variablen) | Text-Snippets, Shortcuts, Variablen |
-| [Benutzeroberfläche](Benutzeroberflaeche) | UI-Erklärung und Bedienung |
-| [Changelog](Changelog) | Versionsgeschichte |
+| [Installation](de-Installation) | Download, Java-Voraussetzungen, Update |
+| [Konfiguration](de-Konfiguration) | Alle Einstellungen im Detail |
+| [Log-Synchronisation](de-Log-Synchronisation) | UCXLog, N1MM+, QARTest, DXLog.net, WinTest |
+| [AirScout-Integration](de-AirScout-Integration) | Flugzeug-Scatter-Erkennung |
+| [DX-Cluster-Server](de-DX-Cluster-Server) | Integrierter DX-Cluster für das Log-Programm |
+| [Funktionen](de-Funktionen) | Alle Features im Überblick |
+| [Makros und Variablen](de-Makros-und-Variablen) | Text-Snippets, Shortcuts, Variablen |
+| [Benutzeroberfläche](de-Benutzeroberflaeche) | UI-Erklärung und Bedienung |
+| [Changelog](de-Changelog) | Versionsgeschichte |
 
 ---
 

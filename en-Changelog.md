@@ -1,6 +1,6 @@
 # Changelog
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/Changelog)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-Changelog)
 
 Version history of KST4Contest / PraktiKST.
 

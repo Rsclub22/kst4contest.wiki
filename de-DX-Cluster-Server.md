@@ -1,6 +1,6 @@
 # Integrierter DX-Cluster-Server
 
-> 🇬🇧 [English version](../en/DX-Cluster-Server) | 🇩🇪 Du liest gerade die deutsche Version
+> 🇬🇧 [English version](en-DX-Cluster-Server) | 🇩🇪 Du liest gerade die deutsche Version
 
 Ab **Version 1.23** enthält KST4Contest einen integrierten DX-Cluster-Server. Dieser sendet Spots direkt an das Logprogramm, wenn eine Richtungs-Warnung ausgelöst wird.
 
@@ -64,7 +64,7 @@ Das Logprogramm kann den Spot dann in der Bandkarte anzeigen und den TRX per Mau
 Wenn KST4Contest auf einem separaten Computer läuft (nicht auf dem Log-Computer):
 
 - Host im Logprogramm: IP des KST4Contest-Computers (nicht `127.0.0.1`)
-- Entspricht der Konfiguration der QSO-UDP-Broadcast-Pakete (siehe [Log-Synchronisation](Log-Synchronisation))
+- Entspricht der Konfiguration der QSO-UDP-Broadcast-Pakete (siehe [Log-Synchronisation](de-Log-Synchronisation))
 
 ---
 

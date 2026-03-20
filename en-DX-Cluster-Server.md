@@ -1,6 +1,6 @@
 # Built-in DX Cluster Server
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/DX-Cluster-Server)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-DX-Cluster-Server)
 
 From **version 1.23**, KST4Contest includes a built-in DX cluster server. It sends spots directly to the logging software whenever a direction warning is triggered.
 
@@ -64,7 +64,7 @@ The logging software can then display the spot in the band map and tune the TRX 
 If KST4Contest runs on a separate computer (not the logging computer):
 
 - Host in the logging software: IP of the KST4Contest computer (not `127.0.0.1`)
-- Same configuration as for the QSO UDP broadcast packets (see [Log Synchronisation](Log-Sync))
+- Same configuration as for the QSO UDP broadcast packets (see [Log Synchronisation](en-Log-Sync))
 
 ---
 

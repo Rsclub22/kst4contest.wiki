@@ -1,6 +1,6 @@
 # KST4Contest – Wiki
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/Home)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-Home)
 
 **KST4Contest** (also known as *PraktiKST*) is a Java-based chat client for the [ON4KST Chat](http://www.on4kst.info/chat/), specifically designed for contest operation on the VHF/UHF/SHF bands (144 MHz and above).
 
@@ -12,15 +12,15 @@ Developed by **DO5AMF (Marc Fröhlich)**, operator at DM5M.
 
 | Page | Contents |
 |---|---|
-| [Installation](Installation) | Download, Java requirements, updates |
-| [Configuration](Configuration) | All settings in detail |
-| [Log Synchronisation](Log-Sync) | UCXLog, N1MM+, QARTest, DXLog.net, WinTest |
-| [AirScout Integration](AirScout-Integration) | Aircraft scatter detection |
-| [DX Cluster Server](DX-Cluster-Server) | Built-in DX cluster for your logging software |
-| [Features](Features) | All features at a glance |
-| [Macros and Variables](Macros-and-Variables) | Text snippets, shortcuts, variables |
-| [User Interface](User-Interface) | UI explained and how to operate it |
-| [Changelog](Changelog) | Version history |
+| [Installation](en-Installation) | Download, Java requirements, updates |
+| [Configuration](en-Configuration) | All settings in detail |
+| [Log Synchronisation](en-Log-Sync) | UCXLog, N1MM+, QARTest, DXLog.net, WinTest |
+| [AirScout Integration](en-AirScout-Integration) | Aircraft scatter detection |
+| [DX Cluster Server](en-DX-Cluster-Server) | Built-in DX cluster for your logging software |
+| [Features](en-Features) | All features at a glance |
+| [Macros and Variables](en-Macros-and-Variables) | Text snippets, shortcuts, variables |
+| [User Interface](en-User-Interface) | UI explained and how to operate it |
+| [Changelog](en-Changelog) | Version history |
 
 ---
 

@@ -1,6 +1,6 @@
 # Configuration
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/Konfiguration)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-Konfiguration)
 
 After the first start, the **settings window** opens – this is the central starting point for all configuration. It is recommended to keep the settings window open during operation (e.g. to quickly toggle the beacon on and off).
 
@@ -32,7 +32,7 @@ Maximum distance (in km) for which direction warnings should be triggered. A rea
 
 ## Log Sync Settings
 
-Two methods are available for automatically marking worked stations. Details: [Log Synchronisation](Log-Sync).
+Two methods are available for automatically marking worked stations. Details: [Log Synchronisation](en-Log-Sync).
 
 ### Universal File Based Callsign Interpreter (Simplelogfile)
 
@@ -57,7 +57,7 @@ Receives the current transceiver frequency from the logging software via UDP. Ma
 
 ## AirScout Settings
 
-Configuration of the interface to AirScout for aircraft scatter detection. Details: [AirScout Integration](AirScout-Integration).
+Configuration of the interface to AirScout for aircraft scatter detection. Details: [AirScout Integration](en-AirScout-Integration).
 
 ---
 

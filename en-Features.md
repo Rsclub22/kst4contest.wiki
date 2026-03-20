@@ -1,6 +1,6 @@
 # Features
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/Funktionen)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-Funktionen)
 
 Overview of all main features of KST4Contest.
 
@@ -34,7 +34,7 @@ The calculation does not include topographic path calculations – this is a del
 
 ## Sked Direction Spots (Built-in DX Cluster)
 
-From **v1.23**: Direction warnings are forwarded as DX cluster spots to the logging software when a QRG is known. Details: [DX Cluster Server](DX-Cluster-Server).
+From **v1.23**: Direction warnings are forwarded as DX cluster spots to the logging software when a QRG is known. Details: [DX Cluster Server](en-DX-Cluster-Server).
 
 ---
 
@@ -50,7 +50,7 @@ Recognised formats: `144.205`, `432.088`, `.205` (with configured band assumptio
 
 ## Worked Marking
 
-Worked stations are visually marked in the user list – per band. Based on [Log Synchronisation](Log-Sync) via UDP or Simplelogfile.
+Worked stations are visually marked in the user list – per band. Based on [Log Synchronisation](en-Log-Sync) via UDP or Simplelogfile.
 
 Reset the database before each contest: [Configuration – Worked Station Database Settings](Configuration#worked-station-database-settings).
 

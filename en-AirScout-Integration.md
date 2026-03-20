@@ -1,6 +1,6 @@
 # AirScout Integration
 
-> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](../de/AirScout-Integration)
+> 🇬🇧 You are reading the English version | 🇩🇪 [Deutsche Version](de-AirScout-Integration)
 
 AirScout (by DL2ALF) is a program for detecting aircraft for aircraft scatter operation. KST4Contest is tightly integrated with AirScout and shows reflectable aircraft directly in the user list.
 

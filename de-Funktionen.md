@@ -1,6 +1,6 @@
 # Funktionen
 
-> 🇬🇧 [English version](../en/Features) | 🇩🇪 Du liest gerade die deutsche Version
+> 🇬🇧 [English version](en-Features) | 🇩🇪 Du liest gerade die deutsche Version
 
 Übersicht aller Hauptfunktionen von KST4Contest.
 
@@ -34,7 +34,7 @@ Die Berechnung berücksichtigt keine topografischen Wegberechnungen – das ist 
 
 ## Sked-Richtungs-Spots (Integrierter DX-Cluster)
 
-Ab **v1.23**: Richtungs-Warnungen werden als DX-Cluster-Spots an das Logprogramm weitergeleitet, wenn eine QRG bekannt ist. Details: [DX-Cluster-Server](DX-Cluster-Server).
+Ab **v1.23**: Richtungs-Warnungen werden als DX-Cluster-Spots an das Logprogramm weitergeleitet, wenn eine QRG bekannt ist. Details: [DX-Cluster-Server](de-DX-Cluster-Server).
 
 ---
 
@@ -50,7 +50,7 @@ Erkannte Formate: `144.205`, `432.088`, `.205` (mit konfigurierter Bandannahme),
 
 ## Worked-Markierung
 
-Gearbeitete Stationen werden in der Benutzerliste visuell markiert – pro Band. Grundlage ist die [Log-Synchronisation](Log-Synchronisation) via UDP oder Simplelogfile.
+Gearbeitete Stationen werden in der Benutzerliste visuell markiert – pro Band. Grundlage ist die [Log-Synchronisation](de-Log-Synchronisation) via UDP oder Simplelogfile.
 
 Vor jedem Contest die Datenbank zurücksetzen: [Konfiguration – Worked Station Database Settings](Konfiguration#worked-station-database-settings).
 
