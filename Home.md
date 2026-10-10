@@ -6,10 +6,10 @@ KST4Contest ist ein Desktop-Client für den [ON4KST-Chat](https://www.on4kst.org
 
 Developed by / Entwickelt von:
 
-- **DO5AMF (Marc Fröhlich)**, operator at / Operator bei **DM5M**
-- **DN9APW (Philipp Wagner)**, developer since / Entwickler seit Mai 2025
+*   **DO5AMF (Marc Fröhlich)**, operator at / Operator bei **DM5M**
+*   **DN9APW (Philipp Wagner)**, developer since / Entwickler seit Mai 2025
 
----
+***
 
 ## Language / Sprache
 
@@ -17,29 +17,29 @@ Developed by / Entwickelt von:
 |---|---|
 | [Deutsches Handbuch](de-Home) | [English manual](en-Home) |
 
-Both versions follow the same structure and describe the same application state.  
+Both versions follow the same structure and describe the same application state.\
 Beide Sprachfassungen verwenden dieselbe Struktur und beschreiben denselben Programmstand.
 
----
+***
 
 ## Start here / Hier beginnen
 
-- [Download Stable, Beta or Nightly / Stable, Beta oder Nightly herunterladen](https://kst4contest.hamradioonline.de/download/)
-- [Online manual / Online-Handbuch](https://kst4contest.hamradioonline.de/manual/)
-- [Installation](de-Installation) / [Installation](en-Installation)
-- [Configuration](en-Configuration) / [Konfiguration](de-Konfiguration)
+*   [Download Stable, Beta or Nightly / Stable, Beta oder Nightly herunterladen](https://kst4contest.hamradioonline.de/download/)
+*   [Online manual / Online-Handbuch](https://kst4contest.hamradioonline.de/manual/)
+*   [Installation](de-Installation) / [Installation](en-Installation)
+*   [Configuration](en-Configuration) / [Konfiguration](de-Konfiguration)
 
 The Stable version is the normal choice for contest operation. Beta and Nightly builds are intended for testing particular changes and may contain functions which have not yet been released as Stable.
 
 Für den normalen Contestbetrieb ist die Stable-Version vorgesehen. Beta- und Nightly-Builds dienen dem gezielten Test neuer Änderungen und können Funktionen enthalten, die noch nicht als Stable veröffentlicht wurden.
 
----
+***
 
 ## Project links / Projektlinks
 
-- [Project website / Projektwebseite](https://kst4contest.hamradioonline.de/)
-- [Downloads](https://kst4contest.hamradioonline.de/download/)
-- [Source code / Quellcode](https://github.com/praktimarc/kst4contest)
-- [GitHub Releases](https://github.com/praktimarc/kst4contest/releases)
-- [Bug reports and feature requests / Fehler und Funktionswünsche](https://github.com/praktimarc/kst4contest/issues)
-- [Development roadmap / Entwicklungsstand](https://kst4contest.hamradioonline.de/roadmap/)
+*   [Project website / Projektwebseite](https://kst4contest.hamradioonline.de/)
+*   [Downloads](https://kst4contest.hamradioonline.de/download/)
+*   [Source code / Quellcode](https://github.com/praktimarc/kst4contest)
+*   [GitHub Releases](https://github.com/praktimarc/kst4contest/releases)
+*   [Bug reports and feature requests / Fehler und Funktionswünsche](https://github.com/praktimarc/kst4contest/issues)
+*   [Development roadmap / Entwicklungsstand](https://kst4contest.hamradioonline.de/roadmap/)

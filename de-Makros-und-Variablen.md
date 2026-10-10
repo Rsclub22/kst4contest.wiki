@@ -6,7 +6,7 @@ KST4Contest unterscheidet zwischen Shortcut-Schaltflächen, Text-Snippets und Va
 
 Der eingefügte Text bleibt im Sendfeld sichtbar und kann vor dem Senden geprüft oder geändert werden.
 
----
+***
 
 ## Überblick
 
@@ -32,7 +32,7 @@ pse call me at MYQRGSHORT
 
 verwendet dagegen die QRG, die beim Anklicken des Shortcuts aktuell in KST4Contest hinterlegt ist.
 
----
+***
 
 ## Shortcut-Schaltflächen
 
@@ -66,7 +66,7 @@ wird hervorgehoben. Beim Anklicken wird `MYQRG` aufgelöst und der daraus entste
 
 Die Reihenfolge der Einträge in den Einstellungen bestimmt die Reihenfolge der Schaltflächen im Hauptfenster. Bearbeitung, Sortierung und Speicherung sind unter [Konfiguration – Shortcut Settings](de-Konfiguration#shortcut-settings-schnellzugriff-schaltflächen) beschrieben.
 
----
+***
 
 ## Text-Snippets
 
@@ -74,10 +74,10 @@ Snippets werden unter **Preferences → Snippet Settings** konfiguriert. Sie sin
 
 Snippets können aufgerufen werden:
 
-- per Rechtsklick auf eine Station in der Benutzerliste,
-- per Rechtsklick auf eine öffentliche Nachricht,
-- per Rechtsklick auf eine Privatnachricht oder
-- mit `Ctrl+1` bis `Ctrl+0` für die ersten zehn Einträge der Snippet-Liste.
+*   per Rechtsklick auf eine Station in der Benutzerliste,
+*   per Rechtsklick auf eine öffentliche Nachricht,
+*   per Rechtsklick auf eine Privatnachricht oder
+*   mit `Ctrl+1` bis `Ctrl+0` für die ersten zehn Einträge der Snippet-Liste.
 
 ### Verwendung über das Kontextmenü
 
@@ -105,8 +105,8 @@ Ist keine Station ausgewählt oder existiert für die gedrückte Tastenkombinati
 
 Der vorbereitete Text wird nicht automatisch versendet:
 
-- `Enter` oder **TX** sendet die Nachricht.
-- `Esc` leert das Sendfeld.
+*   `Enter` oder **TX** sendet die Nachricht.
+*   `Esc` leert das Sendfeld.
 
 ### Zuordnung der Tastenkombinationen
 
@@ -126,7 +126,7 @@ KST4Contest legt keine verbindliche Liste von Standard-Snippets fest. Welche Tex
 
 Bearbeitung, Sortierung und Speicherung sind unter [Konfiguration – Snippet Settings](de-Konfiguration#snippet-settings-text-snippets) beschrieben.
 
----
+***
 
 ## Variablen
 
@@ -134,16 +134,16 @@ Variablen sind reservierte Platzhalter innerhalb eines Nachrichtentextes. Sie m�
 
 Variablen können verwendet werden in:
 
-- Shortcuts,
-- Snippets,
-- Beacon-Texten und
-- direkt eingegebenen oder eingefügten Nachrichtentexten.
+*   Shortcuts,
+*   Snippets,
+*   Beacon-Texten und
+*   direkt eingegebenen oder eingefügten Nachrichtentexten.
 
 Bei einem Shortcut oder Snippet werden die Variablen bereits beim Einfügen in das Sendfeld aufgelöst. Direkt in das Sendfeld geschriebene oder eingefügte Variablen werden unmittelbar vor der Übernahme in die Sendewarteschlange aufgelöst.
 
 Stationsbezogene Variablen verwenden immer die aktuell ausgewählte Station. KST4Contest leitet diese Station nicht aus einem von Hand in den Nachrichtentext geschriebenen `/cq`-Empfänger ab.
 
----
+***
 
 ## Globale Variablen
 
@@ -215,7 +215,7 @@ ant 135 deg
 
 Die Richtung wird nicht in Himmelsrichtungen wie `north`, `north-east` oder `south-west` umgewandelt.
 
----
+***
 
 ## Variablen für die ausgewählte Station
 
@@ -277,19 +277,19 @@ Ist keine Station ausgewählt, bleiben `QRZNAME`, `FIRSTAP` und `SECONDAP` im Te
 
 Ein sichtbarer, nicht aufgelöster Platzhalter ist eindeutiger als eine formal vollständige Nachricht, in der unbemerkt eine wichtige Information fehlt. Vor dem Senden sollte deshalb geprüft werden, ob die richtige Station ausgewählt ist und alle benötigten Variablen aufgelöst wurden.
 
----
+***
 
 ## Variablen im Beacon
 
 Ein öffentlicher Beacon besitzt keine ausgewählte Gegenstation. Deshalb können dort ausschließlich globale Variablen verwendet werden:
 
-- `MYQRG`
-- `MYQRGSHORT`
-- `SECONDQRG`
-- `MYLOCATOR`
-- `MYLOCATORSHORT`
-- `MYCALL`
-- `MYQTF`
+*   `MYQRG`
+*   `MYQRGSHORT`
+*   `SECONDQRG`
+*   `MYLOCATOR`
+*   `MYLOCATORSHORT`
+*   `MYCALL`
+*   `MYQTF`
 
 `QRZNAME`, `FIRSTAP` und `SECONDAP` dürfen in einem Beacon nicht verwendet werden.
 
@@ -309,16 +309,16 @@ Die globalen Variablen werden bei jedem Timer-Lauf erneut ausgewertet. Eine inzw
 
 Der vollständig aufgelöste Beacon-Text:
 
-- muss mindestens ein gültiges Zeichen enthalten,
-- darf höchstens 120 Zeichen lang sein,
-- darf das Protokoll-Trennzeichen `|` nicht enthalten und
-- darf keine Zeilenumbrüche enthalten.
+*   muss mindestens ein gültiges Zeichen enthalten,
+*   darf höchstens 120 Zeichen lang sein,
+*   darf das Protokoll-Trennzeichen `|` nicht enthalten und
+*   darf keine Zeilenumbrüche enthalten.
 
 Ist der Text beim vorgesehenen Versand leer oder ungültig, wird der betreffende Beacon-Lauf ausgelassen.
 
 Intervall, Aktivierung und Verhalten beider Kategorien sind unter [Konfiguration – Beacon Settings](de-Konfiguration#beacon-settings-automatischer-beacon) beschrieben.
 
----
+***
 
 ## Beispiel für einen Snippet-Workflow
 
@@ -330,12 +330,12 @@ Hi QRZNAME, pse sked? I call at MYQRGSHORT
 
 Der Ablauf kann dann folgendermaßen aussehen:
 
-1. In der Benutzerliste wird `DL1ABC-432` ausgewählt.
-2. `Ctrl+1` wird gedrückt.
-3. KST4Contest bereitet die adressierte Nachricht vor und löst die Variablen auf.
-4. Der vollständige Text wird im Sendfeld geprüft.
-5. Falls die Gegenstation eine andere QRG vorgeschlagen hat, wird der Text entsprechend angepasst.
-6. `Enter` oder **TX** sendet die Nachricht.
+1.  In der Benutzerliste wird `DL1ABC-432` ausgewählt.
+2.  `Ctrl+1` wird gedrückt.
+3.  KST4Contest bereitet die adressierte Nachricht vor und löst die Variablen auf.
+4.  Der vollständige Text wird im Sendfeld geprüft.
+5.  Falls die Gegenstation eine andere QRG vorgeschlagen hat, wird der Text entsprechend angepasst.
+6.  `Enter` oder **TX** sendet die Nachricht.
 
 Das Ergebnis kann beispielsweise lauten:
 
@@ -345,7 +345,7 @@ Das Ergebnis kann beispielsweise lauten:
 
 Das vollständige Rufzeichen bestimmt den Empfänger. Die ausgewählte Chat-Kategorie bestimmt den Versandweg. Die Variablen verringern die wiederholte Texteingabe, entscheiden aber nicht, ob die eingesetzten Informationen noch zur aktuellen Betriebssituation passen.
 
----
+***
 
 ## Grenzen der Variablenauflösung
 
@@ -353,17 +353,17 @@ Variablen geben den Informationsstand wieder, den KST4Contest im Moment der Aufl
 
 Dabei ist insbesondere zu beachten:
 
-- Eine vom Logprogramm gelieferte QRG kann sich inzwischen geändert haben.
-- Eine manuell eingetragene QRG bleibt aktiv, bis sie erneut geändert wird.
-- `MYQRG` bleibt die QRG der primären Kategorie, auch wenn eine Station aus der zweiten Kategorie ausgewählt wurde.
-- Die ausgewählte Station kann von einem manuell eingegebenen `/cq`-Empfänger abweichen.
-- AirScout kann für die betreffende Strecke keine aktuellen Flugzeugdaten liefern.
-- Stationsbezogene Variablen bleiben sichtbar, wenn keine Station ausgewählt ist.
-- Der eingefügte Text wird nicht automatisch auf seine betriebliche Richtigkeit geprüft.
+*   Eine vom Logprogramm gelieferte QRG kann sich inzwischen geändert haben.
+*   Eine manuell eingetragene QRG bleibt aktiv, bis sie erneut geändert wird.
+*   `MYQRG` bleibt die QRG der primären Kategorie, auch wenn eine Station aus der zweiten Kategorie ausgewählt wurde.
+*   Die ausgewählte Station kann von einem manuell eingegebenen `/cq`-Empfänger abweichen.
+*   AirScout kann für die betreffende Strecke keine aktuellen Flugzeugdaten liefern.
+*   Stationsbezogene Variablen bleiben sichtbar, wenn keine Station ausgewählt ist.
+*   Der eingefügte Text wird nicht automatisch auf seine betriebliche Richtigkeit geprüft.
 
 Das Sendfeld bleibt deshalb nach dem Einfügen eines Shortcuts oder Snippets bearbeitbar. Die Variablen vermeiden wiederholte Eingaben; die abschließende Prüfung bleibt beim Operator.
 
----
+***
 
 ## Verwendung im Contest
 

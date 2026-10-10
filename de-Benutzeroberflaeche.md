@@ -8,8 +8,8 @@ Vor dem ersten Verbindungsaufbau müssen im Einstellungsfenster das lokale Login
 
 Die Verbindung kann auf zwei Wegen aufgebaut werden:
 
-- Mit **Connect to …** im Einstellungsfenster werden die dort eingetragenen Werte übernommen und die Verbindung gestartet.
-- **File → Connect to …** verwendet die bereits in KST4Contest übernommenen Einstellungen.
+*   Mit **Connect to …** im Einstellungsfenster werden die dort eingetragenen Werte übernommen und die Verbindung gestartet.
+*   **File → Connect to …** verwendet die bereits in KST4Contest übernommenen Einstellungen.
 
 Geänderte Einstellungen müssen mit **Save Settings** gespeichert werden, wenn sie auch beim nächsten Programmstart verwendet werden sollen.
 
@@ -19,12 +19,11 @@ Bei einem unerwarteten Verbindungsverlust versucht KST4Contest nach einer begren
 
 Ob die Verbindung lediglich als TCP-Verbindung besteht oder bereits vollständig angemeldet und synchronisiert ist, zeigt der [`LINK`-Status](#statusleiste-und-hinweise) im Hauptfenster.
 
----
+***
 
 ## Hauptfenster-Überblick
 
 Das Hauptfenster besteht aus mehreren Bereichen:
-
 
 ### Statusleiste und Hinweise
 
@@ -46,11 +45,10 @@ Der Tooltip enthält den internen Verbindungsstatus und eine genauere Beschreibu
 
 Bei bestimmten Ereignissen erscheinen vorübergehend weitere Hinweise:
 
-- `SKED` weist auf eine fällige Sked-Erinnerung hin. Der Text enthält das vollständige Zielrufzeichen und die verbleibende Zeit.
-- `BAND+` erscheint nach einem Logeintrag, wenn für die gearbeitete Station noch mindestens ein gemeinsames, aktiviertes und nicht gearbeitetes Band erkannt wurde.
+*   `SKED` weist auf eine fällige Sked-Erinnerung hin. Der Text enthält das vollständige Zielrufzeichen und die verbleibende Zeit.
+*   `BAND+` erscheint nach einem Logeintrag, wenn für die gearbeitete Station noch mindestens ein gemeinsames, aktiviertes und nicht gearbeitetes Band erkannt wurde.
 
 Beide Hinweise blinken ungefähr zwölf Sekunden und verschwinden anschließend wieder. Der vollständige Inhalt beziehungsweise die Herleitung steht im jeweiligen Tooltip. Die Anzeigen sind nicht anklickbar.
-
 
 ### PM-Fenster (oben links)
 
@@ -104,8 +102,8 @@ Jede Statuszelle besitzt einen Tooltip mit der Legende und dem für die betreffe
 
 **Sortierung**: Klick auf Spaltenköpfe. QRB-Sortierung arbeitet numerisch (ab v1.22 korrigiert).
 
-
 Ein grün und fett dargestelltes Rufzeichen kennzeichnet eine aus einer gerichteten Nachricht hergeleitete Richtungsgelegenheit. Die Markierung bezieht sich auf den Absender der Nachricht und bleibt höchstens fünf Minuten sichtbar. Herleitung und Grenzen: [Richtungsgelegenheiten aus gerichteten Nachrichten](de-Funktionen#richtungsgelegenheiten-aus-gerichteten-nachrichten).
+
 ### Sendfeld
 
 Das Sendfeld enthält den vorbereiteten Text für die nächste ausgehende Nachricht.
@@ -120,9 +118,9 @@ Dabei werden das vollständige sichtbare Rufzeichen einschließlich eines vorhan
 
 Eine Hintergrundaktualisierung, Neusortierung oder Filteränderung darf einen bereits bearbeiteten Nachrichtentext nicht überschreiben. Nur eine tatsächliche Auswahl durch den Operator bereitet den `/cq`-Empfänger erneut vor.
 
-- **TX** oder `Enter` sendet den vorbereiteten Text.
-- `Esc` leert das Sendfeld.
-- Während KST4Contest nicht vollständig mit ON4KST verbunden ist, bleiben Sendfeld und **TX** deaktiviert.
+*   **TX** oder `Enter` sendet den vorbereiteten Text.
+*   `Esc` leert das Sendfeld.
+*   Während KST4Contest nicht vollständig mit ON4KST verbunden ist, bleiben Sendfeld und **TX** deaktiviert.
 
 Shortcuts, Snippets und Variablen sind unter [Makros und Variablen](de-Makros-und-Variablen) beschrieben.
 
@@ -144,13 +142,13 @@ Ist PSTRotator aktiviert, wird der Wert automatisch übernommen und das Feld ist
 
 Der Wert beeinflusst unter anderem:
 
-- die QTF-Filterung,
-- die Darstellung des Antennensektors auf der Stationskarte,
-- die Prioritätsberechnung,
-- die AP-Timeline und
-- die Variable `MYQTF`.
+*   die QTF-Filterung,
+*   die Darstellung des Antennensektors auf der Stationskarte,
+*   die Prioritätsberechnung,
+*   die AP-Timeline und
+*   die Variable `MYQTF`.
 
----
+***
 
 ## Tabellenbreiten und gekürzte Zellinhalte
 
@@ -172,7 +170,7 @@ Webadressen mit `http://`, `https://` oder dem Präfix `www.` werden innerhalb d
 
 Damit muss der Divider nicht allein deshalb verschoben werden, um eine einzelne längere Nachricht zu lesen. Für einen dauerhaft breiteren Nachrichtenbereich kann er selbstverständlich weiterhin angepasst werden.
 
----
+***
 
 ## Filter und Reachability-Steuerung
 
@@ -185,7 +183,7 @@ Die Filterleiste befindet sich oberhalb der Chatmember-Tabelle. Filter können m
 | Bedienelement | Wirkung |
 |---|---|
 | **Show only QTF** | Zeigt nur Stationen innerhalb der gewählten Antennenrichtung und des konfigurierten Öffnungswinkels |
-| **Show only QRB [km] <=** | Begrenzt die Liste auf die eingetragene maximale Entfernung |
+| **Show only QRB \[km] <=** | Begrenzt die Liste auf die eingetragene maximale Entfernung |
 | **Find** | Filtert nach einem vollständigen oder teilweisen Rufzeichen |
 | **wkd** | Blendet Basisrufzeichen aus, die bereits auf mindestens einem unterstützten Band gearbeitet wurden |
 | einzelne Band-Schaltflächen | Blenden Stationen aus, die auf dem betreffenden Band bereits gearbeitet oder dort als NOT QRV markiert wurden |
@@ -209,8 +207,8 @@ Die Station bleibt unabhängig von der Farbmarkierung in der Tabelle sichtbar. *
 
 Das Dropdown **Reachability** bestimmt das Band, auf das sich die Tropo-Spalte, der Tropo-Filter und eine ausdrücklich gestartete Streckenberechnung beziehen.
 
-- **Auto** leitet das Band aus der aktuellen Stations-QRG, Bandangaben im Namensfeld und der unterstützten Chat-Kategorie her.
-- Ein ausdrücklich gewähltes Band übersteuert diese automatische Auswahl für die Reachability-Auswertung.
+*   **Auto** leitet das Band aus der aktuellen Stations-QRG, Bandangaben im Namensfeld und der unterstützten Chat-Kategorie her.
+*   Ein ausdrücklich gewähltes Band übersteuert diese automatische Auswahl für die Reachability-Auswertung.
 
 Eine Änderung des Dropdowns startet keine Berechnung für die gesamte Benutzerliste. Das wäre bei einer Online-Höhendatenquelle unnötig langsam und würde externe API-Abfragen vervielfachen.
 
@@ -220,22 +218,22 @@ Eine Änderung des Dropdowns startet keine Berechnung für die gesamte Benutzerl
 
 **Reset filters** entfernt:
 
-- den QTF-Filter,
-- den QRB-Filter,
-- den Inhalt des Rufzeichen-Suchfeldes,
-- alle Worked- und Bandfilter,
-- **Inactive stations**,
-- **Only new grids**,
-- **New bands**,
-- **Tropo >=0dB** und
-- **AS next 5m**.
+*   den QTF-Filter,
+*   den QRB-Filter,
+*   den Inhalt des Rufzeichen-Suchfeldes,
+*   alle Worked- und Bandfilter,
+*   **Inactive stations**,
+*   **Only new grids**,
+*   **New bands**,
+*   **Tropo >=0dB** und
+*   **AS next 5m**.
 
 Die internen Filterprädikate werden dabei ausdrücklich geleert. Es genügt nicht, lediglich die sichtbaren Toggle-Buttons zurückzusetzen.
 
 Nicht verändert werden:
 
-- **Grid color**, weil es sich um eine Darstellungsoption handelt, und
-- die Auswahl im **Reachability**-Dropdown, weil sie das Berechnungsband festlegt und nicht unmittelbar die Tabelle filtert.
+*   **Grid color**, weil es sich um eine Darstellungsoption handelt, und
+*   die Auswahl im **Reachability**-Dropdown, weil sie das Berechnungsband festlegt und nicht unmittelbar die Tabelle filtert.
 
 ### Verhalten bei schmaler Ansicht
 
@@ -245,7 +243,7 @@ Wird der mittlere Divider nach rechts verschoben und die Chatmember-Ansicht dadu
 
 Im Klartext: Die Filter bestimmen den Tabelleninhalt, aber nicht mehr die Mindestbreite der gesamten rechten Programmseite.
 
----
+***
 
 ## Stationsinfo-Panel (Further Info)
 
@@ -253,10 +251,10 @@ Rechts unten werden die Nachrichten der ausgewählten Station zusammengeführt. 
 
 Der im Panel gewählte Filter bestimmt, welche dieser Nachrichten angezeigt werden. Unter **Settings → GUI** lässt sich festlegen, welcher Filter beim Öffnen einer Stationsinformation vorausgewählt ist:
 
-- alle Nachrichten,
-- Privatnachrichten an die eigene Station,
-- Privatnachrichten an andere Stationen oder
-- öffentliche Nachrichten.
+*   alle Nachrichten,
+*   Privatnachrichten an die eigene Station,
+*   Privatnachrichten an andere Stationen oder
+*   öffentliche Nachrichten.
 
 Die Einstellung verändert nur die Darstellung im Stationsinfo-Panel. Nachrichten werden dadurch weder verworfen noch aus den übrigen Nachrichtentabellen entfernt. Der Filter kann im Panel jederzeit für die aktuell betrachtete Station gewechselt werden.
 
@@ -289,7 +287,7 @@ Das vorgeschlagene Band wird aus aktuellen QRG- und Namensinformationen der Stat
 
 Die vollständige Herleitung und die Grenzen der Funktion sind unter [Skeds und Sked-Erinnerungen](de-Funktionen#skeds-und-sked-erinnerungen) beschrieben.
 
----
+***
 
 ## Prioritätsliste
 
@@ -313,14 +311,14 @@ Neue Nachrichten, AirScout-Daten, Skeds und Statusänderungen lösen eine Neuber
 
 Herleitung und Grenzen: [Prioritätsscore und Prioritätsliste](de-Funktionen#prioritätsscore-und-prioritätsliste-ab-v140).
 
----
+***
 
 ## Stationskarte
 
 Die Stationskarte kann auf zwei Wegen geöffnet werden:
 
-- **Windows → Show / hide station map** öffnet oder schließt das Kartenfenster.
-- **Show on map** im **Further Info**-Bereich öffnet die Karte und fokussiert die ausgewählte Station.
+*   **Windows → Show / hide station map** öffnet oder schließt das Kartenfenster.
+*   **Show on map** im **Further Info**-Bereich öffnet die Karte und fokussiert die ausgewählte Station.
 
 Die Karte verwendet die Stationen, die nach Anwendung der aktuellen Benutzerlistenfilter noch sichtbar sind. Die Kopfzeile zeigt die Anzahl der dargestellten Stationen und weist mit `filtered view active` auf eine gefilterte Ansicht hin.
 
@@ -330,10 +328,10 @@ Die Karte verwendet die Stationen, die nach Anwendung der aktuellen Benutzerlist
 
 Ein einzelner Stationsmarker kann direkt angeklickt werden. KST4Contest:
 
-1. übernimmt den konkreten Chatmember als aktuelle Auswahl,
-2. scrollt die Benutzerliste zum entsprechenden Eintrag,
-3. aktualisiert den **Further Info**-Bereich und
-4. bereitet das vollständige sichtbare Rufzeichen als `/cq`-Empfänger vor.
+1.  übernimmt den konkreten Chatmember als aktuelle Auswahl,
+2.  scrollt die Benutzerliste zum entsprechenden Eintrag,
+3.  aktualisiert den **Further Info**-Bereich und
+4.  bereitet das vollständige sichtbare Rufzeichen als `/cq`-Empfänger vor.
 
 Ist **Group nearby stations** ausgewählt, werden Marker, die bei niedrigen Zoomstufen zu dicht beieinanderliegen, als Cluster mit einer Stationsanzahl dargestellt. Ein Klick auf einen Cluster vergrößert den betreffenden Kartenausschnitt. Erst ein anschließend sichtbarer einzelner Marker wählt eine konkrete Station aus. Wird die Checkbox ausgeschaltet, zeigt die Karte unabhängig von der Zoomstufe alle positionierbaren Stationen als einzelne Marker.
 
@@ -343,12 +341,12 @@ Der Schalter betrifft nur die räumlichen Cluster auf dem Bildschirm. Aktive Cha
 
 Die Kopfzeile ergänzt bei ausgewählter Station:
 
-- vollständiges Rufzeichen,
-- Locator,
-- QRB und QTF,
-- erkannte aktive Bänder,
-- eine gegebenenfalls vorhandene `B+`-Bandmöglichkeit und
-- die zuletzt bekannten QRGs.
+*   vollständiges Rufzeichen,
+*   Locator,
+*   QRB und QTF,
+*   erkannte aktive Bänder,
+*   eine gegebenenfalls vorhandene `B+`-Bandmöglichkeit und
+*   die zuletzt bekannten QRGs.
 
 Lange Inhalte werden in der Kopfzeile gekürzt. Der vollständige Text steht im Tooltip.
 
@@ -358,11 +356,11 @@ Lange Inhalte werden in der Kopfzeile gekürzt. Der vollständige Text steht im 
 
 Dabei werden:
 
-- die ausgewählte Station zurückgesetzt,
-- die Auswahl in der Benutzerliste aufgehoben,
-- die Verbindungslinie zur Gegenstation entfernt,
-- eine noch laufende Auswertung der vorherigen Station verworfen und
-- der rechte Analysebereich entfernt.
+*   die ausgewählte Station zurückgesetzt,
+*   die Auswahl in der Benutzerliste aufgehoben,
+*   die Verbindungslinie zur Gegenstation entfernt,
+*   eine noch laufende Auswertung der vorherigen Station verworfen und
+*   der rechte Analysebereich entfernt.
 
 Die Karte selbst bleibt im zuvor gewählten Ausschnitt. Die Funktion ist deshalb kein geografischer Reset auf den eigenen Standort.
 
@@ -376,9 +374,9 @@ Wird anschließend wieder ein einzelner Marker gewählt, erscheinen Stationsausw
 
 Vorausgesetzt werden:
 
-- ein aktivierter lokaler DX-Cluster-Server,
-- mindestens ein verbundener Cluster-Client und
-- eine für die ausgewählte Station verwendbare QRG.
+*   ein aktivierter lokaler DX-Cluster-Server,
+*   mindestens ein verbundener Cluster-Client und
+*   eine für die ausgewählte Station verwendbare QRG.
 
 Der Spot wird nicht an einen öffentlichen Internet-Cluster gesendet.
 
@@ -386,15 +384,15 @@ Der Spot wird nicht an einen öffentlichen Internet-Cluster gesendet.
 
 Unterhalb der Karte befindet sich das Höhenprofil. Der rechte Analysebereich zeigt unter anderem:
 
-- verwendete Datenquelle und Anzahl der Höhenpunkte,
-- Analysefrequenz,
-- Erdkrümmungs- beziehungsweise Refraktionsmodell,
-- Radio- und Geländehorizont,
-- Fresnel-Freiheit,
-- erkannte Hindernisse,
-- Link-Budget,
-- geschätzten Empfangspegel und
-- eine zusammenfassende Pfadbewertung.
+*   verwendete Datenquelle und Anzahl der Höhenpunkte,
+*   Analysefrequenz,
+*   Erdkrümmungs- beziehungsweise Refraktionsmodell,
+*   Radio- und Geländehorizont,
+*   Fresnel-Freiheit,
+*   erkannte Hindernisse,
+*   Link-Budget,
+*   geschätzten Empfangspegel und
+*   eine zusammenfassende Pfadbewertung.
 
 Die Auswertung verwendet dasselbe zentral hergeleitete Band wie die Reachability-Funktionen. Ein im **Reachability**-Dropdown ausdrücklich gewähltes Band wird berücksichtigt.
 
@@ -416,7 +414,7 @@ Der Divider zwischen Karte und Detailbereich lässt sich horizontal verschieben.
 
 Ausführliche Herleitung und Grenzen: [Stationskarte und Streckenanalyse](de-Funktionen#stationskarte-und-streckenanalyse-ab-v141).
 
----
+***
 
 ## Globale Nachrichtentabs und Monitorfenster
 
@@ -457,36 +455,37 @@ Die Tabellen im Hauptfenster und im Monitorfenster greifen auf dieselben Daten z
 
 Herleitung und Grenzen: [Globale Nachrichtenansichten](de-Funktionen#globale-nachrichtenansichten).
 
----
+***
 
 ## Menü
 
 ### File
 
-- **Connect to …** startet die Verbindung mit den bereits übernommenen Einstellungen.
-- **Disconnect** beendet die aktuelle ON4KST-Verbindung, ohne KST4Contest zu schließen.
-- **Exit + disconnect** beendet die Verbindung und anschließend das Programm.
+*   **Connect to …** startet die Verbindung mit den bereits übernommenen Einstellungen.
+*   **Disconnect** beendet die aktuelle ON4KST-Verbindung, ohne KST4Contest zu schließen.
+*   **Exit + disconnect** beendet die Verbindung und anschließend das Programm.
 
 Die Connect- und Disconnect-Einträge werden entsprechend dem aktuellen Verbindungszustand aktiviert oder deaktiviert.
 
 ### Options
 
-- **Set QRG as name in Chat (main category)** sendet `/SETNAME` mit der aktuellen `MYQRG` an die primäre Chat-Kategorie.
-- **Show me as away in chat** sendet `/AWAY`.
-- **Show me as active in chat** sendet `/BACK`.
-- **Show options** blendet das Einstellungsfenster ein beziehungsweise aus.
+*   **Set QRG as name in Chat (main category)** sendet `/SETNAME` mit der aktuellen `MYQRG` an die primäre Chat-Kategorie.
+*   **Show me as away in chat** sendet `/AWAY`.
+*   **Show me as active in chat** sendet `/BACK`.
+*   **Show options** blendet das Einstellungsfenster ein beziehungsweise aus.
 
 Die serverbezogenen Funktionen sind nur bei vollständig aufgebauter ON4KST-Verbindung verfügbar.
 
 ### Windows
 
-- **Hide cluster / stranger QSOs** beziehungsweise **Show cluster / stranger QSOs** blendet das zusätzliche Cluster- und QSO-Monitorfenster aus oder wieder ein.
-- **hide options** beziehungsweise **show options** blendet das Einstellungsfenster aus oder wieder ein.
-- **Use dark mode design** aktiviert das dunkle Farbschema.
-- **Use default mode design** aktiviert das normale helle Farbschema.
-- **Show / hide station map** öffnet beziehungsweise schließt das separate Fenster mit Stationskarte und Streckenanalyse.
+*   **Hide cluster / stranger QSOs** beziehungsweise **Show cluster / stranger QSOs** blendet das zusätzliche Cluster- und QSO-Monitorfenster aus oder wieder ein.
+*   **hide options** beziehungsweise **show options** blendet das Einstellungsfenster aus oder wieder ein.
+*   **Use dark mode design** aktiviert das dunkle Farbschema für die laufende Sitzung.
+*   **Use default mode design** aktiviert das normale helle Farbschema für die laufende Sitzung.
+    Das Farbschema beim Start wird pro Profil im Einstellungsreiter **GUI** unter **Design** festgelegt.
+*   **Show / hide station map** öffnet beziehungsweise schließt das separate Fenster mit Stationskarte und Streckenanalyse.
 
----
+***
 
 ## Fenstergrößen und Divider
 
@@ -498,11 +497,11 @@ Für die übrigen Programmfenster gilt diese zusätzliche Größenbegrenzung der
 
 Bei einer ungünstigen Aufteilung sollten zuerst die Divider und Spaltenbreiten wieder an brauchbare Positionen verschoben werden. Das Löschen der Konfigurationsdatei setzt zwar die UI-Werte zurück, entfernt aber auch die übrigen gespeicherten Programmeinstellungen und sollte deshalb nur verwendet werden, wenn sich die Oberfläche auf anderem Weg nicht mehr herstellen lässt.
 
----
+***
 
 ## Tipps zur Bedienung
 
-- **Einstellungsfenster geöffnet lassen**: Schneller Zugriff auf Beacon-Aktivierung/Deaktivierung.
-- **Rechtsklick in der Benutzerliste**: Öffnet das Snippet-Menü und weitere Aktionen (QRZ.com-Profil, NOT-QRV-Tags setzen).
-- **Enter aus dem Chat heraus**: Wenn im Sendfeld Text steht, sendet Enter direkt – auch wenn der Fokus woanders liegt.
-- **Beacon stoppen**: Beim Scannen von Frequenzen den Beacon ausschalten, damit der Chat nicht mit Meldungen überflutet wird.
+*   **Einstellungsfenster geöffnet lassen**: Schneller Zugriff auf Beacon-Aktivierung/Deaktivierung.
+*   **Rechtsklick in der Benutzerliste**: Öffnet das Snippet-Menü und weitere Aktionen (QRZ.com-Profil, NOT-QRV-Tags setzen).
+*   **Enter aus dem Chat heraus**: Wenn im Sendfeld Text steht, sendet Enter direkt – auch wenn der Fokus woanders liegt.
+*   **Beacon stoppen**: Beim Scannen von Frequenzen den Beacon ausschalten, damit der Chat nicht mit Meldungen überflutet wird.

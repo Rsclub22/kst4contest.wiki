@@ -14,7 +14,7 @@ KST4Contest ist ein eigenständiger Client für den ON4KST-Chat, ersetzt aber ni
 
 Falls noch kein Account vorhanden ist, kann er über die offizielle ON4KST-Seite angelegt werden:
 
-- [ON4KST-Anmeldung und Registrierung](https://www.on4kst.org/chat/login.php)
+*   [ON4KST-Anmeldung und Registrierung](https://www.on4kst.org/chat/login.php)
 
 ON4KST gibt Englisch als gemeinsame Sprache im Chat vor. Das gilt auch dann, wenn beide beteiligten Stationen dieselbe Muttersprache sprechen. Im Contestbetrieb werden häufig die üblichen Amateurfunk-Abkürzungen wie `pse`, `agn`, `qrg`, `dir`, `rrr`, `tnx` oder `73` verwendet.
 
@@ -32,7 +32,7 @@ Für die fertigen Pakete aus den [GitHub Releases](https://github.com/praktimarc
 
 Eine Java-Entwicklungsumgebung wird nur benötigt, wenn KST4Contest selbst aus dem Quellcode gebaut werden soll. Bei den AUR-Paketen `kst4contest` und `kst4contest-git` werden Java 21 und Maven als Build-Abhängigkeiten durch den Paketmanager berücksichtigt.
 
----
+***
 
 ## Stable, Beta oder Nightly?
 
@@ -50,14 +50,14 @@ Beta- und Nightly-Versionen können Funktionen enthalten, die im Stable-Release 
 
 Wenn in diesem Manual eine Funktion ausdrücklich mit **Nightly** gekennzeichnet ist, gehört sie noch nicht zwingend zum aktuellen Stable-Release.
 
----
+***
 
 ## Download
 
 Die aktuelle Stable-Version ist hier verfügbar:
 
-- [Aktuelles KST4Contest-Release](https://github.com/praktimarc/kst4contest/releases/latest)
-- [Alle veröffentlichten Versionen](https://github.com/praktimarc/kst4contest/releases)
+*   [Aktuelles KST4Contest-Release](https://github.com/praktimarc/kst4contest/releases/latest)
+*   [Alle veröffentlichten Versionen](https://github.com/praktimarc/kst4contest/releases)
 
 Die Release-Seite enthält die Programmpakete sowie die deutschen und englischen PDF-Handbücher.
 
@@ -66,26 +66,26 @@ Die Release-Seite enthält die Programmpakete sowie die deutschen und englischen
 | Betriebssystem | Paket | Typischer Dateiname |
 |---|---|---|
 | Windows x64 | ZIP-Paket | `praktiKST-v<Version>-windows-x64.zip` |
-| Linux x86_64 | AppImage | `KST4Contest-v<Version>-linux-x86_64.AppImage` |
+| Linux x86\_64 | AppImage | `KST4Contest-v<Version>-linux-x86_64.AppImage` |
 | Debian/Ubuntu amd64 | DEB-Paket | `KST4Contest-v<Version>-debian-amd64.deb` |
-| Fedora/RPM x86_64 | RPM-Paket | `KST4Contest-v<Version>-fedora-x86_64.rpm` |
-| Arch Linux x86_64 | Arch-Paket | `KST4Contest-v<Version>-archlinux-x86_64.pkg.tar.zst` |
+| Fedora/RPM x86\_64 | RPM-Paket | `KST4Contest-v<Version>-fedora-x86_64.rpm` |
+| Arch Linux x86\_64 | Arch-Paket | `KST4Contest-v<Version>-archlinux-x86_64.pkg.tar.zst` |
 | Linux mit Flatpak | Flatpak-Referenz | `de.x08.KST4Contest.flatpakref` |
 | macOS Apple Silicon | DMG für ARM64 | `KST4Contest-v<Version>-macos-arm64.dmg` |
-| macOS Intel | DMG für x86_64 | `KST4Contest-v<Version>-macos-x86_64.dmg` |
+| macOS Intel | DMG für x86\_64 | `KST4Contest-v<Version>-macos-x86_64.dmg` |
 
 Lade Programmpakete nur aus den offiziellen GitHub Releases, dem KST4Contest-Flatpak-Repository oder den verlinkten AUR-Paketen herunter. Dateien aus anderen Quellen können anders gebaut, veraltet oder verändert worden sein.
 
----
+***
 
 ## Installation unter Windows
 
 KST4Contest wird unter Windows als ZIP-Paket bereitgestellt. Ein klassischer Installer ist nicht erforderlich.
 
-1. Lade `praktiKST-v<Version>-windows-x64.zip` aus dem aktuellen Release herunter.
-2. Entpacke die ZIP-Datei vollständig in einen eigenen Ordner.
-3. Öffne den entpackten Ordner.
-4. Starte `praktiKST.exe`.
+1.  Lade `praktiKST-v<Version>-windows-x64.zip` aus dem aktuellen Release herunter.
+2.  Entpacke die ZIP-Datei vollständig in einen eigenen Ordner.
+3.  Öffne den entpackten Ordner.
+4.  Starte `praktiKST.exe`.
 
 Starte das Programm nicht direkt aus der noch komprimierten ZIP-Datei. KST4Contest besteht aus mehreren Dateien und einer mitgelieferten Laufzeitumgebung. Windows kann diese Struktur nur zuverlässig verwenden, wenn das Archiv vorher vollständig entpackt wurde.
 
@@ -97,7 +97,7 @@ Die Programmeinstellungen befinden sich nicht im entpackten Programmordner, sond
 
 Dadurch können neue Programmversionen in einen anderen Ordner entpackt werden, ohne dass die vorhandenen Einstellungen verloren gehen.
 
----
+***
 
 ## Installation unter Linux
 
@@ -174,15 +174,15 @@ Je nach Desktop-Umgebung kann die grafische Softwareverwaltung verfügbare Flatp
 
 Das AppImage benötigt keine klassische Installation.
 
-1. Lade `KST4Contest-v<Version>-linux-x86_64.AppImage` herunter.
-2. Öffne ein Terminal im Download-Verzeichnis.
-3. Mache die Datei ausführbar:
+1.  Lade `KST4Contest-v<Version>-linux-x86_64.AppImage` herunter.
+2.  Öffne ein Terminal im Download-Verzeichnis.
+3.  Mache die Datei ausführbar:
 
 ```bash
 chmod +x KST4Contest-v<Version>-linux-x86_64.AppImage
 ```
 
-4. Starte KST4Contest:
+4.  Starte KST4Contest:
 
 ```bash
 ./KST4Contest-v<Version>-linux-x86_64.AppImage
@@ -254,7 +254,7 @@ yay -Syu
 
 Sie erfolgen nicht allein deshalb automatisch, weil das Paket aus dem AUR stammt.
 
----
+***
 
 ## Installation unter macOS
 
@@ -262,10 +262,10 @@ Sie erfolgen nicht allein deshalb automatisch, weil das Paket aus dem AUR stammt
 
 Für Apple-Silicon-Macs wird das Paket mit `arm64` benötigt. Für Intel-Macs ist das Paket mit `x86_64` vorgesehen.
 
-1. Lade die passende DMG-Datei herunter.
-2. Öffne die DMG-Datei.
-3. Ziehe `KST4Contest.app` in den Ordner **Programme**.
-4. Starte KST4Contest aus dem Programme-Ordner oder über das Launchpad.
+1.  Lade die passende DMG-Datei herunter.
+2.  Öffne die DMG-Datei.
+3.  Ziehe `KST4Contest.app` in den Ordner **Programme**.
+4.  Starte KST4Contest aus dem Programme-Ordner oder über das Launchpad.
 
 Ab Version 1.42 sind die macOS-Pakete mit einer Apple Developer ID signiert und von Apple notarisiert. Der erste Start funktioniert damit per Doppelklick, ohne Umweg über das Kontextmenü und ohne Sicherheitsabfrage. Das Notarisierungsticket liegt in der DMG-Datei selbst, sodass die Prüfung auch ohne Internetverbindung gelingt.
 
@@ -283,14 +283,14 @@ Erwartet wird `accepted` zusammen mit `source=Notarized Developer ID`.
 
 Falls die Anwendung aus dem offiziellen GitHub Release stammt:
 
-1. Öffne den Programme-Ordner im Finder.
-2. Klicke mit der rechten Maustaste oder mit gedrückter Ctrl-Taste auf `KST4Contest.app`.
-3. Wähle **Öffnen**.
-4. Bestätige den Start im angezeigten Dialog.
+1.  Öffne den Programme-Ordner im Finder.
+2.  Klicke mit der rechten Maustaste oder mit gedrückter Ctrl-Taste auf `KST4Contest.app`.
+3.  Wähle **Öffnen**.
+4.  Bestätige den Start im angezeigten Dialog.
 
 Alternativ kann macOS unter **Systemeinstellungen → Datenschutz & Sicherheit** die Schaltfläche **Trotzdem öffnen** anbieten.
 
----
+***
 
 ## Wo werden die Einstellungen gespeichert?
 
@@ -306,18 +306,18 @@ Beachte die Schreibweise `.praktiKST` mit großem `KST`. Unter Linux und macOS w
 
 Ein Programmupdate entfernt dieses Verzeichnis nicht. Trotzdem ist es sinnvoll, vor größeren Versionswechseln oder umfangreichen Änderungen an der Konfiguration eine Sicherung davon anzulegen.
 
----
+***
 
 ## Updates
 
 KST4Contest prüft beim Start, ob ein neueres Stable-Release verfügbar ist. Wenn eine neuere Version gefunden wird, erscheint ein Informationsfenster mit:
 
-- der installierten Version,
-- der aktuellen Stable-Version,
-- einer kurzen Übersicht wesentlicher Änderungen,
-- dem Changelog,
-- bekannten Problemen,
-- einem Link zur passenden GitHub-Release-Seite.
+*   der installierten Version,
+*   der aktuellen Stable-Version,
+*   einer kurzen Übersicht wesentlicher Änderungen,
+*   dem Changelog,
+*   bekannten Problemen,
+*   einem Link zur passenden GitHub-Release-Seite.
 
 ![Update-Hinweis von KST4Contest](update_window.png)
 
@@ -325,21 +325,21 @@ Der Update-Checker installiert nichts selbst. Er informiert über die neue Versi
 
 ### Windows aktualisieren
 
-1. Beende KST4Contest.
-2. Lade das neue Windows-ZIP herunter.
-3. Entpacke es in einen neuen oder leeren Ordner.
-4. Starte die neue Version.
-5. Prüfe, ob die bisherigen Einstellungen geladen wurden.
-6. Entferne den alten Programmordner erst danach.
+1.  Beende KST4Contest.
+2.  Lade das neue Windows-ZIP herunter.
+3.  Entpacke es in einen neuen oder leeren Ordner.
+4.  Starte die neue Version.
+5.  Prüfe, ob die bisherigen Einstellungen geladen wurden.
+6.  Entferne den alten Programmordner erst danach.
 
 Die Einstellungen bleiben erhalten, weil sie unter `%USERPROFILE%\.praktiKST` und nicht im Programmordner gespeichert werden.
 
 ### AppImage aktualisieren
 
-1. Lade das neue AppImage herunter.
-2. Mache es ausführbar.
-3. Starte die neue Datei.
-4. Entferne das bisherige AppImage erst, wenn die neue Version funktioniert.
+1.  Lade das neue AppImage herunter.
+2.  Mache es ausführbar.
+3.  Starte die neue Datei.
+4.  Entferne das bisherige AppImage erst, wenn die neue Version funktioniert.
 
 ### Debian und Ubuntu aktualisieren
 
@@ -375,15 +375,15 @@ flatpak update de.x08.KST4Contest
 
 ### macOS aktualisieren
 
-1. Lade die neue DMG-Datei für die vorhandene Architektur herunter.
-2. Beende KST4Contest.
-3. Öffne die DMG-Datei.
-4. Ersetze `KST4Contest.app` im Programme-Ordner.
-5. Starte die neue Version und prüfe die vorhandenen Einstellungen.
+1.  Lade die neue DMG-Datei für die vorhandene Architektur herunter.
+2.  Beende KST4Contest.
+3.  Öffne die DMG-Datei.
+4.  Ersetze `KST4Contest.app` im Programme-Ordner.
+5.  Starte die neue Version und prüfe die vorhandenen Einstellungen.
 
 Die Konfiguration unter `~/.praktiKST` bleibt davon unberührt.
 
----
+***
 
 ## Probleme beim ersten Start
 
@@ -393,20 +393,20 @@ KST4Contest ist derzeit nicht mit einem kommerziellen Windows-Code-Signing-Zerti
 
 Prüfe in diesem Fall zuerst:
 
-- Stammt die Datei aus dem [offiziellen KST4Contest-Release](https://github.com/praktimarc/kst4contest/releases/latest)?
-- Passt der Dateiname zum veröffentlichten Release?
-- Wurde die Datei vollständig heruntergeladen?
-- Nennt das Sicherheitsprogramm einen konkreten Erkennungsnamen oder nur eine allgemeine Reputationswarnung?
+*   Stammt die Datei aus dem [offiziellen KST4Contest-Release](https://github.com/praktimarc/kst4contest/releases/latest)?
+*   Passt der Dateiname zum veröffentlichten Release?
+*   Wurde die Datei vollständig heruntergeladen?
+*   Nennt das Sicherheitsprogramm einen konkreten Erkennungsnamen oder nur eine allgemeine Reputationswarnung?
 
 Ein Warnhinweis ist allein weder ein sicherer Beweis für Schadsoftware noch automatisch ein Fehlalarm. Wenn die Herkunft der Datei unklar ist, sollte sie nicht gestartet oder aus der Quarantäne wiederhergestellt werden.
 
 Einige Anwender haben insbesondere Quarantäne-Meldungen von Norton 360 gemeldet. Wenn sich eine Meldung reproduzieren lässt, erstelle bitte einen [GitHub-Issue](https://github.com/praktimarc/kst4contest/issues) und nenne:
 
-- die KST4Contest-Version,
-- den vollständigen Dateinamen,
-- das verwendete Sicherheitsprodukt und dessen Version,
-- den angezeigten Erkennungsnamen,
-- möglichst einen Screenshot der Meldung.
+*   die KST4Contest-Version,
+*   den vollständigen Dateinamen,
+*   das verwendete Sicherheitsprodukt und dessen Version,
+*   den angezeigten Erkennungsnamen,
+*   möglichst einen Screenshot der Meldung.
 
 ### Das AppImage startet nicht
 
@@ -428,10 +428,10 @@ Bei älteren Versionen ist die Blockade zu erwarten. Verwende dort die unter [In
 
 Prüfe zunächst, ob das Problem bereits unter [GitHub Issues](https://github.com/praktimarc/kst4contest/issues) beschrieben wurde. Falls nicht, erstelle einen neuen Issue mit:
 
-- Betriebssystem und Version,
-- verwendeter KST4Contest-Version,
-- Installationsart,
-- genauer Fehlermeldung,
-- den Schritten, mit denen sich das Problem reproduzieren lässt.
+*   Betriebssystem und Version,
+*   verwendeter KST4Contest-Version,
+*   Installationsart,
+*   genauer Fehlermeldung,
+*   den Schritten, mit denen sich das Problem reproduzieren lässt.
 
 „Geht nicht“ beschreibt den Zustand meistens korrekt, hilft bei der Fehlersuche aber nur begrenzt.

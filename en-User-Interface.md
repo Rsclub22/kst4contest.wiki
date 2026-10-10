@@ -8,8 +8,8 @@ Before connecting for the first time, configure the local login callsign and pas
 
 The connection can be started in two ways:
 
-- **Connect to …** in the settings window applies the values currently entered there and starts the connection.
-- **File → Connect to …** uses the settings already applied in KST4Contest.
+*   **Connect to …** in the settings window applies the values currently entered there and starts the connection.
+*   **File → Connect to …** uses the settings already applied in KST4Contest.
 
 Use **Save Settings** if changed values should also be available after the next programme start.
 
@@ -19,8 +19,7 @@ If an established connection is lost unexpectedly, KST4Contest waits for a limit
 
 The [`LINK` indicator](#status-bar-and-indicators) in the main window shows whether only the TCP connection exists or whether login and synchronisation have actually been completed.
 
----
-
+***
 
 ## Main Window Overview
 
@@ -46,11 +45,10 @@ KST4Contest reports `ONLINE` only after login has been confirmed and the user li
 
 Additional indicators appear temporarily after certain events:
 
-- `SKED` indicates that a sked reminder is due. The text contains the complete target callsign and the remaining time.
-- `BAND+` appears after a log entry if at least one common, locally enabled and unworked band has been detected for the worked station.
+*   `SKED` indicates that a sked reminder is due. The text contains the complete target callsign and the remaining time.
+*   `BAND+` appears after a log entry if at least one common, locally enabled and unworked band has been detected for the worked station.
 
 Both indicators flash for approximately twelve seconds and then disappear. Their tooltip contains the complete message or derivation. Neither indicator is clickable.
-
 
 ### PM Window (top left)
 
@@ -92,7 +90,6 @@ The QRG column shows the frequency most recently detected for a station. Missing
 
 Relative frequency information is first combined with a band context from the same sender which is no more than 30 minutes old. Only if no such context exists does KST4Contest use the global fallback band. Detection rules, examples and limitations: [QRG Detection](en-Features#qrg-detection).
 
-
 ### Worked, band and grid-square status
 
 The subcolumns under **worked** use compact codes because several enabled bands leave little room for full descriptions. `X` marks a callsign worked on that band. `a` and `B+` identify an offered band which has not yet been worked. An appended `o` means that the four-character grid square has already been worked on this band.
@@ -106,7 +103,6 @@ Each status cell has a tooltip containing the legend and the state derived for t
 **Sorting**: Click column headers. QRB sorting is numerical (corrected in v1.22).
 
 A callsign displayed in green and bold indicates a directional opportunity derived from a directed message. The marker applies to the sender of that message and remains visible for no more than five minutes. Derivation and limitations: [Directional Opportunities from Directed Messages](en-Features#directional-opportunities-from-directed-messages).
-
 
 ### Send Field
 
@@ -122,9 +118,9 @@ The complete visible callsign, including any suffix, and the chat category of th
 
 A background refresh, changed sorting order or filter update must not overwrite message text which has already been edited. Only an actual station selection by the operator prepares the `/cq` recipient again.
 
-- **TX** or `Enter` sends the prepared text.
-- `Esc` clears the send field.
-- The send field and **TX** remain disabled until KST4Contest is fully connected to ON4KST.
+*   **TX** or `Enter` sends the prepared text.
+*   `Esc` clears the send field.
+*   The send field and **TX** remain disabled until KST4Contest is fully connected to ON4KST.
 
 Shortcuts, snippets and variables are described under [Macros and Variables](en-Macros-and-Variables).
 
@@ -146,13 +142,13 @@ If PSTRotator is enabled, the value is received automatically and the field cann
 
 The value affects, among other things:
 
-- QTF filtering,
-- the antenna-sector display on the station map,
-- priority-score calculation,
-- the AP timeline, and
-- the `MYQTF` variable.
+*   QTF filtering,
+*   the antenna-sector display on the station map,
+*   priority-score calculation,
+*   the AP timeline, and
+*   the `MYQTF` variable.
 
----
+***
 
 ## Table Widths and Truncated Cell Values
 
@@ -174,7 +170,7 @@ Web addresses beginning with `http://`, `https://` or `www.` are displayed as li
 
 This avoids having to move the divider merely to read an individual long message. The divider can, of course, still be adjusted if a permanently wider message area is required.
 
----
+***
 
 ## Filters and Reachability Controls
 
@@ -187,7 +183,7 @@ The filter bar is located above the chat-member table. Filters can be combined; 
 | Control | Effect |
 |---|---|
 | **Show only QTF** | Shows only stations inside the selected antenna direction and configured beamwidth |
-| **Show only QRB [km] <=** | Limits the list to the entered maximum distance |
+| **Show only QRB \[km] <=** | Limits the list to the entered maximum distance |
 | **Find** | Filters by a complete or partial callsign |
 | **wkd** | Hides base callsigns already worked on at least one supported band |
 | individual band buttons | Hide stations already worked on that band or marked NOT QRV there |
@@ -211,8 +207,8 @@ The station remains visible regardless of this colour marker. **Reset filters** 
 
 The **Reachability** dropdown selects the band used by the Tropo column, the Tropo filter and an explicitly requested path calculation.
 
-- **Auto** derives the band from the station’s current QRG, band information in its name field and the supported chat category.
-- An explicitly selected band overrides this automatic choice for the Reachability calculation.
+*   **Auto** derives the band from the station’s current QRG, band information in its name field and the supported chat category.
+*   An explicitly selected band overrides this automatic choice for the Reachability calculation.
 
 Changing the dropdown does not start a calculation for the entire user list. With an online elevation-data source, that would be unnecessarily slow and multiply the number of external API requests.
 
@@ -222,22 +218,22 @@ Changing the dropdown does not start a calculation for the entire user list. Wit
 
 **Reset filters** clears:
 
-- the QTF filter,
-- the QRB filter,
-- the callsign search field,
-- all Worked and band filters,
-- **Inactive stations**,
-- **Only new grids**,
-- **New bands**,
-- **Tropo >=0dB**, and
-- **AS next 5m**.
+*   the QTF filter,
+*   the QRB filter,
+*   the callsign search field,
+*   all Worked and band filters,
+*   **Inactive stations**,
+*   **Only new grids**,
+*   **New bands**,
+*   **Tropo >=0dB**, and
+*   **AS next 5m**.
 
 The internal filter predicates are explicitly cleared as well. Resetting only the visible toggle buttons would not be sufficient.
 
 The following settings are retained:
 
-- **Grid color**, because it is a display option, and
-- the **Reachability** selection, because it selects the calculation band rather than directly filtering the table.
+*   **Grid color**, because it is a display option, and
+*   the **Reachability** selection, because it selects the calculation band rather than directly filtering the table.
 
 ### Behaviour in a Narrow View
 
@@ -247,7 +243,7 @@ When the middle divider is moved to the right and the chat-member area becomes n
 
 In plain terms: the filters determine the table contents, but no longer enforce the minimum width of the entire right-hand side.
 
----
+***
 
 ## Station Info Panel (Further Info)
 
@@ -255,10 +251,10 @@ The lower-right panel combines the messages associated with the selected station
 
 The selected filter controls which of these messages are displayed. Under **Settings → GUI**, the default filter can be set to:
 
-- all messages,
-- private messages to the local station,
-- private messages to other stations, or
-- public messages.
+*   all messages,
+*   private messages to the local station,
+*   private messages to other stations, or
+*   public messages.
 
 This setting changes the Further Info display only. Messages are neither discarded nor removed from the other message tables, and the filter can be changed at any time for the currently selected station.
 
@@ -291,7 +287,7 @@ The proposed band is derived from recent QRG and name information for the statio
 
 The complete derivation and limitations are described under [Skeds and Sked Reminders](en-Features#skeds-and-sked-reminders).
 
----
+***
 
 ## Priority List
 
@@ -315,14 +311,14 @@ New messages, AirScout data, skeds and status changes request a new calculation.
 
 Calculation and limitations: [Priority Score and Priority List](en-Features#priority-score-and-priority-list-from-v140).
 
----
+***
 
 ## Station Map
 
 The station map can be opened in two ways:
 
-- **Windows → Show / hide station map** opens or closes the map window.
-- **Show on map** in the **Further Info** panel opens the map and focuses the selected station.
+*   **Windows → Show / hide station map** opens or closes the map window.
+*   **Show on map** in the **Further Info** panel opens the map and focuses the selected station.
 
 The map uses the stations which remain visible after applying the current user-list filters. Its header shows the number of displayed stations and indicates a filtered view with `filtered view active`.
 
@@ -332,10 +328,10 @@ The map uses the stations which remain visible after applying the current user-l
 
 A single station marker can be selected directly. KST4Contest then:
 
-1. selects the corresponding chat member,
-2. scrolls the main user list to that entry,
-3. updates the **Further Info** panel, and
-4. prepares the complete visible callsign as the `/cq` recipient.
+1.  selects the corresponding chat member,
+2.  scrolls the main user list to that entry,
+3.  updates the **Further Info** panel, and
+4.  prepares the complete visible callsign as the `/cq` recipient.
 
 Chat logins with the same normalised base callsign and position may share one marker. They nevertheless remain separate message targets inside KST4Contest.
 
@@ -347,12 +343,12 @@ This switch controls only the spatial clusters on screen. Active chat variants o
 
 For a selected station, the header additionally shows:
 
-- the complete callsign,
-- locator,
-- QRB and QTF,
-- detected active bands,
-- any available `B+` band opportunity, and
-- the most recently known QRGs.
+*   the complete callsign,
+*   locator,
+*   QRB and QTF,
+*   detected active bands,
+*   any available `B+` band opportunity, and
+*   the most recently known QRGs.
 
 Long header content is shortened. The complete text remains available in its tooltip.
 
@@ -362,11 +358,11 @@ Long header content is shortened. The complete text remains available in its too
 
 It:
 
-- clears the selected station,
-- clears the selection in the main user list,
-- removes the connection line to the remote station,
-- discards a pending analysis for the previous station, and
-- removes the right-hand analysis panel.
+*   clears the selected station,
+*   clears the selection in the main user list,
+*   removes the connection line to the remote station,
+*   discards a pending analysis for the previous station, and
+*   removes the right-hand analysis panel.
 
 The map itself remains at the previously selected position and zoom level. This function is therefore not a geographical reset to the local station.
 
@@ -380,9 +376,9 @@ Selecting another individual marker restores the station selection and analysis 
 
 This requires:
 
-- the local DX Cluster server to be enabled,
-- at least one connected cluster client, and
-- a usable QRG for the selected station.
+*   the local DX Cluster server to be enabled,
+*   at least one connected cluster client, and
+*   a usable QRG for the selected station.
 
 The spot is not sent to a public Internet cluster.
 
@@ -390,15 +386,15 @@ The spot is not sent to a public Internet cluster.
 
 The terrain profile is displayed below the map. The right-hand analysis panel includes, among other things:
 
-- the data source and number of elevation samples,
-- the analysis frequency,
-- the Earth-curvature or refraction model,
-- radio and terrain horizons,
-- Fresnel-zone clearance,
-- detected obstructions,
-- the link budget,
-- estimated received power, and
-- a summarised path assessment.
+*   the data source and number of elevation samples,
+*   the analysis frequency,
+*   the Earth-curvature or refraction model,
+*   radio and terrain horizons,
+*   Fresnel-zone clearance,
+*   detected obstructions,
+*   the link budget,
+*   estimated received power, and
+*   a summarised path assessment.
 
 The analysis uses the same centrally derived band as the Reachability functions. A band explicitly selected in the **Reachability** dropdown is taken into account.
 
@@ -420,7 +416,7 @@ The divider between the map and detail panel can be moved horizontally. Longer v
 
 Detailed derivation and limitations: [Station Map and Path Analysis](en-Features#station-map-and-path-analysis-from-v141).
 
----
+***
 
 ## Global Message Tabs and Monitor Window
 
@@ -461,36 +457,37 @@ The main-window tabs and separate monitor window use the same underlying data. H
 
 Derivation and limitations: [Global Message Views](en-Features#global-message-views).
 
----
+***
 
 ## Menu
 
 ### File
 
-- **Connect to …** starts the connection using the settings already applied in KST4Contest.
-- **Disconnect** terminates the current ON4KST connection without closing KST4Contest.
-- **Exit + disconnect** terminates the connection and then closes the programme.
+*   **Connect to …** starts the connection using the settings already applied in KST4Contest.
+*   **Disconnect** terminates the current ON4KST connection without closing KST4Contest.
+*   **Exit + disconnect** terminates the connection and then closes the programme.
 
 The Connect and Disconnect entries are enabled or disabled according to the current connection state.
 
 ### Options
 
-- **Set QRG as name in Chat (main category)** sends `/SETNAME` containing the current `MYQRG` to the primary chat category.
-- **Show me as away in chat** sends `/AWAY`.
-- **Show me as active in chat** sends `/BACK`.
-- **Show options** shows or hides the settings window.
+*   **Set QRG as name in Chat (main category)** sends `/SETNAME` containing the current `MYQRG` to the primary chat category.
+*   **Show me as away in chat** sends `/AWAY`.
+*   **Show me as active in chat** sends `/BACK`.
+*   **Show options** shows or hides the settings window.
 
 Functions which communicate with the server are available only after the ON4KST connection has been established completely.
 
 ### Windows
 
-- **Hide cluster / stranger QSOs** and **Show cluster / stranger QSOs** hide or restore the separate cluster and QSO monitor window.
-- **hide options** and **show options** hide or restore the settings window.
-- **Use dark mode design** activates the dark colour scheme.
-- **Use default mode design** restores the standard light colour scheme.
-- **Show / hide station map** opens or closes the separate station-map and path-analysis window.
+*   **Hide cluster / stranger QSOs** and **Show cluster / stranger QSOs** hide or restore the separate cluster and QSO monitor window.
+*   **hide options** and **show options** hide or restore the settings window.
+*   **Use dark mode design** activates the dark colour scheme for the running session.
+*   **Use default mode design** restores the standard light colour scheme for the running session.
+    The startup colour scheme is set per profile on the **GUI** settings tab under **Design**.
+*   **Show / hide station map** opens or closes the separate station-map and path-analysis window.
 
----
+***
 
 ## Window Sizes and Dividers
 
@@ -502,12 +499,11 @@ The other programme windows do not currently use this additional size restrictio
 
 If the layout has become inconvenient, first move the dividers and column widths back to usable positions. Deleting the configuration file also resets the UI values, but it removes the other stored programme settings as well. It should therefore be used only when the interface cannot be restored in another way.
 
-
----
+***
 
 ## Operating Tips
 
-- **Keep the settings window open**: This provides quick access to the beacon controls.
-- **Right-click in the user list**: Opens the snippet menu and additional actions, including QRZ.com profiles and NOT-QRV marks.
-- **Press Enter while working in the chat**: If the send field contains text, Enter sends it directly even when another control has focus.
-- **Stop the beacon while scanning**: Disable the beacon while moving through frequencies to avoid flooding the chat with unnecessary messages.
+*   **Keep the settings window open**: This provides quick access to the beacon controls.
+*   **Right-click in the user list**: Opens the snippet menu and additional actions, including QRZ.com profiles and NOT-QRV marks.
+*   **Press Enter while working in the chat**: If the send field contains text, Enter sends it directly even when another control has focus.
+*   **Stop the beacon while scanning**: Disable the beacon while moving through frequencies to avoid flooding the chat with unnecessary messages.

@@ -6,7 +6,7 @@ KST4Contest distinguishes between shortcut buttons, text snippets and variables.
 
 Inserted text remains visible in the send field and can be checked or edited before transmission.
 
----
+***
 
 ## Overview
 
@@ -32,7 +32,7 @@ pse call me at MYQRGSHORT
 
 instead uses the QRG stored in KST4Contest when the button is pressed.
 
----
+***
 
 ## Shortcut Buttons
 
@@ -66,7 +66,7 @@ is highlighted as well. Pressing it resolves `MYQRG` and inserts the resulting s
 
 The order of the entries in the settings determines the button order in the main window. Editing, sorting and saving are described under [Configuration – Shortcut Settings](en-Configuration#shortcut-settings).
 
----
+***
 
 ## Text Snippets
 
@@ -74,10 +74,10 @@ Snippets are configured under **Preferences → Snippet Settings**. They are int
 
 Snippets can be opened:
 
-- by right-clicking a station in the user list,
-- by right-clicking a public message,
-- by right-clicking a private message, or
-- with `Ctrl+1` through `Ctrl+0` for the first ten entries in the snippet list.
+*   by right-clicking a station in the user list,
+*   by right-clicking a public message,
+*   by right-clicking a private message, or
+*   with `Ctrl+1` through `Ctrl+0` for the first ten entries in the snippet list.
 
 ### Using the Context Menu
 
@@ -105,8 +105,8 @@ If no station is selected, or no snippet exists for the selected key combination
 
 The prepared text is not sent automatically:
 
-- `Enter` or **TX** sends the message.
-- `Esc` clears the send field.
+*   `Enter` or **TX** sends the message.
+*   `Esc` clears the send field.
 
 ### Keyboard Mapping
 
@@ -126,7 +126,7 @@ KST4Contest does not define a mandatory set of default snippets. The useful text
 
 Editing, sorting and saving are described under [Configuration – Snippet Settings](en-Configuration#snippet-settings).
 
----
+***
 
 ## Variables
 
@@ -134,16 +134,16 @@ Variables are reserved placeholders within message text. They must be written in
 
 Variables can be used in:
 
-- shortcuts,
-- snippets,
-- beacon texts, and
-- message text entered or pasted directly into the send field.
+*   shortcuts,
+*   snippets,
+*   beacon texts, and
+*   message text entered or pasted directly into the send field.
 
 Variables in a shortcut or snippet are resolved when the text is inserted into the send field. Variables entered or pasted directly into the send field are resolved immediately before the message is placed in the transmission queue.
 
 Station-specific variables always use the currently selected station. KST4Contest does not derive this station from a `/cq` destination entered manually in the message text.
 
----
+***
 
 ## Global Variables
 
@@ -215,7 +215,7 @@ ant 135 deg
 
 The direction is not converted into compass terms such as `north`, `north-east` or `south-west`.
 
----
+***
 
 ## Variables for the Selected Station
 
@@ -279,19 +279,19 @@ If no station is selected, `QRZNAME`, `FIRSTAP` and `SECONDAP` remain visible in
 
 A visible unresolved placeholder is clearer than a formally complete message which silently lacks important information. Before transmission, check that the intended station is selected and that all required variables have been resolved.
 
----
+***
 
 ## Variables in the Beacon
 
 A public beacon has no selected remote station. It can therefore use only global variables:
 
-- `MYQRG`
-- `MYQRGSHORT`
-- `SECONDQRG`
-- `MYLOCATOR`
-- `MYLOCATORSHORT`
-- `MYCALL`
-- `MYQTF`
+*   `MYQRG`
+*   `MYQRGSHORT`
+*   `SECONDQRG`
+*   `MYLOCATOR`
+*   `MYLOCATORSHORT`
+*   `MYCALL`
+*   `MYQTF`
 
 `QRZNAME`, `FIRSTAP` and `SECONDAP` are not resolved in a beacon and should not be used there.
 
@@ -311,16 +311,16 @@ Global variables are evaluated again on every timer run. A QRG updated by the lo
 
 The fully resolved beacon text:
 
-- must contain at least one valid character,
-- must not exceed 120 characters,
-- must not contain the protocol separator `|`, and
-- must not contain line breaks.
+*   must contain at least one valid character,
+*   must not exceed 120 characters,
+*   must not contain the protocol separator `|`, and
+*   must not contain line breaks.
 
 If the text is empty or invalid when transmission is due, that beacon run is skipped.
 
 The interval, activation and behaviour of both categories are described under [Configuration – Beacon Settings](en-Configuration#beacon-settings).
 
----
+***
 
 ## Example Snippet Workflow
 
@@ -332,12 +332,12 @@ Hi QRZNAME, pse sked? I call at MYQRGSHORT
 
 The workflow can then look like this:
 
-1. Select `DL1ABC-432` in the user list.
-2. Press `Ctrl+1`.
-3. KST4Contest prepares the directed message and resolves its variables.
-4. Check the complete text in the send field.
-5. If the remote station has proposed another QRG, edit the text accordingly.
-6. Press `Enter` or **TX** to send the message.
+1.  Select `DL1ABC-432` in the user list.
+2.  Press `Ctrl+1`.
+3.  KST4Contest prepares the directed message and resolves its variables.
+4.  Check the complete text in the send field.
+5.  If the remote station has proposed another QRG, edit the text accordingly.
+6.  Press `Enter` or **TX** to send the message.
 
 The result may be:
 
@@ -347,7 +347,7 @@ The result may be:
 
 The complete callsign determines the recipient. The selected chat category determines the transmission path. Variables reduce repeated typing, but they do not decide whether the inserted information still matches the current operating situation.
 
----
+***
 
 ## Limits of Variable Resolution
 
@@ -355,17 +355,17 @@ Variables reflect the information available to KST4Contest at the time they are 
 
 In particular:
 
-- A QRG supplied by the logging software may have changed in the meantime.
-- A manually entered QRG remains active until it is changed again.
-- `MYQRG` remains the QRG of the primary category even if a station from the second category is selected.
-- The selected station may differ from a `/cq` destination entered manually.
-- AirScout may not provide current aircraft data for the path in question.
-- Station-specific variables remain visible when no station is selected.
-- Inserted text is not checked automatically for operational correctness.
+*   A QRG supplied by the logging software may have changed in the meantime.
+*   A manually entered QRG remains active until it is changed again.
+*   `MYQRG` remains the QRG of the primary category even if a station from the second category is selected.
+*   The selected station may differ from a `/cq` destination entered manually.
+*   AirScout may not provide current aircraft data for the path in question.
+*   Station-specific variables remain visible when no station is selected.
+*   Inserted text is not checked automatically for operational correctness.
 
 The send field therefore remains editable after a shortcut or snippet has been inserted. Variables avoid repeated input; the final check remains the operator's responsibility.
 
----
+***
 
 ## Use During a Contest
 

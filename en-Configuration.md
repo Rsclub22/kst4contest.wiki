@@ -6,7 +6,7 @@ After the first start, the **settings window** opens – this is the central sta
 
 > **Important**: Use **Save Settings** for functional settings which should remain in effect after the next start. KST4Contest saves layout changes such as window sizes, divider positions and table-column widths automatically. The shared file is `~/.praktiKST/preferences.xml` on Linux and macOS and `%USERPROFILE%\.praktiKST\preferences.xml` (or `C:\Users\<Username>\.praktiKST\preferences.xml`) on Windows.
 
----
+***
 
 ## Station Settings
 
@@ -30,12 +30,12 @@ The **My station uses …** checkboxes define the bands available in the current
 
 This selection controls more than the visible band columns. It is also used for:
 
-- the per-band Worked and NOT-QRV filters,
-- the NOT-QRV controls visible in the **Further Info** panel,
-- the `a` and `B+` band-opportunity calculation,
-- the **New bands** filter,
-- the band-upgrade hint after a log entry, and
-- band-specific priority and Reachability functions.
+*   the per-band Worked and NOT-QRV filters,
+*   the NOT-QRV controls visible in the **Further Info** panel,
+*   the `a` and `B+` band-opportunity calculation,
+*   the **New bands** filter,
+*   the band-upgrade hint after a log entry, and
+*   band-specific priority and Reachability functions.
 
 After a change, click **Save Settings** and restart KST4Contest. Band columns and several related controls are created while the user interface is being built and are therefore not added or removed completely during the current session.
 
@@ -45,9 +45,9 @@ Enter the complete horizontal beamwidth of the local antenna in degrees. KST4Con
 
 The value is used for:
 
-- the QTF filter in the user list;
-- the display of the local antenna corridor; and
-- the assumed beamwidth of a remote station when [deriving directional opportunities](en-Features#directional-opportunities-from-directed-messages).
+*   the QTF filter in the user list;
+*   the display of the local antenna corridor; and
+*   the assumed beamwidth of a remote station when [deriving directional opportunities](en-Features#directional-opportunities-from-directed-messages).
 
 The final use is deliberately an approximation. ON4KST transmits neither the antenna being used nor its beamwidth. KST4Contest therefore uses the local value as a practical assumption for the remote station.
 
@@ -85,17 +85,17 @@ The current QTF, configured antenna beamwidth and default maximum QRB affect the
 
 For the terrain profile, KST4Contest uses the antenna heights, elevation model and Earth curvature with a fixed effective Earth-radius factor of `k = 4/3`. The link budget additionally includes:
 
-- distance and the current analysis frequency,
-- transmit powers and antenna gains in both directions,
-- frequency-dependent estimated feeder losses,
-- free-space path loss, and
-- a rough additional loss caused by the relevant obstruction in the terrain profile.
+*   distance and the current analysis frequency,
+*   transmit powers and antenna gains in both directions,
+*   frequency-dependent estimated feeder losses,
+*   free-space path loss, and
+*   a rough additional loss caused by the relevant obstruction in the terrain profile.
 
 The calculation is performed in both directions. The weaker direction determines the common SSB or CW margin. Optimistic power or antenna values therefore improve the displayed result, but they do not improve the real radio path.
 
 The results remain engineering estimates. Current propagation conditions, local obstructions, vegetation, buildings, interference and unknown station parameters can change the actual result considerably. Operation, frequency selection and the limits of the calculation are described under [Station Map and Path Analysis](en-Features#station-map-and-path-analysis-from-v141).
 
----
+***
 
 ## Server Settings (from v1.31)
 
@@ -114,7 +114,7 @@ The port must be between `1` and `65535`. An invalid entry is rejected and repla
 
 Changing either value does not alter an existing TCP connection. Disconnect and reconnect the chat, or restart KST4Contest. Then use **Save Settings** so that the values are retained for the next program start.
 
----
+***
 
 ## Log Sync Settings
 
@@ -140,7 +140,7 @@ All enabled input paths may be used in parallel and identical reports do not cre
 
 Configuration of the individual logging applications, band and locator handling, and the Win-Test sked handover are described under [Log Synchronisation](en-Log-Sync).
 
----
+***
 
 ## TRX Sync Settings
 
@@ -205,10 +205,10 @@ In a multi-operator setup, set the filter to the station name of the operating p
 
 The synchronised QRG can be used in every text processed by the common KST4Contest variable resolver. This includes:
 
-- the send field,
-- shortcuts,
-- snippets, and
-- automatic beacons.
+*   the send field,
+*   shortcuts,
+*   snippets, and
+*   automatic beacons.
 
 `MYQRG` contains the complete QRG of the first chat category. `MYQRGSHORT` uses only its first seven characters. `SECONDQRG` contains the separately entered QRG of the second chat category.
 
@@ -234,16 +234,16 @@ If the general RadioInfo listener and Win-Test synchronisation are enabled at th
 
 For a setup containing several radios:
 
-- QSO packets may be received from several logging applications.
-- Frequency packets should only be transmitted by the source which is intended to control `MYQRG`.
-- A Win-Test network should additionally use the station-name filter.
-- If two completely independent QRG synchronisations are required, two separate KST4Contest instances provide the clearer arrangement.
+*   QSO packets may be received from several logging applications.
+*   Frequency packets should only be transmitted by the source which is intended to control `MYQRG`.
+*   A Win-Test network should additionally use the station-name filter.
+*   If two completely independent QRG synchronisations are required, two separate KST4Contest instances provide the clearer arrangement.
 
 In other words, combining several Worked sources is useful. Combining several simultaneously transmitting frequency sources merely creates a contest over which packet arrived last.
 
 Click **Save Settings** after completing the configuration.
 
----
+***
 
 ## AirScout Settings
 
@@ -274,11 +274,11 @@ KST4Contest sends AirScout packets to the broadcast address `255.255.255.255`. N
 
 The sources are evaluated in this order:
 
-1. the most recently detected QRG of the remote station, provided that it is no more than 30 minutes old,
-2. one unambiguous complete QRG in the name field of an active chat entry,
-3. unambiguous band designators in the name field,
-4. 432 MHz if the same station is active in both the VHF/UHF and Microwave categories and 432 MHz is enabled for the local station,
-5. the lowest locally enabled band belonging to the supported chat category.
+1.  the most recently detected QRG of the remote station, provided that it is no more than 30 minutes old,
+2.  one unambiguous complete QRG in the name field of an active chat entry,
+3.  unambiguous band designators in the name field,
+4.  432 MHz if the same station is active in both the VHF/UHF and Microwave categories and 432 MHz is enabled for the local station,
+5.  the lowest locally enabled band belonging to the supported chat category.
 
 Active chat variants of the same base callsign are evaluated together. Entries such as `CALLSIGN`, `CALLSIGN-2` and `CALLSIGN-432` can therefore contribute to the same band decision while remaining separate chat members for message processing.
 
@@ -344,11 +344,11 @@ KST4Contest starts the first periodical AirScout request approximately ten secon
 
 An active station is included only if:
 
-- a usable callsign is available,
-- a locator is available,
-- its distance has been calculated,
-- its distance is below the configured **Maximum QRB**, and
-- a usable band can be determined.
+*   a usable callsign is available,
+*   a locator is available,
+*   its distance has been calculated,
+*   its distance is below the configured **Maximum QRB**, and
+*   a usable band can be determined.
 
 Several active chat entries of the same base callsign do not create a separate identical path calculation for every suffix. The returned AirScout information is subsequently assigned to the corresponding active chat variants.
 
@@ -358,11 +358,11 @@ This selection does more than reduce network traffic. It also prevents AirScout 
 
 The following changes are used for new packets immediately after leaving the input field or changing the checkbox:
 
-- enabling or disabling the AirScout integration,
-- server identifier,
-- client identifier,
-- automatic or fixed band selection, and
-- the forced band value.
+*   enabling or disabling the AirScout integration,
+*   server identifier,
+*   client identifier,
+*   automatic or fixed band selection, and
+*   the forced band value.
 
 After changing the UDP port, disconnect and reconnect the chat or restart KST4Contest. The existing UDP receiver otherwise remains bound to the previous port.
 
@@ -370,7 +370,7 @@ Click **Save Settings** afterwards to retain the configuration.
 
 AirScout setup, aircraft display and the meaning of the returned AP information are described under [AirScout Integration](en-AirScout-Integration).
 
----
+***
 
 ## Notification Settings
 
@@ -378,9 +378,9 @@ AirScout setup, aircraft display and the meaning of the returned AP information 
 
 The three audio functions work independently:
 
-1. **Simple sounds**: Plays short cues for new private messages, detected directional opportunities, sked reminders and `BAND+` hints.
-2. **CW announcement**: Spells the sender's callsign in CW for a new private message.
-3. **Phonetic announcement**: Speaks the sender's callsign phonetically for a new private message.
+1.  **Simple sounds**: Plays short cues for new private messages, detected directional opportunities, sked reminders and `BAND+` hints.
+2.  **CW announcement**: Spells the sender's callsign in CW for a new private message.
+3.  **Phonetic announcement**: Speaks the sender's callsign phonetically for a new private message.
 
 Each function can be enabled separately. CW and phonetic output can also be active at the same time.
 
@@ -421,10 +421,10 @@ The **Enable the local DX Cluster server …** checkbox starts or stops the loca
 
 The following settings and controls belong to the local DX cluster output:
 
-- **TCP port**: Port on which KST4Contest accepts connections from DX cluster clients. The default is `8000`. Changing the port while the server is running restarts it on the new port. The logger must then reconnect to that port.
-- **Fallback band for relative QRG detection**: The global fallback band described above. The test spot uses `.300` on this band. Actual spots use the QRG detected for the respective sender.
-- **Spotter callsign**: Callsign shown as the spotter in generated DX cluster entries. A callsign different from the contest callsign should be used. Some logging programs filter spots apparently sent by the local station or treat them differently from external spots.
-- **Send test spot**: Sends the following entry to every currently connected DX cluster client:
+*   **TCP port**: Port on which KST4Contest accepts connections from DX cluster clients. The default is `8000`. Changing the port while the server is running restarts it on the new port. The logger must then reconnect to that port.
+*   **Fallback band for relative QRG detection**: The global fallback band described above. The test spot uses `.300` on this band. Actual spots use the QRG detected for the respective sender.
+*   **Spotter callsign**: Callsign shown as the spotter in generated DX cluster entries. A callsign different from the contest callsign should be used. Some logging programs filter spots apparently sent by the local station or treat them differently from external spots.
+*   **Send test spot**: Sends the following entry to every currently connected DX cluster client:
 
 ```text
 Spotted callsign: DO5AMF
@@ -440,15 +440,15 @@ The comment is a deliberately retained Easter egg. It has no technical meaning a
 
 The test works only if
 
-1. KST4Contest is connected to the ON4KST chat,
-2. the local DX cluster server is enabled, and
-3. at least one DX cluster client is connected to KST4Contest.
+1.  KST4Contest is connected to the ON4KST chat,
+2.  the local DX cluster server is enabled, and
+3.  at least one DX cluster client is connected to KST4Contest.
 
 KST4Contest does not generate a spot for every frequency found in the chat. An actual spot is created only when a directed message between two stations indicates a relevant antenna direction for the local station and a usable frequency is known for the sender.
 
 The complete derivation and logger setup are described under [Built-in DX Cluster Server](en-DX-Cluster-Server).
 
----
+***
 
 ### Band Upgrade Hint after a Log Entry
 
@@ -456,11 +456,11 @@ After receiving a log entry from UCXLog or Win-Test, KST4Contest can check wheth
 
 The check uses the same derivation as the `a` and `B+` display:
 
-1. the bands enabled in the local station settings,
-2. QRGs detected for the remote station during the previous 30 minutes,
-3. explicit band designators in the name fields of its active chat entries,
-4. stored per-band Worked marks, and
-5. manually assigned NOT-QRV marks.
+1.  the bands enabled in the local station settings,
+2.  QRGs detected for the remote station during the previous 30 minutes,
+3.  explicit band designators in the name fields of its active chat entries,
+4.  stored per-band Worked marks, and
+5.  manually assigned NOT-QRV marks.
 
 Active chat variants of the same normalised callsign are evaluated together. NOT-QRV takes precedence over an automatically detected QRG or band designator.
 
@@ -468,8 +468,8 @@ If at least one common and unworked band remains, the main window displays a bli
 
 The two options serve different purposes:
 
-- **Blink + sound …** enables the hint after a matching log entry.
-- **Priority boost …** additionally raises the score of stations which have already been worked on at least one band but still offer another common and unworked band.
+*   **Blink + sound …** enables the hint after a matching log entry.
+*   **Priority boost …** additionally raises the score of stations which have already been worked on at least one band but still offer another common and unworked band.
 
 The Priority Boost is only one factor in the complete calculation. Distance, antenna direction, recent activity, AirScout data, skeds and negative hints may still change the final order. Enabling the option therefore guarantees neither a particular score nor a particular position in the priority list.
 
@@ -477,12 +477,11 @@ The other score weights currently have no separate user-interface controls. Seve
 
 The complete calculation is described under [Priority Score and Priority List](en-Features#priority-score-and-priority-list-from-v140).
 
-
 The hint requires a log-synchronisation source which provides band information. The file-based callsign interpreter sees callsigns only and cannot reliably identify the band of the QSO which has just been logged.
 
 Further explanation: [Band Upgrade Hint after a Log Entry](en-Features#band-upgrade-hint-after-a-log-entry).
 
----
+***
 
 ## Shortcut Settings
 
@@ -506,26 +505,25 @@ The exact entries `MYQRG` and `SECONDQRG` are additionally highlighted as QRG bu
 
 The shortcut `/SETNAME MYQRG` is highlighted as well. When it is pressed, KST4Contest resolves `MYQRG` and inserts the complete server command into the send field. The command is not transmitted automatically and can still be checked before it is sent with `Enter` or **TX**.
 
-
 The order of the table determines the order of the buttons in the main window. Manage the entries as follows:
 
-1. **Add shortcut** creates a new entry at the beginning of the list and immediately opens it for editing.
-2. Double-click an existing entry to edit it. Press `Enter` to accept the change.
-3. To remove an entry, delete its complete contents and confirm with `Enter`.
-4. Use **Move selected up** and **Move selected down** to change the position of the selected entry.
+1.  **Add shortcut** creates a new entry at the beginning of the list and immediately opens it for editing.
+2.  Double-click an existing entry to edit it. Press `Enter` to accept the change.
+3.  To remove an entry, delete its complete contents and confirm with `Enter`.
+4.  Use **Move selected up** and **Move selected down** to change the position of the selected entry.
 
 Changes appear in the main window immediately. Use **Save Settings** afterwards if they should remain available after the next program start.
 
----
+***
 
 ## Snippet Settings
 
 Snippets are longer text blocks intended primarily for messages to a selected station. They can be opened through:
 
-- a right-click on a station in the user list;
-- a right-click on a message in the public chat table;
-- a right-click on a message in the PM table; or
-- `Ctrl+1` through `Ctrl+0` for the first ten entries in the snippet list.
+*   a right-click on a station in the user list;
+*   a right-click on a message in the public chat table;
+*   a right-click on a message in the PM table; or
+*   `Ctrl+1` through `Ctrl+0` for the first ten entries in the snippet list.
 
 The keyboard mapping follows the order of the table:
 
@@ -557,17 +555,17 @@ Variables are resolved when the snippet is inserted. Station-specific variables 
 
 The snippet list is edited in the same way as the shortcut list:
 
-1. **Add new snippet** creates a new entry at the beginning of the list.
-2. Double-click an existing entry to edit it.
-3. Press `Enter` to accept the change.
-4. Confirming an empty entry removes it.
-5. **Move selected up** and **Move selected down** change both the displayed order and the assignment to `Ctrl+1` through `Ctrl+0`.
+1.  **Add new snippet** creates a new entry at the beginning of the list.
+2.  Double-click an existing entry to edit it.
+3.  Press `Enter` to accept the change.
+4.  Confirming an empty entry removes it.
+5.  **Move selected up** and **Move selected down** change both the displayed order and the assignment to `Ctrl+1` through `Ctrl+0`.
 
 The context menus and keyboard mappings are updated immediately. Use **Save Settings** afterwards to store the modified list permanently.
 
 The complete list of available placeholders and their limitations is described under [Macros and Variables](en-Macros-and-Variables).
 
----
+***
 
 ## Beacon Settings
 
@@ -577,9 +575,9 @@ A beacon sends a public CQ message at regular intervals. It is intended for oper
 
 KST4Contest uses one shared timer for both chat categories. Each category nevertheless has its own enable setting and message template:
 
-- **Enable CQ beacon** enables the beacon for the respective category.
-- **Beacon message** contains the public message for that category.
-- **Shared beacon interval** sets the common interval used by both categories.
+*   **Enable CQ beacon** enables the beacon for the respective category.
+*   **Beacon message** contains the public message for that category.
+*   **Shared beacon interval** sets the common interval used by both categories.
 
 When both beacons are enabled, they are sent one after the other in their respective categories during the same timer run. The second beacon is only considered while the second category is enabled and fully synchronised in the same ON4KST session.
 
@@ -597,13 +595,13 @@ Both categories use the same timer. Separate intervals for the primary and secon
 
 A beacon may use the [global variables](en-Macros-and-Variables#variables-in-the-beacon) which depend only on the local station:
 
-- `MYQRG`
-- `MYQRGSHORT`
-- `SECONDQRG`
-- `MYLOCATOR`
-- `MYLOCATORSHORT`
-- `MYCALL`
-- `MYQTF`
+*   `MYQRG`
+*   `MYQRGSHORT`
+*   `SECONDQRG`
+*   `MYLOCATOR`
+*   `MYLOCATORSHORT`
+*   `MYCALL`
+*   `MYQTF`
 
 A suitable message for the primary chat category is:
 
@@ -629,10 +627,10 @@ KST4Contest validates both the configured template and the message which remains
 
 The following restrictions apply:
 
-- The final message must not be empty.
-- It must not exceed 120 characters.
-- The protocol separator `|` is not permitted.
-- Line breaks are not permitted.
+*   The final message must not be empty.
+*   It must not exceed 120 characters.
+*   The protocol separator `|` is not permitted.
+*   Line breaks are not permitted.
 
 An invalid entry is not accepted as the new beacon configuration. If a template becomes invalid only after resolving its variables, for example because the resulting text exceeds 120 characters, that beacon run is skipped.
 
@@ -646,7 +644,7 @@ In plain terms: the beacon saves work while calling CQ on a fixed QRG. It should
 
 Changes take effect during the current connection. Use **Save Settings** afterwards to retain the enable settings, message templates and interval for the next program start.
 
----
+***
 
 ## Messagehandling Settings (from v1.25)
 
@@ -711,6 +709,29 @@ If no QRG is available for the incoming category, KST4Contest does not send an i
 
 When both automatic-reply functions are enabled, the QRG reply takes precedence. A recognised QRG request does not additionally produce the general reply. If the required QRG is missing, KST4Contest does not fall back to the general answer.
 
+### Debug and contest history
+
+**Enable debug mode to file** is enabled by default and takes effect without restarting the application. The setting controls two separate files in the `.praktiKST` directory of the user profile:
+
+*   `kst4contest-errors.log` includes additional `INFO` and `FINE` diagnostics while debug mode is enabled. Warnings, errors and exceptions are written regardless of this setting.
+*   `Messagehistory.raw` records the complete ON4KST traffic of the current program session. It contains RX and TX traffic, including chat, private-message, user, status, control and keepalive frames.
+
+On Windows, the history is stored at `C:\Users\<YourName>\.praktiKST\Messagehistory.raw`; on Linux and macOS it is stored at `~/.praktiKST/Messagehistory.raw`.
+
+Each line contains exactly one event:
+
+```text
+UTC<TAB>RX|TX<TAB>RAW_FRAME
+```
+
+The UTC timestamp includes milliseconds. The third field is preserved unchanged except that the TCP line ending is not stored. Login frames remain recognisable for later analysis, but the password is replaced with `<REDACTED>`.
+
+When recording is initialised for a new program session, an existing non-empty `Messagehistory.raw` is archived as `Messagehistory-YYYYMMDD-HHMMSSZ.raw`. Reconnects and repeated enabling during the same program session do not create another archive. Disabling the setting stops recording immediately; enabling it again appends to the current file.
+
+The history is intended as a machine-readable basis for future replay and simulation tools. It contains the complete contest/session traffic and will normally include personal chat and station data. Inspect and handle the file accordingly before sharing it.
+
+The existing `client_settings_window_messagehandling.png` screenshot does not yet show the new checkbox and should be replaced during the next screenshot update.
+
 ### Protection against repeated replies
 
 Every automatically generated reply contains the fixed prefix:
@@ -725,10 +746,10 @@ A common two-minute cooldown additionally applies to both reply types. The coold
 
 This means:
 
-- `CALLSIGN-2` and `CALLSIGN-70` have separate cooldowns.
-- The same complete callsign can still receive an independent reply in another chat category.
-- A general reply also suppresses a QRG reply to the same callsign in the same category for two minutes.
-- A QRG reply likewise suppresses the general reply.
+*   `CALLSIGN-2` and `CALLSIGN-70` have separate cooldowns.
+*   The same complete callsign can still receive an independent reply in another chat category.
+*   A general reply also suppresses a QRG reply to the same callsign in the same category for two minutes.
+*   A QRG reply likewise suppresses the general reply.
 
 The cooldown starts only after KST4Contest has produced a complete, locally valid message and placed it in the transmit queue. A missing QRG, an empty general reply or a message rejected because of invalid characters does not start the cooldown. Once the missing information has been corrected, a valid reply can therefore be generated immediately.
 
@@ -738,16 +759,15 @@ Changes take effect during the current connection. Use **Save Settings** afterwa
 
 Further background: [Automatic Replies to Private Messages](en-Features#automatic-replies-to-private-messages-from-v125).
 
----
-
+***
 
 ## Win-Test Network Listener (from v1.31)
 
 The Win-Test network listener processes the native Win-Test UDP protocol. It is independent of the general QSO UDP listener on port `12060` and has three separate tasks:
 
-- processing QSOs including band and locator information,
-- processing STATUS packets for the local QRG, and
-- handing skeds over to the Win-Test network.
+*   processing QSOs including band and locator information,
+*   processing STATUS packets for the local QRG, and
+*   handing skeds over to the Win-Test network.
 
 ### Log sync settings
 
@@ -782,7 +802,7 @@ Click **Save Settings** after making changes so that the port, station name, bro
 
 Data handling and QRG selection: [Log Synchronisation – Win-Test](en-Log-Sync#win-test)
 
----
+***
 
 ## PSTRotator Settings (from v1.31, fully configurable from v1.40)
 
@@ -825,12 +845,12 @@ While PSTRotator integration is enabled, the QTF field in the main window is the
 
 This QTF is used by:
 
-- the direction filter;
-- the derivation of direction opportunities;
-- the Priority Score;
-- the antenna sector on the station map;
-- the AP and sked timeline; and
-- the `MYQTF` variable.
+*   the direction filter;
+*   the derivation of direction opportunities;
+*   the Priority Score;
+*   the antenna sector on the station map;
+*   the AP and sked timeline; and
+*   the `MYQTF` variable.
 
 A received rotator position is therefore more than a displayed value. It changes several functions which depend on the current antenna direction.
 
@@ -842,7 +862,7 @@ The enable setting, host and port are evaluated when the rotator connection is s
 
 Use **Save Settings** afterwards so that the values are restored at the next program start.
 
----
+***
 
 ## Sniffer Settings (from v1.31)
 
@@ -885,9 +905,9 @@ A message which is already addressed directly to the local callsign remains a no
 
 Manage the list as follows:
 
-1. Press **Add monitored callsign** to add an entry.
-2. Double-click an existing entry to edit it and press `Enter` to apply the change.
-3. To remove an entry, delete the complete cell contents and press `Enter`.
+1.  Press **Add monitored callsign** to add an entry.
+2.  Double-click an existing entry to edit it and press `Enter` to apply the change.
+3.  To remove an entry, delete the complete cell contents and press `Enter`.
 
 The entered value may contain a visible KST suffix or portable components. KST4Contest normalises it to the base callsign before storing it. Different variants of the same base callsign are therefore treated as duplicates.
 
@@ -897,29 +917,29 @@ Changes to the list take effect immediately. Press **Save Settings** afterwards 
 
 Further background and the distinction from message routing: [QSO Sniffer](en-Features#qso-sniffer-from-v131).
 
----
+***
 
 ## GUI Settings: Band-Column Hints
 
 Two optional additions to the band columns can be enabled or disabled in the **GUI** tab:
 
-- **Show "o" in band columns …** displays an `o` if the four-character grid square has already been worked on the relevant band. Disabling the option does not delete any database records; it only hides the additional indicator in the band columns. `wkdany` is unaffected.
-- **Show "a" in band columns …** distinguishes a completely new callsign from a band opportunity involving a callsign already worked elsewhere. When disabled, both cases are displayed as `B+`. The band-opportunity calculation itself remains unchanged.
+*   **Show "o" in band columns …** displays an `o` if the four-character grid square has already been worked on the relevant band. Disabling the option does not delete any database records; it only hides the additional indicator in the band columns. `wkdany` is unaffected.
+*   **Show "a" in band columns …** distinguishes a completely new callsign from a band opportunity involving a callsign already worked elsewhere. When disabled, both cases are displayed as `B+`. The band-opportunity calculation itself remains unchanged.
 
 Changes are reflected in the current user interface immediately. Click **Save Settings** afterwards if they should persist after the next start.
 
 ![GUI settings for band-column hints](client_settings_window_gui.png)
 
----
+***
 
 ## Worked Station Database Settings
 
 The internal SQLite database stores contest-related state independently of the logging application's database:
 
-- the global Worked status of a callsign,
-- Worked status per band,
-- manually assigned NOT-QRV marks per band, and
-- worked four-character grid squares per band.
+*   the global Worked status of a callsign,
+*   Worked status per band,
+*   manually assigned NOT-QRV marks per band, and
+*   worked four-character grid squares per band.
 
 Worked marks from the Simplelogfile interpreter are the exception. They are copied from the selected file into runtime state only and are not persisted in SQLite. The file is the durable source and has no automatic contest reset. A database reset does not change or empty it; callsigns contained in the file are marked as worked again during the next periodic evaluation.
 
@@ -933,21 +953,78 @@ A reset is useful when you deliberately want to start with an empty contest stat
 
 Display and derivation: [Worked Callsigns, New Bands and New Grid Squares](en-Features#worked-callsigns-new-bands-and-new-grid-squares).
 
----
+***
+
+## Operator Profiles (from v1.50)
+
+Several operators sharing one computer need different callsigns, locators and layouts. An operator profile bundles exactly that: **every profile has its own `preferences.xml`, and therefore its own settings and its own window layout.**
+
+### Where the profiles live
+
+| Profile | Settings | Worked stations |
+|---|---|---|
+| **Default** | `~/.praktiKST/preferences.xml` | `~/.praktiKST/praktiKST.db` |
+| additional profiles | `~/.praktiKST/profiles/<profile ID>/preferences.xml` | shared, or `~/.praktiKST/profiles/<profile ID>/praktiKST.db` |
+
+On Windows the same files live below `%USERPROFILE%\.praktiKST\`.
+
+Everything else stays shared: audio files, colour schemes, DEM and terrain packages, the terrain profile cache (`terrainprofilecache.db`), the error log and the version information.
+
+The **Default** profile keeps using exactly the files an existing installation already has. **Upgrading to v1.50 moves, copies and rewrites nothing.** Anyone reinstalling an older KST4Contest release finds their configuration and their worked stations unchanged.
+
+### Shared or own worked stations
+
+When a profile is created you decide where its worked, NOT-QRV and grid data come from:
+
+*   **Own worked stations** (default): the profile gets its own, initially empty database. This is what two operators with different callsigns sharing a private computer want.
+*   **Common station database**: the profile uses `~/.praktiKST/praktiKST.db`, the same database as the **Default** profile. This is the **multi operator station** case: there is only one station log, so the worked state should be the same for every operator.
+
+Switching between the two settings moves no data. Worked data already collected stays where it was created. The three day expiry and the reset button always act on the database of the currently active profile.
+
+### Managing profiles
+
+The **Profiles** tab in the settings window lists all profiles with their name, the kind of worked data they use and when they were last used.
+
+*   **New profile...** creates a profile. It starts **without callsign and password**; both are entered afterwards on the **Station** tab.
+*   **Duplicate...** copies the complete configuration of the selected profile - antenna, locator, layout, beacon, integrations - **except callsign and password**. Worked stations are never copied.
+*   **Rename...** changes the displayed name only. Folders and files are untouched.
+*   **Delete...** removes the profile folder permanently. The **Default** profile and the currently active profile cannot be deleted. For a profile using the common station database, that database is left untouched.
+*   **Change worked stations...** switches between the common and an own database.
+*   **Switch to selected profile...** changes the profile while the application is running.
+
+### Choosing a profile at startup
+
+*   As long as only **one** profile exists, KST4Contest asks **nothing** at startup and starts exactly as before. No profile registry is created either; only creating the second profile writes `~/.praktiKST/profiles.xml`.
+*   From **two** profiles on, a small selection appears at startup. The last used profile is preselected, and **Enter** or a double click start immediately.
+*   The `--profile=<name>` argument skips the selection and starts the named profile directly. Both the profile ID and the displayed name are accepted, case insensitively. An unknown name produces a note and then the normal selection - startup is never refused.
+
+### Switching profiles while running
+
+**File > Switch operator profile...**, or the button on the **Profiles** tab, switches without restarting the program. After a confirmation the ON4KST connection is closed and the user interface is rebuilt with the settings and layout of the selected profile. The layout of the previous profile is saved first; settings not yet confirmed with **Save Settings** are lost.
+
+Once more than one profile exists, the main window title also shows the profile name.
+
+### A note about passwords
+
+As before, the ON4KST password is stored in clear text in the `preferences.xml` of each profile. On a shared computer, anyone with access to the user account can read the passwords of all profiles. Profiles separate configuration; they are **not** an access control mechanism.
+
+***
 
 ## Dark Mode (from v1.26)
 
-Enable Dark Mode through **Windows → Use dark mode design**. Use **Windows → Use default mode design** to restore the normal light colour scheme.
+Each operator profile sets its own startup colour scheme: on the **GUI** tab under **Design**, choose **Light mode** or **Dark mode**. The choice takes effect immediately and is stored in the profile's `preferences.xml` with **Save Settings**.
 
----
+For a quick change during operation, use **Windows → Use dark mode design** and **Windows → Use default mode design**. This switch only lasts until the next start or profile switch; after that the setting on the **GUI** tab applies again.
+
+***
 
 ## Saving Settings
 
 **Save Settings** stores functional settings and the complete current layout. Changes to window sizes and positions, relevant dividers, managed table-column widths and the **Group nearby stations** map setting are also saved automatically after a short delay. Any pending layout update is written when the programme exits.
 
-- Storage location: `~/.praktiKST/preferences.xml` on Linux and macOS and `%USERPROFILE%\.praktiKST\preferences.xml` (or `C:\Users\<Username>\.praktiKST\preferences.xml`) on Windows
-- The automatic layout writer does not copy functional changes which have not yet been confirmed with **Save Settings**.
-- Configuration version 6 adds optional column-width entries below `guiOptions`. Older `preferences.xml` files remain readable. Missing or invalid widths simply cause KST4Contest to calculate useful initial widths again.
-- Configuration version 7 adds `GUIstationMapClusteringEnabled` below `guiOptions`. If the entry is missing or unusable, spatial map clustering remains enabled.
-- Older programme versions ignore the additional XML entries. If an older version rewrites the complete file, column widths and the stored **Group nearby stations** choice may be lost.
-- If you encounter problems: delete the configuration file → KST4Contest will create a new one with default values.
+*   Storage location: `~/.praktiKST/preferences.xml` on Linux and macOS and `%USERPROFILE%\.praktiKST\preferences.xml` (or `C:\Users\<Username>\.praktiKST\preferences.xml`) on Windows
+*   The automatic layout writer does not copy functional changes which have not yet been confirmed with **Save Settings**.
+*   Configuration version 6 adds optional column-width entries below `guiOptions`. Older `preferences.xml` files remain readable. Missing or invalid widths simply cause KST4Contest to calculate useful initial widths again.
+*   Configuration version 7 adds `GUIstationMapClusteringEnabled` below `guiOptions`. If the entry is missing or unusable, spatial map clustering remains enabled.
+*   Older programme versions ignore the additional XML entries. If an older version rewrites the complete file, column widths and the stored **Group nearby stations** choice may be lost.
+*   If you encounter problems: delete the configuration file → KST4Contest will create a new one with default values.

@@ -4,7 +4,7 @@
 
 KST4Contest übernimmt gearbeitete Stationen aus dem Logprogramm und stellt daraus den globalen Worked-Status, bandbezogene Worked-Markierungen und – sofern ein Locator übertragen wurde – gearbeitete Großfelder bereit. Dafür gibt es drei Wege: den dateibasierten Simplelogfile-Interpreter, den allgemeinen QSO-UDP-Listener und den eigenen Win-Test-Netzwerk-Listener.
 
----
+***
 
 ![Log-Synchronisation Einstellungsfenster](client_settings_window_logsync.png)
 
@@ -20,7 +20,7 @@ Den Pfad der Textdatei im Reiter **Log sync** auswählen. Fehlt die Datei, legt 
 
 Der aus dem Simplelogfile abgeleitete Worked-Status wird nicht in der internen SQLite-Datenbank gespeichert. Die ausgewählte Datei ist die dauerhafte Quelle und wird auch nach einem Neustart erneut eingelesen. Der Interpreter setzt nur positive Worked-Markierungen; er entfernt während der laufenden Programmsitzung keine bereits gesetzte Markierung und führt beim Wechsel zu einem neuen Contest keinen automatischen Reset durch. Auch ein manueller Datenbank-Reset ändert oder leert das Simplelogfile nicht. Darin enthaltene Rufzeichen werden bei der nächsten Auswertung innerhalb einer Minute erneut als gearbeitet markiert. Vor jedem Contest sollte deshalb geprüft werden, ob das Logprogramm genau die aktuelle Contestdatei beschreibt.
 
----
+***
 
 ## Methode 2: Netzwerk-Listener für QSO-UDP-Pakete – empfohlen
 
@@ -32,7 +32,7 @@ KST4Contest muss zum Zeitpunkt der Übertragung laufen. Einige Logprogramme kön
 
 **Standardport:** `12060`
 
----
+***
 
 ## Unterstützte Logprogramme
 
@@ -43,9 +43,10 @@ KST4Contest muss zum Zeitpunkt der Übertragung laufen. Einige Logprogramme kön
 UCXLog sendet QSO-UDP-Pakete und Transceiver-Frequenzpakete.
 
 **Einstellungen in UCXLog:**
-- UDP-Broadcast aktivieren
-- IP-Adresse des KST4Contest-Computers eintragen (bei lokalem Betrieb: `127.0.0.1`)
-- Port: 12060 (Standard)
+
+*   UDP-Broadcast aktivieren
+*   IP-Adresse des KST4Contest-Computers eintragen (bei lokalem Betrieb: `127.0.0.1`)
+*   Port: 12060 (Standard)
 
 Grün markierte Felder in den UCXLog-Einstellungen beachten: IP und Port müssen eingetragen werden.
 
@@ -58,8 +59,9 @@ Hinweis für Multi-Setup (2 Computer, 2 Radios, eine KST4Contest-Instanz): Beide
 **Besonderheit**: QARTest kann das **vollständige Log** an KST4Contest senden (Schaltfläche „Invia log completo" in den QARTest-Einstellungen). Damit werden auch QSOs erfasst, die vor dem Start von KST4Contest geloggt wurden.
 
 **Einstellungen in QARTest:**
-- UDP-Broadcast und IP/Port wie UCXLog konfigurieren
-- „Invia log completo" für den vollständigen Log-Upload verwenden
+
+*   UDP-Broadcast und IP/Port wie UCXLog konfigurieren
+*   „Invia log completo" für den vollständigen Log-Upload verwenden
 
 *(„Buona funzionalità caro IK3QAR!" – DO5AMF)*
 
@@ -68,10 +70,11 @@ Hinweis für Multi-Setup (2 Computer, 2 Radios, eine KST4Contest-Instanz): Beide
 **Einstellungen in N1MM+:**
 
 In N1MM+ unter `Config → Configure Ports, Mode Control, Winkey, etc. → Broadcast Data`:
-- `Radio Info` aktivieren (für TRX-Sync/QRG)
-- `Contact Info` aktivieren (für QSO-Sync)
-- IP: `127.0.0.1` (oder IP des KST4Contest-Computers)
-- Port: 12060
+
+*   `Radio Info` aktivieren (für TRX-Sync/QRG)
+*   `Contact Info` aktivieren (für QSO-Sync)
+*   IP: `127.0.0.1` (oder IP des KST4Contest-Computers)
+*   Port: 12060
 
 Für den integrierten DX-Cluster-Server: N1MM+ als DX-Cluster-Client konfigurieren (Server: `127.0.0.1`, Port wie in KST4Contest eingestellt).
 
@@ -80,9 +83,10 @@ Für den integrierten DX-Cluster-Server: N1MM+ als DX-Cluster-Client konfigurier
 ![DXLog.net Konfiguration](dxlog_net_logsync.png)
 
 **Einstellungen in DXLog.net:**
-- UDP-Broadcast aktivieren
-- IP des KST4Contest-Computers eintragen (grün markierte Felder)
-- Port: 12060
+
+*   UDP-Broadcast aktivieren
+*   IP des KST4Contest-Computers eintragen (grün markierte Felder)
+*   Port: 12060
 
 Beim Broadcast des vollständigen Logbuchs verwendet DXLog.net `contactreplace` anstelle von `contactinfo`. KST4Contest verarbeitet beide Pakettypen. Damit können auch ältere QSOs übernommen werden, wenn der vollständige Broadcast ausgelöst wird, während KST4Contest läuft.
 
@@ -94,9 +98,9 @@ Win-Test wird über einen eigenen UDP-Listener für das native Win-Test-Netzwerk
 
 Bei einem neuen QSO übernimmt KST4Contest:
 
-- das geloggte Rufzeichen,
-- die native Win-Test-Band-ID und
-- einen gültigen Locator, sofern er im Paket enthalten ist.
+*   das geloggte Rufzeichen,
+*   die native Win-Test-Band-ID und
+*   einen gültigen Locator, sofern er im Paket enthalten ist.
 
 Die Band-IDs für 50 und 70 MHz werden ebenso verarbeitet wie die VHF-, UHF- und SHF-Bänder. Das Rufzeichen wird global und auf dem erkannten Band als gearbeitet markiert. Liegt zusätzlich ein Locator vor, wird dessen vierstelliges Großfeld für dieses Band gespeichert.
 
@@ -108,9 +112,9 @@ Win-Test sendet jedes neue QSO als Broadcast. QSOs, die vor dem Start von KST4Co
 
 Der Abgleich benötigt keine eigene Einstellung und keinen Bedienschritt:
 
-- Win-Test meldet mit `IHAVE`, welche QSO-Nummern welches Logs es führt.
-- KST4Contest fordert die fehlenden Bereiche mit `NEEDQSO` an, höchstens 50 QSOs pro Anfrage.
-- Win-Test beantwortet die Anfrage mit gewöhnlichen `ADDQSO`-Paketen. Sie werden genauso ausgewertet wie ein live geloggtes QSO.
+*   Win-Test meldet mit `IHAVE`, welche QSO-Nummern welches Logs es führt.
+*   KST4Contest fordert die fehlenden Bereiche mit `NEEDQSO` an, höchstens 50 QSOs pro Anfrage.
+*   Win-Test beantwortet die Anfrage mit gewöhnlichen `ADDQSO`-Paketen. Sie werden genauso ausgewertet wie ein live geloggtes QSO.
 
 Bereits gearbeitete Stationen erscheinen dadurch auch dann als gearbeitet, wenn KST4Contest erst während des Contests gestartet wird. Der Abgleich bleibt anschließend aktiv und holt auch einzelne Pakete nach, die im laufenden Betrieb verloren gegangen sind. Bereits bekannte QSOs werden erkannt und nicht erneut gespeichert.
 
@@ -126,9 +130,9 @@ Mit **Create sked** wird zunächst ein interner KST4Contest-Sked angelegt. Ist d
 
 Die QRG wird in folgender Reihenfolge bestimmt:
 
-1. KST4Contest sucht die neueste, höchstens 30 Minuten alte QRG der Gegenstation auf dem ausdrücklich ausgewählten Band. Dabei werden aktive Varianten desselben Basisrufzeichens gemeinsam ausgewertet.
-2. Fehlt eine solche QRG, wird die eigene QRG der Chat-Kategorie geprüft, in der der Sked angelegt wurde. Sie wird nur verwendet, wenn sie sich auswerten lässt und tatsächlich zum ausgewählten Band gehört.
-3. Kann auf keinem dieser Wege eine passende QRG ermittelt werden, wird kein `ADDSKED` gesendet.
+1.  KST4Contest sucht die neueste, höchstens 30 Minuten alte QRG der Gegenstation auf dem ausdrücklich ausgewählten Band. Dabei werden aktive Varianten desselben Basisrufzeichens gemeinsam ausgewertet.
+2.  Fehlt eine solche QRG, wird die eigene QRG der Chat-Kategorie geprüft, in der der Sked angelegt wurde. Sie wird nur verwendet, wenn sie sich auswerten lässt und tatsächlich zum ausgewählten Band gehört.
+3.  Kann auf keinem dieser Wege eine passende QRG ermittelt werden, wird kein `ADDSKED` gesendet.
 
 Eine feste Ersatzfrequenz wie `144.300` wird bewusst nicht verwendet. Eine technisch erfolgreiche Übergabe mit falschem Band oder falscher QRG wäre im Contestbetrieb schlechter als eine sichtbar ausgelassene Übergabe.
 
@@ -161,16 +165,16 @@ Für die Übergabe sendet KST4Contest die Win-Test-Pakete `LOCKSKED`, `ADDSKED` 
 
 Im Reiter **Log sync**:
 
-- `Receive Win-Test network based UDP log messages`
-- `UDP-Port for Win-Test listener`, standardmäßig `9871`
-- `KST station name in Win-Test network (src of SKED packets)`
-- `Win-Test network broadcast address`
+*   `Receive Win-Test network based UDP log messages`
+*   `UDP-Port for Win-Test listener`, standardmäßig `9871`
+*   `KST station name in Win-Test network (src of SKED packets)`
+*   `Win-Test network broadcast address`
 
 Im Reiter **TRX sync**:
 
-- `Win-Test STATUS QRG Sync`
-- `Use pass frequency from Win-Test STATUS`
-- `Win-Test station name filter`
+*   `Win-Test STATUS QRG Sync`
+*   `Use pass frequency from Win-Test STATUS`
+*   `Win-Test station name filter`
 
 Das Win-Test-Netzwerk muss in Win-Test aktiviert sein. Der Stationsname sollte die sendende KST4Contest-Instanz innerhalb des Win-Test-Netzwerks eindeutig erkennen lassen.
 
@@ -179,7 +183,6 @@ Die Broadcast-Adresse ermittelt KST4Contest selbst: Aus der Absenderadresse der 
 Das ist wichtig, weil Win-Test ausschließlich auf Broadcasts reagiert und eine Adresse in einem nicht vorhandenen Netzwerk keinen Fehler auslöst: Das Paket wird ohne Meldung weggeroutet. Eine veraltete Eintragung, etwa aus einem anderen Netzwerk, machte dadurch früher sowohl die Sked-Übergabe als auch den Logabgleich wirkungslos.
 
 Ausführliche Beschreibung der Einstellungen: [Win-Test-Netzwerk-Listener](de-Konfiguration#win-test-netzwerk-listener-ab-v131)
-
 
 ## TRX-Frequenz-Synchronisation
 
@@ -190,28 +193,31 @@ Neben der QSO-Synchronisation übertragen UCXLog und andere Programme auch die *
 **Ergebnis**: Eine aktivierte Schnittstelle aktualisiert `MYQRG`, sobald sie tatsächlich gültige Frequenzpakete liefert. Das Aktivieren allein erzeugt noch keine QRG. Kommen keine passenden Pakete an, muss die Schnittstelle geprüft oder die QRG nach dem Deaktivieren beider automatischen Quellen manuell gepflegt werden.
 
 **Quellen für die eigene QRG (MYQRG):**
-- UCXLog, N1MM+, DXLog.net, QARTest via UDP-Port 12060
-- Win-Test STATUS-Paket (optional, konfigurierbar im Reiter „TRX-Synchronisation" unter „Win-Test STATUS QRG Sync")
-- Manuelle Eingabe im QRG-Feld
+
+*   UCXLog, N1MM+, DXLog.net, QARTest via UDP-Port 12060
+*   Win-Test STATUS-Paket (optional, konfigurierbar im Reiter „TRX-Synchronisation" unter „Win-Test STATUS QRG Sync")
+*   Manuelle Eingabe im QRG-Feld
 
 > **Hinweis für Multi-Setup**: Bei zwei Logprogrammen an zwei Computern sollte nur **eines** die Frequenzpakete senden. KST4Contest kann nicht zwischen den Quellen unterscheiden und verarbeitet alle eingehenden Pakete.
 
----
+***
 
 ## Multi-Setup: 2 Radios, 2 Computer
 
 Für DM5M-typische Setups (2 Radios, 2 Computer, eine KST4Contest-Instanz oder zwei separate):
 
 **Variante A – Eine gemeinsame KST4Contest-Instanz:**
-- Beide Logprogramme senden QSO-Pakete an die IP des KST4Contest-Computers
-- Nur ein Logprogramm sendet Frequenzpakete (empfohlen: das VHF-Logprogramm)
+
+*   Beide Logprogramme senden QSO-Pakete an die IP des KST4Contest-Computers
+*   Nur ein Logprogramm sendet Frequenzpakete (empfohlen: das VHF-Logprogramm)
 
 **Variante B – Zwei separate KST4Contest-Instanzen (empfohlen):**
-- Jedes Logprogramm kommuniziert mit seiner eigenen KST4Contest-Instanz via `127.0.0.1`
-- Zwei separate Chat-Logins
-- Bessere Trennung und weniger Konflikte
 
----
+*   Jedes Logprogramm kommuniziert mit seiner eigenen KST4Contest-Instanz via `127.0.0.1`
+*   Zwei separate Chat-Logins
+*   Bessere Trennung und weniger Konflikte
+
+***
 
 ## Interne Datenbank
 

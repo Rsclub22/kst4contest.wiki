@@ -6,7 +6,7 @@ Since version 1.23, KST4Contest has included a local DX Cluster server. It forwa
 
 The idea came from OM0AAO, Viliam Petrik. Thank you!
 
----
+***
 
 ## Why Use a Local DX Cluster Server?
 
@@ -14,14 +14,14 @@ Finding an interesting frequency in the chat is only the first step. During a co
 
 KST4Contest therefore combines two pieces of information it already has:
 
-1. A directed chat message can indicate the approximate direction in which the sending station may be pointing its antenna.
-2. A frequency for that station may be known from the same message or an earlier one.
+1.  A directed chat message can indicate the approximate direction in which the sending station may be pointing its antenna.
+2.  A frequency for that station may be known from the same message or an earlier one.
 
 When both pieces fit, KST4Contest creates a local DX Cluster spot. The logger can display it in its bandmap and, depending on its own configuration, tune the transceiver to the frequency when the spot is clicked.
 
 In practical terms, the operator does not have to find the information in the chat, read it, remember it and enter it again in the logger. These small interruptions consume a surprising amount of attention during a contest.
 
----
+***
 
 ## Automatic Spots from Directional Opportunities
 
@@ -29,8 +29,8 @@ Assume that station A sends a directed message to station B. KST4Contest uses th
 
 Two directions are compared:
 
-- the direction from station A to station B;
-- the direction from station A to the local station.
+*   the direction from station A to station B;
+*   the direction from station A to the local station.
 
 The **Antenna Beamwidth** configured under the Station settings is the complete angle. Half of that value is applied on either side of the direction A → B. A setting of `70°` therefore produces a corridor of `±35°`.
 
@@ -38,18 +38,18 @@ ON4KST does not supply antenna data for the remote station. KST4Contest therefor
 
 An automatic DX Cluster spot is created only when all of the following conditions are met:
 
-1. A directed message between two other stations has been detected.
-2. Valid locators are known for the sender and receiver.
-3. The sender is within the configured **Default Maximum QRB** from the local station.
-4. The local station lies inside the assumed antenna corridor as seen from the sender.
-5. A usable frequency is known for the sender or detected in the current message.
-6. The local DX Cluster server is enabled.
+1.  A directed message between two other stations has been detected.
+2.  Valid locators are known for the sender and receiver.
+3.  The sender is within the configured **Default Maximum QRB** from the local station.
+4.  The local station lies inside the assumed antenna corridor as seen from the sender.
+5.  A usable frequency is known for the sender or detected in the current message.
+6.  The local DX Cluster server is enabled.
 
 When these conditions are met, the spot is created while the message is processed. The green directional highlight shown in parallel remains visible for five minutes and may be extended or removed by later messages.
 
 The calculation does not consider terrain, current propagation or the station's actual operating intention. It identifies a plausible opportunity. The full derivation and a numerical example are available under [Directional Opportunities from Directed Messages](en-Features#directional-opportunities-from-directed-messages).
 
----
+***
 
 ## Manual Spot for the Selected Map Station
 
@@ -57,15 +57,15 @@ A spot can also be triggered deliberately. Select a station on the station map a
 
 This manual action does not require a previously detected directed message. The maximum QRB and antenna beamwidth also do not decide whether the spot is sent. It requires:
 
-- the local DX Cluster server to be enabled;
-- at least one connected DX Cluster client; and
-- a usable QRG for the selected map station.
+*   the local DX Cluster server to be enabled;
+*   at least one connected DX Cluster client; and
+*   a usable QRG for the selected map station.
 
 This lets the operator send an already selected station to the bandmap even when the conditions for an automatic directional spot are not present. Map operation is described under [Station Map](en-User-Interface#station-map).
 
 Both automatic and manual spots are sent only to clients connected to KST4Contest. They are not forwarded to a public Internet cluster.
 
----
+***
 
 ## Which Frequency Is Used?
 
@@ -95,9 +95,9 @@ A bare three-digit number such as `205` is not evaluated without frequency-relat
 
 For a relative QRG, KST4Contest determines the band in this order:
 
-1. It checks whether a suitable band context has been detected for the same sender during the previous 30 minutes.
-2. If several current bands are known, it uses the most recently updated plausible context.
-3. Only when no suitable station context exists does it use the band selected under **Fallback band for relative QRG detection**.
+1.  It checks whether a suitable band context has been detected for the same sender during the previous 30 minutes.
+2.  If several current bands are known, it uses the most recently updated plausible context.
+3.  Only when no suitable station context exists does it use the band selected under **Fallback band for relative QRG detection**.
 
 Example:
 
@@ -115,7 +115,7 @@ QRG detection runs before the direction and spot checks. If a station mentions i
 
 The fallback band is a global QRG-detection setting. Its effect is not limited to the DX Cluster server. Configuration, supported bands and related behaviour are described under [Fallback Band for Relative QRG Detection](en-Configuration#fallback-band-for-relative-qrg-detection).
 
----
+***
 
 ## Setting Up KST4Contest
 
@@ -125,10 +125,10 @@ Open the **Notification** tab in Preferences.
 
 Configure the following:
 
-1. Enable **Enable the local DX Cluster server …**.
-2. Enter a free **TCP port**. The default is `8000`.
-3. Select the appropriate band under **Fallback band for relative QRG detection**.
-4. Enter a **Spotter callsign**.
+1.  Enable **Enable the local DX Cluster server …**.
+2.  Enter a free **TCP port**. The default is `8000`.
+3.  Select the appropriate band under **Fallback band for relative QRG detection**.
+4.  Enter a **Spotter callsign**.
 
 The spotter callsign should preferably differ from the contest callsign. Some loggers filter spots which appear to originate from the local station or handle them differently. Using the same callsign is not prohibited by KST4Contest, but it may make a correctly generated spot invisible in the bandmap.
 
@@ -136,7 +136,7 @@ Changes to the enabled state and TCP port take effect immediately while KST4Cont
 
 Use **Save Settings** to store the settings permanently in `preferences.xml`.
 
----
+***
 
 ## Setting Up the Logging Programme
 
@@ -155,7 +155,7 @@ If the logger runs on another computer, its TCP connection must be allowed throu
 
 Several DX Cluster clients can be connected at the same time. Every generated spot is sent to all clients which are currently connected.
 
----
+***
 
 ## Testing the Connection
 
@@ -173,23 +173,23 @@ The comment is a deliberately retained Easter egg. It only makes the test spot e
 
 Three conditions must be met before running the test:
 
-1. KST4Contest is connected to the ON4KST chat.
-2. The local DX Cluster server is enabled.
-3. The logging programme's DX Cluster client is connected to KST4Contest.
+1.  KST4Contest is connected to the ON4KST chat.
+2.  The local DX Cluster server is enabled.
+3.  The logging programme's DX Cluster client is connected to KST4Contest.
 
 If no client is connected, KST4Contest displays a corresponding message. A successful test therefore confirms that at least one connected client received the generated spot.
 
----
+***
 
 ## Content of a Generated Spot
 
 A spot contains:
 
-- the configured spotter callsign;
-- the normalised frequency;
-- the complete visible callsign of the detected or selected station;
-- the locator; and
-- the current UTC time.
+*   the configured spotter callsign;
+*   the normalised frequency;
+*   the complete visible callsign of the detected or selected station;
+*   the locator; and
+*   the current UTC time.
 
 The payload line uses a fixed, DXSpider-compatible 75-character format. The DX callsign starts in column 27, the comment field is exactly 30 characters wide and the UTC time starts in column 71. Short comments are padded with spaces; longer ones are deliberately limited to 30 characters. Different spotter-callsign lengths and frequencies up to 24 GHz do not move the following fields.
 
@@ -203,7 +203,7 @@ An automatic comment with AirScout information may look like this:
 JO51HK AP 1m/100%;4m/75%
 ```
 
----
+***
 
 ## If No Spot Appears
 
@@ -211,22 +211,22 @@ JO51HK AP 1m/100%;4m/75%
 
 Check:
 
-- Is KST4Contest connected to the chat?
-- Is the local DX Cluster server enabled?
-- Does the logger use the same TCP port?
-- Does the logger use `127.0.0.1` when both programmes run locally?
-- Is a firewall blocking the connection?
-- Is the DX Cluster window or bandmap enabled in the logger?
+*   Is KST4Contest connected to the chat?
+*   Is the local DX Cluster server enabled?
+*   Does the logger use the same TCP port?
+*   Does the logger use `127.0.0.1` when both programmes run locally?
+*   Is a firewall blocking the connection?
+*   Is the DX Cluster window or bandmap enabled in the logger?
 
 ### The Test Works, but Automatic Spots Are Missing
 
 The TCP connection is then working in principle. At least one condition for the relevant chat situation was probably not met:
 
-- no directed message between two other stations;
-- missing locator;
-- sender outside the maximum QRB;
-- direction outside the configured beamwidth;
-- no detected frequency.
+*   no directed message between two other stations;
+*   missing locator;
+*   sender outside the maximum QRB;
+*   direction outside the configured beamwidth;
+*   no detected frequency.
 
 KST4Contest deliberately does not send every frequency it finds to the logger. Otherwise, a feature intended to reduce distraction would quickly become a local spot generator with rather too much enthusiasm.
 
@@ -262,20 +262,20 @@ The same applies when KST4Contest itself runs as a Flatpak. Its published manife
 
 Try a spotter callsign which differs from the contest callsign. Depending on the logger, spots from the local callsign may be filtered or handled specially. KST4Contest itself does not require the two callsigns to differ.
 
----
+***
 
 ## Tested Logging Programmes
 
 The interface has been used with:
 
-- UCXLog
-- N1MM+
-- Minos
+*   UCXLog
+*   N1MM+
+*   Minos
 
 Other loggers may work if they support a normal TCP connection to a DX Cluster server and accept conventional `DX de ...` spot lines.
 
 Related reference pages:
 
-- [User Interface](en-User-Interface)
-- [Features](en-Features)
-- [Configuration](en-Configuration)
+*   [User Interface](en-User-Interface)
+*   [Features](en-Features)
+*   [Configuration](en-Configuration)

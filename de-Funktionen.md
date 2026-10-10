@@ -4,7 +4,8 @@
 
 Dieses Kapitel beschreibt die wichtigsten Funktionen von KST4Contest, ihre Herleitung und die Grenzen der daraus gewonnenen Informationen.
 
----
+***
+
 ## Richtungsgelegenheiten aus gerichteten Nachrichten
 
 Im ON4KST-Chat ist sichtbar, welche Station eine Nachricht an welche andere Station richtet. Eine tatsächliche Antennenrichtung wird dabei nicht übertragen. Für den Contestbetrieb lässt sich aus einer solchen Nachricht trotzdem eine brauchbare Annahme ableiten: Wer einen Sked anfragt, beantwortet oder vorbereitet, richtet seine Antenne normalerweise zumindest ungefähr auf die angesprochene Station.
@@ -15,11 +16,11 @@ KST4Contest wertet deshalb gerichtete Nachrichten zwischen zwei anderen Statione
 
 Angenommen, Station A schreibt eine gerichtete Nachricht an Station B:
 
-1. KST4Contest berechnet die Richtung von Station A zu Station B.
-2. Diese Richtung wird als wahrscheinliche Antennenrichtung von Station A verwendet.
-3. Anschließend wird die Richtung von Station A zur eigenen Station berechnet.
-4. Die Winkeldifferenz wird mit der Hälfte des konfigurierten Antennen-Öffnungswinkels verglichen.
-5. Zusätzlich muss Station A innerhalb des konfigurierten maximalen QRB liegen.
+1.  KST4Contest berechnet die Richtung von Station A zu Station B.
+2.  Diese Richtung wird als wahrscheinliche Antennenrichtung von Station A verwendet.
+3.  Anschließend wird die Richtung von Station A zur eigenen Station berechnet.
+4.  Die Winkeldifferenz wird mit der Hälfte des konfigurierten Antennen-Öffnungswinkels verglichen.
+5.  Zusätzlich muss Station A innerhalb des konfigurierten maximalen QRB liegen.
 
 Ein eingetragener Öffnungswinkel von `70°` ergibt damit einen angenommenen Korridor von jeweils `35°` links und rechts der Richtung von Station A zu Station B.
 
@@ -57,10 +58,10 @@ Im Klartext: Die grüne Markierung ist ein begründeter Hinweis auf eine möglic
 
 Konfiguration:
 
-- [Antennen-Öffnungswinkel](de-Konfiguration#antennen-öffnungswinkel-antenna-beamwidth)
-- [Standard-Maximum-QRB](de-Konfiguration#standard-maximum-qrb)
+*   [Antennen-Öffnungswinkel](de-Konfiguration#antennen-öffnungswinkel-antenna-beamwidth)
+*   [Standard-Maximum-QRB](de-Konfiguration#standard-maximum-qrb)
 
----
+***
 
 ## Weitergabe als DX-Cluster-Spot
 
@@ -72,7 +73,7 @@ Die Fünf-Minuten-Markierung und der DX-Cluster-Spot beruhen auf derselben Richt
 
 Einrichtung, Frequenzbehandlung und Grenzen: [Integrierter DX-Cluster-Server](de-DX-Cluster-Server).
 
----
+***
 
 ## QRG-Erkennung
 
@@ -97,9 +98,9 @@ Eine vollständige Frequenz kann auch ohne Punkt oder Komma geschrieben sein. KS
 
 KST4Contest verwendet folgende Reihenfolge:
 
-1. Wurde für denselben Absender innerhalb der letzten 30 Minuten bereits eine passende vollständige Frequenz erkannt, verwendet KST4Contest deren Band.
-2. Sind mehrere aktuelle Bänder bekannt, wird der zuletzt aktualisierte plausible Bandkontext verwendet.
-3. Fehlt ein geeigneter Stationskontext, verwendet KST4Contest das unter **Fallback band for relative QRG detection** ausgewählte Band.
+1.  Wurde für denselben Absender innerhalb der letzten 30 Minuten bereits eine passende vollständige Frequenz erkannt, verwendet KST4Contest deren Band.
+2.  Sind mehrere aktuelle Bänder bekannt, wird der zuletzt aktualisierte plausible Bandkontext verwendet.
+3.  Fehlt ein geeigneter Stationskontext, verwendet KST4Contest das unter **Fallback band for relative QRG detection** ausgewählte Band.
 
 Beispiel: Das globale Fallback steht auf `144 MHz`. Eine Station nennt zunächst `432.088` und schreibt wenige Minuten später `.100`. KST4Contest ergänzt nicht das globale Fallback, sondern den aktuelleren Stationskontext. Das Ergebnis ist `432.100 MHz`. Schreibt eine andere Station ohne vorherige Bandinformation `.100`, wird daraus `144.100 MHz`.
 
@@ -109,11 +110,11 @@ Das Fallback-Band ist damit tatsächlich nur der letzte Ausweg. Es wird aus den 
 
 Die zuletzt erkannte Frequenz erscheint in der Benutzerliste. Der zugehörige Bandkontext kann außerdem in weitere Funktionen einfließen, beispielsweise in:
 
-- die Erkennung aktiver Bänder einer Station,
-- den Chatmember-Score und die Prioritätslisten,
-- Band-Upgrade-Hinweise nach einem Logeintrag,
-- die Frequenzwahl bei Skeds,
-- einen DX-Cluster-Spot aus einer erkannten Richtungsgelegenheit.
+*   die Erkennung aktiver Bänder einer Station,
+*   den Chatmember-Score und die Prioritätslisten,
+*   Band-Upgrade-Hinweise nach einem Logeintrag,
+*   die Frequenzwahl bei Skeds,
+*   einen DX-Cluster-Spot aus einer erkannten Richtungsgelegenheit.
 
 Steht die QRG erstmals in der Nachricht, die zugleich eine Richtungsgelegenheit auslöst, wird sie vor der Richtungs- und Spotprüfung verarbeitet. Der daraus erzeugte Spot kann deshalb bereits die Frequenz dieser Nachricht verwenden.
 
@@ -123,14 +124,15 @@ Konfiguration und unterstützte Fallback-Bänder: [Fallback-Band für relative Q
 
 Verwendung in der Bandmap eines Logprogramms: [Integrierter DX-Cluster-Server](de-DX-Cluster-Server).
 
----
+***
+
 ## Gearbeitete Rufzeichen, neue Bänder und neue Großfelder
 
 KST4Contest unterscheidet drei Informationen, die im Contest ähnlich aussehen können, aber unterschiedliche Fragen beantworten:
 
-1. Wurde dieses Rufzeichen bereits gearbeitet?
-2. Wurde dieses Rufzeichen auf einem bestimmten Band gearbeitet?
-3. Wurde das vierstellige Maidenhead-Großfeld bereits gearbeitet – möglicherweise mit einer anderen Station?
+1.  Wurde dieses Rufzeichen bereits gearbeitet?
+2.  Wurde dieses Rufzeichen auf einem bestimmten Band gearbeitet?
+3.  Wurde das vierstellige Maidenhead-Großfeld bereits gearbeitet – möglicherweise mit einer anderen Station?
 
 Diese Trennung ist notwendig. Ein bereits gearbeitetes Rufzeichen kann auf einem anderen Band weiterhin interessant sein. Umgekehrt kann eine noch nicht gearbeitete Station in einem Großfeld liegen, das bereits im Log steht.
 
@@ -138,9 +140,9 @@ Diese Trennung ist notwendig. Ein bereits gearbeitetes Rufzeichen kann auf einem
 
 Die [Log-Synchronisation](de-Log-Synchronisation) übernimmt neue QSOs aus dem Logprogramm. Welche Informationen dabei zur Verfügung stehen, hängt von der verwendeten Schnittstelle ab:
 
-- Der dateibasierte Simplelogfile-Interpreter liest die ausgewählte Textdatei einmal pro Minute mit einem festen Rufzeichenmuster. Treffer werden auf das Basisrufzeichen normalisiert und setzen für alle aktiven Varianten lediglich den globalen Worked-Status.
-- Die QSO-UDP-Schnittstellen und der Win-Test-Netzwerk-Listener können zusätzlich das Band übernehmen.
-- Enthält das Logpaket einen gültigen Locator, speichert KST4Contest außerdem das gearbeitete vierstellige Großfeld für dieses Band.
+*   Der dateibasierte Simplelogfile-Interpreter liest die ausgewählte Textdatei einmal pro Minute mit einem festen Rufzeichenmuster. Treffer werden auf das Basisrufzeichen normalisiert und setzen für alle aktiven Varianten lediglich den globalen Worked-Status.
+*   Die QSO-UDP-Schnittstellen und der Win-Test-Netzwerk-Listener können zusätzlich das Band übernehmen.
+*   Enthält das Logpaket einen gültigen Locator, speichert KST4Contest außerdem das gearbeitete vierstellige Großfeld für dieses Band.
 
 Fehlt eine Information im Logpaket, wird sie nicht geraten. Ein QSO ohne Locator erzeugt deshalb keinen Großfeld-Eintrag; ein Simplelogfile-Treffer erzeugt keine bandbezogene Worked-Markierung.
 
@@ -164,11 +166,11 @@ Das `o` ist eine unabhängige Zusatzinformation und kann deshalb mit den anderen
 
 KST4Contest zeigt `a` oder `B+` nur an, wenn sich eine noch offene gemeinsame Bandmöglichkeit herleiten lässt. Dafür werden folgende Informationen zusammengeführt:
 
-1. die in den Stationseinstellungen aktivierten eigenen Bänder,
-2. höchstens 30 Minuten alte QRG-Erkennungen der Gegenstation,
-3. eindeutige Bandangaben im Namensfeld der Gegenstation,
-4. die pro Band gespeicherten Worked-Markierungen und
-5. manuell gesetzte NOT-QRV-Markierungen.
+1.  die in den Stationseinstellungen aktivierten eigenen Bänder,
+2.  höchstens 30 Minuten alte QRG-Erkennungen der Gegenstation,
+3.  eindeutige Bandangaben im Namensfeld der Gegenstation,
+4.  die pro Band gespeicherten Worked-Markierungen und
+5.  manuell gesetzte NOT-QRV-Markierungen.
 
 Aktive Chat-Einträge mit demselben normalisierten Rufzeichen werden gemeinsam ausgewertet. Das ist insbesondere bei mehreren Chat-Kategorien oder unterschiedlichen sichtbaren Rufzeichenvarianten wichtig. Eine eindeutige Bandangabe im Namensfeld bleibt dabei so lange nutzbar, wie der betreffende Chat-Eintrag aktiv ist; eine aus einer Nachricht erkannte QRG läuft nach 30 Minuten aus.
 
@@ -193,9 +195,9 @@ Die Unterspalte **wkdany** fasst den globalen Rufzeichen- und Großfeldstatus zu
 
 Teilt eine Station mit, dass sie auf einem bestimmten Band nicht QRV ist, kann dies im **Further Info**-Bereich der ausgewählten Station markiert werden:
 
-1. Station in der Benutzerliste auswählen.
-2. Im Bereich **Not QRV** das betreffende Band aktivieren.
-3. **tag not qrv all** nur verwenden, wenn die Station auf keinem der unterstützten Bänder angefragt werden soll.
+1.  Station in der Benutzerliste auswählen.
+2.  Im Bereich **Not QRV** das betreffende Band aktivieren.
+3.  **tag not qrv all** nur verwenden, wenn die Station auf keinem der unterstützten Bänder angefragt werden soll.
 
 Angezeigt werden die einzelnen NOT-QRV-Schalter der Bänder, die für die eigene Station aktiviert sind. **tag not qrv all** setzt dagegen alle unterstützten Bänder, auch wenn einzelne davon momentan nicht in der Benutzeroberfläche eingeblendet sind. Die Markierung wird bandbezogen unter dem normalisierten Rufzeichen gespeichert und auf dessen aktive Chat-Varianten übertragen.
 
@@ -213,7 +215,7 @@ Simplelogfile-Treffer sind davon ausgenommen. Sie werden nicht in SQLite persist
 
 Ein manueller Reset unter **Workedstn database** entfernt sämtliche Worked-Markierungen, NOT-QRV-Tags und gespeicherten Worked-Großfelder. Die bekannten Rufzeichenzeilen bleiben dabei in der Datenbank erhalten. Einzelheiten: [Worked Station Database Settings](de-Konfiguration#worked-station-database-settings-gearbeitete-stationen-datenbank).
 
----
+***
 
 ## Richtungsfilter (Direction Filter)
 
@@ -221,29 +223,29 @@ Zeigt in der Benutzerliste nur Stationen an, die sich in einer bestimmten Richtu
 
 Sinnvoll: Während man CQ in eine bestimmte Richtung ruft, nur Stationen in dieser Richtung anzeigen.
 
----
+***
 
 ## Entfernungsfilter (Distance Filter)
 
-Stationen jenseits einer maximalen Entfernung ausblenden. Schaltfläche **„Show only QRB [km] <="** ist ein Toggle-Button.
+Stationen jenseits einer maximalen Entfernung ausblenden. Schaltfläche **„Show only QRB \[km] <="** ist ein Toggle-Button.
 
----
+***
 
 ## Filter für Worked-Status, neue Bänder und neue Großfelder
 
 Die Filter oberhalb der Benutzerliste greifen auf dieselben Informationen zurück wie die Worked-Spalten:
 
-- **wkd** blendet Rufzeichen aus, die auf mindestens einem Band gearbeitet wurden.
-- Die einzelnen Band-Schaltflächen blenden Stationen aus, wenn das Rufzeichen auf diesem Band bereits gearbeitet oder für dieses Band manuell als NOT QRV markiert wurde.
-- **New bands** zeigt nur Stationen, für die mindestens ein eigenes aktiviertes, noch nicht gearbeitetes Band bekannt ist. Berücksichtigt werden aktuelle QRG-Erkennungen und Bandangaben im Namensfeld; NOT-QRV hat Vorrang.
-- **Only new grids** zeigt nur Stationen, deren vierstelliges Großfeld auf noch keinem Band gearbeitet wurde. Stationen ohne auswertbaren Locator erfüllen den Filter nicht.
-- **Grid color** verändert die Liste nicht. Ist die Funktion aktiv, wird das QRA-Feld eines bereits gearbeiteten Großfelds dezent dunkler dargestellt. Neue Großfelder behalten die normale Tabellenfarbe.
+*   **wkd** blendet Rufzeichen aus, die auf mindestens einem Band gearbeitet wurden.
+*   Die einzelnen Band-Schaltflächen blenden Stationen aus, wenn das Rufzeichen auf diesem Band bereits gearbeitet oder für dieses Band manuell als NOT QRV markiert wurde.
+*   **New bands** zeigt nur Stationen, für die mindestens ein eigenes aktiviertes, noch nicht gearbeitetes Band bekannt ist. Berücksichtigt werden aktuelle QRG-Erkennungen und Bandangaben im Namensfeld; NOT-QRV hat Vorrang.
+*   **Only new grids** zeigt nur Stationen, deren vierstelliges Großfeld auf noch keinem Band gearbeitet wurde. Stationen ohne auswertbaren Locator erfüllen den Filter nicht.
+*   **Grid color** verändert die Liste nicht. Ist die Funktion aktiv, wird das QRA-Feld eines bereits gearbeiteten Großfelds dezent dunkler dargestellt. Neue Großfelder behalten die normale Tabellenfarbe.
 
 Mehrere aktivierte Filter werden gemeinsam angewendet. Eine Station bleibt nur sichtbar, wenn sie alle gewählten Bedingungen erfüllt. Die Filter reagieren unmittelbar auf neue Logeinträge und geänderte NOT-QRV-Markierungen.
 
 Bedienung und Aufbau der Filterleiste: [Benutzeroberfläche – Filter](de-Benutzeroberflaeche#filter-und-reachability-steuerung).
 
----
+***
 
 ## Farbige PM-Zeilen (ab v1.25)
 
@@ -265,15 +267,13 @@ Eigene Nachrichten erhalten weiterhin eine separate Hervorhebung und verwenden n
 
 *(Idee von IU3OAR, Gianluca Costantino – danke!)*
 
----
+***
 
 ## PM-Abfang (Catching Personal Messages, ab v1.1)
 
 Manche Nutzer senden Direktnachrichten versehentlich öffentlich, z. B.:
 
-```
-(DM5M) pse ur qrg
-```
+    (DM5M) pse ur qrg
 
 KST4Contest sucht im Text aller nicht selbst gesendeten Nachrichten ohne Beachtung der Groß- und Kleinschreibung nach dem konfigurierten eigenen Login-Rufzeichen. Ein Treffer erscheint zusätzlich in der **Privatnachrichten-Tabelle**. Das gilt sowohl für öffentliche Nachrichten an `ALL` als auch für gerichtete Nachrichten zwischen anderen Chatteilnehmern.
 
@@ -287,7 +287,7 @@ Wird eine eingehende Zeile in der PM-Tabelle ausgewählt, bereitet KST4Contest e
 
 Auch abgefangene Zeilen verwenden die normale Altersanzeige der PM-Tabelle. Sie lösen jedoch weder den einfachen PM-Hinweiston noch die CW- oder Sprachausgabe für ein eingehendes Rufzeichen aus. Dasselbe gilt für Nachrichten, die durch das QSO-Monitoring zusätzlich in der PM-Tabelle erscheinen.
 
----
+***
 
 ## Automatische Antworten auf Privatnachrichten (ab v1.25)
 
@@ -307,34 +307,122 @@ Im Klartext: Die Funktion verhindert keine Massenanfragen. Sie verhindert aber, 
 
 Konfiguration, erkannte QRG-Anfragen und genaue Kategorienzuordnung: [Konfiguration – Messagehandling Settings](de-Konfiguration#messagehandling-settings-ab-v125).
 
----
-
+***
 
 ## Multi-Channel-Login (ab v1.26)
 
 KST4Contest meldet sich mit einem lokalen Login-Rufzeichen und Passwort einmal bei ON4KST an. Ein gemeinsamer Locator gilt für die gesamte TCP-Sitzung. Eine zweite Chat-Kategorie (z. B. 144 MHz und 432 MHz) wird per Single Sign-on innerhalb derselben Sitzung ergänzt. Beide Kategorien werden parallel überwacht; das sichtbare kategoriebasierte Namensfeld, der Nachrichtenkontext, die QRG und der Beacon bleiben je Kategorie getrennt.
 
----
+***
 
 ## Dark Mode (ab v1.26)
 
-Aktivierbar über **Windows → Use dark mode design**. Mit **Windows → Use default mode design** wird wieder auf das normale helle Farbschema umgeschaltet.
+Welches Farbschema beim Start gilt, wird pro Operator-Profil im Reiter **GUI** unter **Design** festgelegt. Über **Windows → Use dark mode design** und **Windows → Use default mode design** lässt sich für die laufende Sitzung schnell umschalten.
 
 Die grüne Altersskala der Privatnachrichten bleibt in beiden Darstellungen erhalten. Textfarbe, normale Tabellenfarbe und die separate Hervorhebung eigener Nachrichten folgen dem jeweils geladenen Standarddesign.
 
----
+***
+
+## Eigene Farben (ab v1.50)
+
+Der Reiter **Colours** im Einstellungsfenster setzt sechs Farben pro Entwurf und **pro
+Operator-Profil**: Fläche, Fensterfläche, Feldinneres, Text, Akzent und Trennlinie. Tag und
+Abend sind getrennt — eine Änderung am Abendentwurf lässt den Tagentwurf unberührt.
+
+Eine Farbe wird als sechsstellige Hexzahl mit führendem Rautezeichen eingetragen, etwa
+`#3C7A4B`, und gilt **sofort in allen offenen Fenstern**. Es gibt keinen „noch nicht
+gespeichert"-Zustand.
+
+**Sie überlebt den Neustart aber erst nach „Save settings".** Das ist derselbe Vertrag wie bei
+jeder anderen Einstellung — nur ist dies der einzige Reiter, dessen Wirkung man sofort in
+allen Fenstern sieht, und „es sah richtig aus, also ist es gespeichert" ist hier der
+naheliegende Fehlschluss. Der Reiter sagt es deshalb auch selbst.
+
+Was nicht als Farbe lesbar ist, wird abgelehnt und das Feld springt zurück; ein Hinweisfenster
+sagt, warum.
+
+### Die drei Wege zurück
+
+| Knopf | Wirkung |
+|---|---|
+| **Back to how it was** | die Palette, die beim Öffnen des Reiters galt — einschließlich einer damals schon vorhandenen Änderung |
+| **Discard my changes** | leert die eigenen Änderungen dieses Entwurfs; es gilt wieder die Datei oder die Auslieferung |
+| **Reset to the shipped colours** | setzt alle sechs Rollen auf die ausgelieferten Werte, auch wenn eine eigene Stilvorlage vorhanden ist |
+
+**Der Knopf „Reset to the shipped colours" ist immer in den ausgelieferten Farben gezeichnet,
+ganz gleich, was eingestellt ist.** Das ist Absicht: wer Text und Fläche auf dasselbe Schwarz
+stellt, sieht die übrigen Knöpfe nicht mehr — auch die nicht, mit denen er es zurücknehmen
+könnte. Dieser eine nimmt die kaputte Palette nicht an und bleibt deshalb lesbar. Dass er bei
+einer stark angepassten Palette fremd aussieht, macht ihn auffindbar.
+
+**Alle drei haben ein Tastenkürzel**, als zweite Absicherung für den Fall, dass gar nichts mehr
+zu lesen ist. Sie wirken, solange der Reiter offen ist, auch wenn der Schreibzeiger in einem
+der Farbfelder steht:
+
+| Taste | Rückweg |
+|---|---|
+| **Ctrl+Z** | Zurück zum Stand von vorher |
+| **Ctrl+D** | Meine Änderungen verwerfen |
+| **Ctrl+R** | Auf Auslieferung zurücksetzen |
+
+„Zurück zum Stand von vorher" stellt **beide** Entwürfe her, nicht nur den gerade
+sichtbaren — wer eine Farbe am Tag ändert, auf Abend umschaltet und dort noch eine ändert,
+nimmt mit diesem Knopf beides zurück.
+
+### Woher eine Farbe kommt
+
+Hinter jedem Feld steht, woher der geltende Wert stammt:
+
+| Angabe | Bedeutung |
+|---|---|
+| *shipped* | aus dem ausgelieferten Entwurf |
+| *from file* | aus der eigenen Stilvorlage im Profilverzeichnis |
+| *changed* | hier im Reiter gesetzt |
+
+Eine Einstellung im Reiter überstimmt immer die Datei, und die Datei überstimmt die
+Auslieferung — Rolle für Rolle.
+
+### Lesbarkeitshinweis
+
+Liegt ein Paar, das tatsächlich übereinanderliegt — Text auf Fläche, Text im Feld, Akzent auf
+Fläche — schlechter als im ausgelieferten Entwurf und unter dem WCAG-AA-Wert von 4,5, erscheint
+ein Hinweis mit beiden Verhältnissen. **Gespeichert wird trotzdem:** eine harte Kombination im
+Contest kann gewollt sein.
+
+### Die Stilvorlage von Hand bearbeiten
+
+Wer mehr als die sechs Rollen ändern will, lässt sich mit **Write this design's stylesheet into
+my profile** die ausgelieferte Vorlage ins Profilverzeichnis schreiben. Der Reiter nennt den
+Pfad. Für das Wurzelprofil ist das `~/.praktiKST/KST4ContestDefaultDay.css` beziehungsweise
+`…Evening.css`, für jedes weitere Profil `profiles/<Kennung>/` darunter.
+
+**Eine vorhandene Datei wird nie überschrieben** — der Knopf meldet dann nur, dass sie schon da
+ist. Änderungen an der Datei gelten nach einem Neustart. Eine unlesbare oder fehlerhafte Datei
+verhindert den Start nicht: die betroffene Rolle fällt auf die Auslieferung zurück.
+
+**Beim Wurzelprofil liegen diese beiden Dateien schon.** KST4Contest legt sie seit Jahren beim
+Start an; bis Version 1.50 hat sie nur niemand gelesen. Deshalb steht dort bei den meisten
+Rollen von Anfang an *from file* und nicht *shipped*, und der Knopf meldet, dass die Datei
+bereits da ist. Inhaltlich ist es die ausgelieferte Vorlage — es sieht also aus wie
+*shipped*, weil es dasselbe ist.
+
+Wer dort `-fx-base` ändert, bekommt auch die Fensterfläche mit: KST4Contest leitet sie daraus
+ab, genau wie JavaFX es getan hat. Wer beide getrennt haben will, nennt `-fx-background`
+ausdrücklich — oder setzt sie oben im Reiter, wo die beiden immer unabhängig bleiben.
+
+***
 
 ## Opposite Station Multi-Callsign Login-Tagging (ab v1.26)
 
 Unterstützung für Gegenstationen, die mit mehreren vollständigen sichtbaren Rufzeichenvarianten gleichzeitig im Chat aktiv sind (z. B. Expedition-Setups). Vollständiges Rufzeichen und Chat-Kategorie bleiben getrennte Teilnehmeridentitäten; Worked-, Band- und Prioritätsdaten werden über das Basisrufzeichen gemeinsam ausgewertet.
 
----
+***
 
 ## QRZ.com und QRZ-CQ Profil-Buttons (ab v1.24)
 
 Für ausgewählte Stationen in der Benutzerliste gibt es direkte Buttons, um das **QRZ.com-Profil** und das **QRZ-CQ-Profil** im Browser zu öffnen.
 
----
+***
 
 ## Skeds und Sked-Erinnerungen
 
@@ -344,9 +432,9 @@ Ein Sked ist mehr als eine Erinnerung an eine Uhrzeit. Er muss während des lauf
 
 KST4Contest behandelt deshalb drei voneinander unabhängige Aufgaben:
 
-1. Der Sked wird intern gespeichert und in die Prioritätsberechnung einbezogen.
-2. Der Termin erscheint in der AP- und Sked-Timeline.
-3. Optional werden vor dem Termin automatische Privatnachrichten gesendet.
+1.  Der Sked wird intern gespeichert und in die Prioritätsberechnung einbezogen.
+2.  Der Termin erscheint in der AP- und Sked-Timeline.
+3.  Optional werden vor dem Termin automatische Privatnachrichten gesendet.
 
 Ist der Win-Test-Netzwerk-Listener aktiviert, versucht KST4Contest zusätzlich, den Sked an Win-Test zu übergeben. Ein Problem bei dieser Übergabe löscht oder verhindert den internen Sked nicht.
 
@@ -367,9 +455,9 @@ Zuerst die gewünschte Station in der Benutzerliste auswählen. Die Bedienelemen
 
 KST4Contest versucht, ein sinnvolles Band vorzuwählen. Dafür werden nacheinander folgende Informationen verwendet:
 
-1. eine höchstens 30 Minuten alte QRG der ausgewählten Station auf einem eigenen aktivierten Band,
-2. eine eindeutige Bandangabe im Namensfeld der Station und
-3. das erste aktivierte eigene Band.
+1.  eine höchstens 30 Minuten alte QRG der ausgewählten Station auf einem eigenen aktivierten Band,
+2.  eine eindeutige Bandangabe im Namensfeld der Station und
+3.  das erste aktivierte eigene Band.
 
 Aktive Rufzeichenvarianten desselben Basisrufzeichens werden bei der Suche nach einer aktuellen Bandinformation gemeinsam betrachtet. Eine manuelle NOT-QRV-Markierung wird bei der automatischen Vorauswahl berücksichtigt. Das Band kann trotzdem ausdrücklich geändert werden, wenn der Operator bewusst eine andere Vereinbarung getroffen hat.
 
@@ -416,7 +504,6 @@ Darstellung: [AP- und Sked-Timeline](#ap--und-sked-timeline)
 
 Win-Test-Übergabe: [Log-Synchronisation – Win-Test](de-Log-Synchronisation#win-test)
 
-
 ## QSO-Monitoring (ab v1.31)
 
 Während eines Contests kann es sinnvoll sein, die Kommunikation einer bestimmten Station zu verfolgen. Das betrifft nicht nur seltene Stationen oder DXpeditionen. Auch die Sked-Absprachen einer anderen Station des eigenen Teams können im öffentlichen Nachrichtenaufkommen schnell übersehen werden.
@@ -446,9 +533,9 @@ Das Basisrufzeichen wird außerdem unabhängig von der Chat-Kategorie ausgewerte
 
 Erfasst werden:
 
-- gerichtete Nachrichten, die eine überwachte Station sendet,
-- gerichtete Nachrichten an eine überwachte Station und
-- öffentliche Nachrichten, die eine überwachte Station an `ALL` sendet.
+*   gerichtete Nachrichten, die eine überwachte Station sendet,
+*   gerichtete Nachrichten an eine überwachte Station und
+*   öffentliche Nachrichten, die eine überwachte Station an `ALL` sendet.
 
 Eine bloße Nennung des Rufzeichens im Nachrichtentext löst das Monitoring nicht aus.
 
@@ -462,15 +549,15 @@ Konfiguration: [Konfiguration – Sniffer-Einstellungen](de-Konfiguration#sniffe
 
 Trennung vollständiger Rufzeichen und Chat-Kategorien: [Multi-Channel-Login und Rufzeichenvarianten](#multi-channel-login-ab-v126)
 
----
+***
 
 ## Win-Test-Integration
 
 KST4Contest verwendet für Win-Test einen eigenen Listener für das native Win-Test-Netzwerkprotokoll. Darüber werden drei voneinander getrennte Funktionen bereitgestellt:
 
-- neue QSOs einschließlich Band- und gegebenenfalls Locatorinformation übernehmen,
-- die aktuelle QRG aus Win-Test-STATUS-Paketen auswerten und
-- intern angelegte Skeds als `ADDSKED` an das Win-Test-Netzwerk übergeben.
+*   neue QSOs einschließlich Band- und gegebenenfalls Locatorinformation übernehmen,
+*   die aktuelle QRG aus Win-Test-STATUS-Paketen auswerten und
+*   intern angelegte Skeds als `ADDSKED` an das Win-Test-Netzwerk übergeben.
 
 Bei der Sked-Übergabe wird die QRG nicht durch eine feste Standardfrequenz ersetzt. KST4Contest sendet nur dann einen Win-Test-Sked, wenn eine zum ausgewählten Band passende QRG ermittelt werden konnte. Der interne Sked, die Timeline und die Reminder-PMs funktionieren unabhängig davon weiter.
 
@@ -479,8 +566,6 @@ Ein sichtbarer KST-Suffix wie `-2`, `-70` oder `-144` bleibt innerhalb von KST4C
 Einrichtung und genaue Datenbehandlung: [Log-Synchronisation – Win-Test](de-Log-Synchronisation#win-test)
 
 Einstellungen: [Win-Test-Netzwerk-Listener](de-Konfiguration#win-test-netzwerk-listener-ab-v131)
-
-
 
 ## PSTRotator-Interface (ab v1.31, vollständig konfigurierbar ab v1.40)
 
@@ -492,10 +577,10 @@ Nach der Auswahl einer Station steht im **Further Info**-Bereich der Button **Tu
 
 Ein Klick führt folgende Schritte aus:
 
-1. KST4Contest beendet den Tracking-Modus von PSTRotator.
-2. Der QTF der ausgewählten Station wird als ganzzahliger Azimut übertragen.
-3. PSTRotator steuert den konfigurierten Rotator.
-4. Die zurückgemeldete Position wird als aktuelle QTF in KST4Contest übernommen.
+1.  KST4Contest beendet den Tracking-Modus von PSTRotator.
+2.  Der QTF der ausgewählten Station wird als ganzzahliger Azimut übertragen.
+3.  PSTRotator steuert den konfigurierten Rotator.
+4.  Die zurückgemeldete Position wird als aktuelle QTF in KST4Contest übernommen.
 
 Der Button bleibt auch sichtbar, wenn die PSTRotator-Integration deaktiviert ist. In diesem Fall wird kein Rotatorbefehl gesendet.
 
@@ -517,18 +602,17 @@ Sie beweist nicht in jedem Aufbau, dass die Antenne mechanisch exakt in dieser R
 
 UDP selbst bestätigt außerdem keine Paketzustellung. Bleibt die QTF unverändert, sollten daher zuerst folgende Punkte geprüft werden:
 
-- **UDP Control** ist in PSTRotator aktiviert.
-- Host und Steuerport stimmen überein.
-- Der Rückmeldeport `Steuerport + 1` ist frei.
-- Die Firewall lässt beide UDP-Richtungen zu.
-- PSTRotator zeigt selbst eine plausible Rotorposition an.
+*   **UDP Control** ist in PSTRotator aktiviert.
+*   Host und Steuerport stimmen überein.
+*   Der Rückmeldeport `Steuerport + 1` ist frei.
+*   Die Firewall lässt beide UDP-Richtungen zu.
+*   PSTRotator zeigt selbst eine plausible Rotorposition an.
 
 Im Klartext: KST4Contest liefert die Zielrichtung und verarbeitet die gemeldete Position. Die mechanische Realität bleibt Aufgabe des Rotators – und gelegentlich der Blick aus dem Fenster.
 
 Konfiguration und Portbelegung: [Konfiguration – PSTRotator-Einstellungen](de-Konfiguration#pstrotator-einstellungen-ab-v131-vollständig-konfigurierbar-ab-v140).
 
----
-
+***
 
 ## Band-Upgrade-Hinweis nach einem Logeintrag
 
@@ -544,7 +628,8 @@ Konfiguration: [Band-Upgrade-Hinweis nach einem Logeintrag](de-Konfiguration#ban
 
 Worked-, NOT-QRV- und Großfelddaten laufen nach drei Tagen automatisch ab. Einzelheiten und manueller Reset: [Worked Station Database Settings](de-Konfiguration#worked-station-database-settings-gearbeitete-stationen-datenbank).
 
----
+***
+
 ## Prioritätsscore und Prioritätsliste (ab v1.40)
 
 ### Warum wird überhaupt ein Score benötigt?
@@ -563,11 +648,11 @@ Vor der eigentlichen Gewichtung prüft KST4Contest, ob überhaupt eine bekannte 
 
 Berücksichtigt werden:
 
-1. die in den Stationseinstellungen aktivierten eigenen Bänder,
-2. höchstens 30 Minuten alte QRG-Erkennungen der Gegenstation,
-3. eindeutige Bandangaben im Namensfeld ihrer aktiven Chat-Einträge,
-4. die pro Band gespeicherten Worked-Markierungen und
-5. manuell gesetzte NOT-QRV-Tags.
+1.  die in den Stationseinstellungen aktivierten eigenen Bänder,
+2.  höchstens 30 Minuten alte QRG-Erkennungen der Gegenstation,
+3.  eindeutige Bandangaben im Namensfeld ihrer aktiven Chat-Einträge,
+4.  die pro Band gespeicherten Worked-Markierungen und
+5.  manuell gesetzte NOT-QRV-Tags.
 
 NOT QRV hat dabei Vorrang vor automatisch erkannten Frequenzen oder Bandangaben.
 
@@ -622,9 +707,9 @@ Eine kurze Verzögerung von einigen Sekunden zwischen einem Ereignis und der sic
 
 Die Benutzeroberfläche zeigt den Score an drei Stellen:
 
-- als numerisch sortierbare Spalte **Score** in der Benutzerliste,
-- für die ausgewählte Station im Bereich **Further Info** und
-- als kompakte Liste der beiden derzeit höchstbewerteten Kandidaten mit einem zusätzlichen Fenster für bis zu 15 Kandidaten.
+*   als numerisch sortierbare Spalte **Score** in der Benutzerliste,
+*   für die ausgewählte Station im Bereich **Further Info** und
+*   als kompakte Liste der beiden derzeit höchstbewerteten Kandidaten mit einem zusätzlichen Fenster für bis zu 15 Kandidaten.
 
 Bedienung: [Prioritätsliste in der Benutzeroberfläche](de-Benutzeroberflaeche#prioritätsliste).
 
@@ -634,12 +719,12 @@ Der Zahlenwert ist weder eine Erfolgswahrscheinlichkeit noch eine Signalprognose
 
 Die Berechnung kennt unter anderem nicht:
 
-- die tatsächliche Antennenrichtung der Gegenstation,
-- deren momentane Betriebssituation,
-- lokale Störungen,
-- kurzfristige Ausbreitungsänderungen,
-- Geländeabschattungen außerhalb der jeweils angebundenen Funktionen oder
-- die Frage, ob eine im Chat aktive Station tatsächlich gerade am Funkgerät sitzt.
+*   die tatsächliche Antennenrichtung der Gegenstation,
+*   deren momentane Betriebssituation,
+*   lokale Störungen,
+*   kurzfristige Ausbreitungsänderungen,
+*   Geländeabschattungen außerhalb der jeweils angebundenen Funktionen oder
+*   die Frage, ob eine im Chat aktive Station tatsächlich gerade am Funkgerät sitzt.
 
 Auch bekannte Eingabedaten können veraltet oder missverständlich sein. Eine erkannte Frequenz belegt beispielsweise nur, dass diese QRG kürzlich im Zusammenhang mit der Station aufgetreten ist.
 
@@ -647,20 +732,20 @@ Im Klartext: Der Score ersetzt nicht die Entscheidung des Operators. Er sorgt da
 
 Zugehörige Einstellungen:
 
-- [Aktivierte Bänder](de-Konfiguration#aktivierte-bänder)
-- [Antennen-Öffnungswinkel](de-Konfiguration#antennen-öffnungswinkel-antenna-beamwidth)
-- [Standard-Maximum-QRB](de-Konfiguration#standard-maximum-qrb)
-- [AirScout-Einstellungen](de-Konfiguration#airscout-einstellungen)
-- [Band-Upgrade-Hinweis und Priority Boost](de-Konfiguration#band-upgrade-hinweis-nach-einem-logeintrag)
+*   [Aktivierte Bänder](de-Konfiguration#aktivierte-bänder)
+*   [Antennen-Öffnungswinkel](de-Konfiguration#antennen-öffnungswinkel-antenna-beamwidth)
+*   [Standard-Maximum-QRB](de-Konfiguration#standard-maximum-qrb)
+*   [AirScout-Einstellungen](de-Konfiguration#airscout-einstellungen)
+*   [Band-Upgrade-Hinweis und Priority Boost](de-Konfiguration#band-upgrade-hinweis-nach-einem-logeintrag)
 
----
+***
 
 ## AP- und Sked-Timeline
 
 Die Timeline stellt bevorstehende Aircraft-Scatter-Gelegenheiten und eingetragene Skeds für die nächsten 30 Minuten gemeinsam dar. Sie beantwortet damit zwei Fragen auf einen Blick:
 
-- Wann entsteht voraussichtlich eine interessante AP-Gelegenheit?
-- Welcher bereits vereinbarte Sked nähert sich unabhängig davon?
+*   Wann entsteht voraussichtlich eine interessante AP-Gelegenheit?
+*   Welcher bereits vereinbarte Sked nähert sich unabhängig davon?
 
 Weiter in der Zukunft liegende Ereignisse erscheinen rechts. Mit ablaufender Zeit wandern sie nach links in Richtung des aktuellen Zeitpunkts.
 
@@ -689,9 +774,9 @@ Skeds erscheinen als Rauten in der unteren Spur. Die Beschriftung verwendet das 
 
 Der Tooltip eines Skeds zeigt mindestens:
 
-- das vollständige KST-Rufzeichen,
-- das vereinbarte Band und
-- den QTF zur Gegenstation.
+*   das vollständige KST-Rufzeichen,
+*   das vereinbarte Band und
+*   den QTF zur Gegenstation.
 
 Sind passende AirScout-Daten vorhanden, werden zusätzlich die aktuelle AP-Erreichbarkeit und die nächste berechnete AP-Gelegenheit angezeigt.
 
@@ -717,14 +802,13 @@ Beim Absuchen oder häufigen Wechseln der QRG sollte der Beacon ausgeschaltet we
 
 Konfiguration, Timer-Verhalten und verfügbare Variablen: [Konfiguration – Beacon Settings](de-Konfiguration#beacon-settings-automatischer-beacon).
 
----
-
+***
 
 ## Simplelogfile
 
 Der Simplelogfile-Interpreter liest einmal pro Minute Rufzeichen aus einer ausgewählten Textdatei. Fehlt die Datei, legt KST4Contest sie an und zeigt einen nicht blockierenden Hinweis mit Pfad, Funktionstest und Contestprüfung. Details: [Log-Synchronisation](de-Log-Synchronisation#methode-1-universal-file-based-callsign-interpreter-simplelogfile).
 
----
+***
 
 ## Globale Nachrichtenansichten
 
@@ -746,14 +830,14 @@ Die Ansichten befinden sich als Tabs im unteren Bereich des Hauptfensters. **Pub
 
 Der Tab **DXCluster messages** zeigt DX-Cluster-Meldungen, die über die bestehende ON4KST-Verbindung empfangen werden. Je nach Inhalt der Meldung stehen folgende Informationen zur Verfügung:
 
-- Zeitpunkt,
-- sendende beziehungsweise meldende Station,
-- deren Locator,
-- gemeldete Station,
-- deren Locator,
-- QRG,
-- Meldungstext und
-- globaler Worked-Status der gemeldeten Station.
+*   Zeitpunkt,
+*   sendende beziehungsweise meldende Station,
+*   deren Locator,
+*   gemeldete Station,
+*   deren Locator,
+*   QRG,
+*   Meldungstext und
+*   globaler Worked-Status der gemeldeten Station.
 
 Nicht jede vom Server übertragene Meldung enthält alle Felder. Ein leeres Locator- oder Nachrichtenfeld bedeutet deshalb nicht zwangsläufig einen Verarbeitungsfehler.
 
@@ -797,7 +881,7 @@ Die vollständigen Texte abgeschnittener Nachrichten erscheinen als Tooltip. Erk
 
 Die Ansichten helfen dabei, Aktivität und Koordination anderer Stationen zu erkennen. Bei hohem Chat-Aufkommen entsteht daraus allerdings schnell mehr Information als Erkenntnis. Das separate Fenster ist deshalb vor allem dann nützlich, wenn ein bestimmter Kommunikationsfluss gezielt beobachtet werden soll.
 
----
+***
 
 ## Stationskarte und Streckenanalyse (ab v1.41)
 
@@ -815,8 +899,8 @@ Mehrere aktive Chat-Einträge desselben Basisrufzeichens werden für die Kartena
 
 Die Beschriftung eines Markers kann zusätzlich enthalten:
 
-- die für die Station erkannten aktiven Bänder,
-- `B+`, wenn mindestens ein eigenes aktiviertes und noch nicht gearbeitetes Band angeboten wird.
+*   die für die Station erkannten aktiven Bänder,
+*   `B+`, wenn mindestens ein eigenes aktiviertes und noch nicht gearbeitetes Band angeboten wird.
 
 Die Bandangaben verwenden dieselbe Herleitung wie die Bandspalten, der Filter **New bands** und der Priority Score. Aktuelle QRG-Erkennungen, Bandangaben im Namensfeld, Worked-Informationen und manuelle NOT-QRV-Markierungen werden daher auch in der Kartenansicht konsistent berücksichtigt.
 
@@ -841,16 +925,16 @@ Diese Bildschirm-Cluster sind nicht mit der Zusammenfassung von Chatvarianten zu
 
 Ein Klick auf einen einzelnen Stationsmarker:
 
-1. wählt den dazugehörigen aktiven Chatmember aus,
-2. scrollt die Benutzerliste zu diesem Eintrag,
-3. aktualisiert den **Further Info**-Bereich und
-4. bereitet das Rufzeichen wie bei einer Auswahl in der Benutzerliste als Nachrichtenziel vor.
+1.  wählt den dazugehörigen aktiven Chatmember aus,
+2.  scrollt die Benutzerliste zu diesem Eintrag,
+3.  aktualisiert den **Further Info**-Bereich und
+4.  bereitet das Rufzeichen wie bei einer Auswahl in der Benutzerliste als Nachrichtenziel vor.
 
 Für die ausgewählte Station zeichnet KST4Contest eine Verbindungslinie von der eigenen Station zum Ziel. Der eingezeichnete Antennensektor verwendet:
 
-- den aktuellen eigenen QTF,
-- den konfigurierten Antennen-Öffnungswinkel und
-- das konfigurierte Standard-Maximum-QRB.
+*   den aktuellen eigenen QTF,
+*   den konfigurierten Antennen-Öffnungswinkel und
+*   das konfigurierte Standard-Maximum-QRB.
 
 Das Maidenhead-Raster passt seine Genauigkeit an die Zoomstufe und den sichtbaren Kartenausschnitt an. Es dient der räumlichen Orientierung; die Position eines Stationsmarkers wird aus dem sechsstelligen Locator abgeleitet und ist deshalb keine exakte GPS-Position.
 
@@ -862,15 +946,15 @@ Die Online-Abfrage ist auf höchstens 100 gleichmäßig über die Strecke vertei
 
 Aus den Höhenpunkten berechnet KST4Contest unter anderem:
 
-- das Geländeprofil,
-- die geometrische Sichtlinie,
-- die Erdkrümmung mit einem festen effektiven Erdradiusfaktor von `k = 4/3`,
-- den geometrischen Radiohorizont beider Stationen,
-- relevante Geländehorizonte,
-- die erste Fresnel-Zone,
-- die geringste Fresnel-Freiheit,
-- den stärksten erkannten Eingriff in die Fresnel-Zone und
-- eine grobe Einzelhindernis- beziehungsweise Knife-Edge-Abschätzung.
+*   das Geländeprofil,
+*   die geometrische Sichtlinie,
+*   die Erdkrümmung mit einem festen effektiven Erdradiusfaktor von `k = 4/3`,
+*   den geometrischen Radiohorizont beider Stationen,
+*   relevante Geländehorizonte,
+*   die erste Fresnel-Zone,
+*   die geringste Fresnel-Freiheit,
+*   den stärksten erkannten Eingriff in die Fresnel-Zone und
+*   eine grobe Einzelhindernis- beziehungsweise Knife-Edge-Abschätzung.
 
 Die eingestellte eigene Antennenhöhe wird zur lokalen Geländehöhe addiert. Für die Gegenstation wird derzeit eine feste angenommene Antennenhöhe von 10 Metern über Grund verwendet.
 
@@ -888,13 +972,13 @@ Die tatsächlich verwendete Frequenz steht im Feld **Frequency** der Streckenana
 
 Zusätzlich zur geometrischen Bewertung erstellt KST4Contest eine vereinfachte Link-Budget-Abschätzung. Verwendet werden:
 
-- die konfigurierte eigene Sendeleistung,
-- der eigene Antennengewinn,
-- die angenommene Sendeleistung der Gegenstation,
-- der angenommene Antennengewinn der Gegenstation,
-- eine frequenzabhängig geschätzte Speiseleitungsdämpfung,
-- die Freiraumdämpfung und
-- gegebenenfalls eine grobe zusätzliche Hindernisdämpfung.
+*   die konfigurierte eigene Sendeleistung,
+*   der eigene Antennengewinn,
+*   die angenommene Sendeleistung der Gegenstation,
+*   der angenommene Antennengewinn der Gegenstation,
+*   eine frequenzabhängig geschätzte Speiseleitungsdämpfung,
+*   die Freiraumdämpfung und
+*   gegebenenfalls eine grobe zusätzliche Hindernisdämpfung.
 
 Antennengewinne werden in `dBi` eingegeben. Ein in `dBd` bekannter Wert muss deshalb vor der Eingabe um `2,15 dB` erhöht werden.
 
@@ -920,13 +1004,13 @@ Die Auswertung ist ein geometrisches und rechnerisches Modell. Sie misst weder d
 
 Insbesondere kennt KST4Contest nicht:
 
-- die wirkliche Antennenhöhe und den tatsächlichen Antennengewinn der Gegenstation,
-- deren Sendeleistung und Speiseleitungsverluste,
-- Gebäude, Bewuchs und andere Hindernisse, die im Höhenmodell nicht enthalten sind,
-- lokale Störungen und Empfängereigenschaften,
-- den aktuellen atmosphärischen K-Faktor,
-- Inversionsschichten oder Ducting und
-- die tatsächliche Antennenrichtung der Gegenstation.
+*   die wirkliche Antennenhöhe und den tatsächlichen Antennengewinn der Gegenstation,
+*   deren Sendeleistung und Speiseleitungsverluste,
+*   Gebäude, Bewuchs und andere Hindernisse, die im Höhenmodell nicht enthalten sind,
+*   lokale Störungen und Empfängereigenschaften,
+*   den aktuellen atmosphärischen K-Faktor,
+*   Inversionsschichten oder Ducting und
+*   die tatsächliche Antennenrichtung der Gegenstation.
 
 Die unter **Mechanisms** genannten Ausbreitungswege sind eine allgemeine Einordnung anhand der Geländegeometrie. Eine Nennung von Aircraft Scatter bedeutet nicht, dass aktuelle Flugzeuge aus AirScout in die Geländeanalyse eingerechnet wurden.
 
@@ -936,7 +1020,7 @@ Bedienung: [Stationskarte in der Benutzeroberfläche](de-Benutzeroberflaeche#sta
 
 Konfiguration: [Streckenanalyse und Link-Budget](de-Konfiguration#streckenanalyse-und-link-budget)
 
----
+***
 
 ## Begrenzte Nachrichtenspeicher (ab v1.41)
 
@@ -961,10 +1045,10 @@ Dadurch muss KST4Contest nicht für jede anschließend eintreffende Nachricht er
 
 Die folgenden Ansichten sind gefilterte Darstellungen derselben globalen Chatnachrichtenliste:
 
-- **Public messages**,
-- die PM-Tabelle,
-- die Nachrichten im Bereich **Further Info** und
-- **QSO of the other**.
+*   **Public messages**,
+*   die PM-Tabelle,
+*   die Nachrichten im Bereich **Further Info** und
+*   **QSO of the other**.
 
 Diese Tabellen speichern nicht jeweils zusätzlich bis zu 30.000 Nachrichten. Wird eine alte Chatnachricht aus dem gemeinsamen Speicher entfernt, verschwindet sie gleichzeitig aus allen darauf basierenden Ansichten.
 
@@ -978,7 +1062,7 @@ Beide Nachrichtenspeicher liegen ausschließlich im Arbeitsspeicher. Sie werden 
 
 Nach einem Neustart beginnen die Tabellen wieder mit leeren Listen und werden ausschließlich aus den neu empfangenen Meldungen aufgebaut. Die Ansichten sind damit ein Arbeitsmittel für die laufende Sitzung und kein dauerhaftes Chatarchiv.
 
----
+***
 
 ## Bildschirmgerechte Größe des Hauptfensters (ab v1.41)
 
@@ -990,19 +1074,19 @@ KST4Contest prüft die gespeicherte Größe deshalb beim Programmstart gegen den
 
 Sofern die gespeicherten Werte gültig sind, verwendet KST4Contest zunächst die zuletzt gespeicherte Höhe und Breite. Fehlen brauchbare Werte, gilt eine Standardgröße von:
 
-- 1.234 Pixel Breite und
-- 768 Pixel Höhe.
+*   1.234 Pixel Breite und
+*   768 Pixel Höhe.
 
-Als verfügbare Fläche verwendet KST4Contest nicht die vollständige Bildschirmauflösung, sondern den von JavaFX gemeldeten sichtbaren Bereich des primären Bildschirms. Taskleiste, Dock und vergleichbare Bereiche des Betriebssystems sind darin bereits ausgenommen.
+Als verfügbare Fläche verwendet KST4Contest nicht die vollständige Bildschirmauflösung, sondern den vom Betriebssystem gemeldeten nutzbaren Bereich des primären Bildschirms. Taskleiste, Dock und vergleichbare Bereiche des Betriebssystems sind darin bereits ausgenommen.
 
 Von dieser Fläche wird zusätzlich ein Sicherheitsabstand von 40 Pixeln abgezogen. Überschreitet die gespeicherte Breite oder Höhe den verbleibenden Platz, wird nur der betreffende Wert verkleinert.
 
-Nachdem die Oberfläche mit dieser Scene-Größe aufgebaut wurde, prüft KST4Contest zusätzlich das tatsächliche native Fenster einschließlich seiner vom Betriebssystem erzeugten Rahmen und Titelleiste. Das Fenster wird bei Bedarf noch einmal verkleinert oder in den sichtbaren Bereich verschoben.
+Das Fenster wird dann in dieser Größe geöffnet. Ein Fenstermanager kann sie überschreiben — ein Tiling-Fenstermanager tut das immer —, und KST4Contest speichert die Größe, die das Fenster tatsächlich erhält.
 
 Damit werden zwei unterschiedliche Fälle abgefangen:
 
-1. Die gespeicherte Inhaltsfläche ist größer als der aktuelle Bildschirm.
-2. Die Inhaltsfläche passt, das vollständige native Fenster ragt durch Rahmen oder Position trotzdem über den sichtbaren Bereich hinaus.
+1.  Die gespeicherte Inhaltsfläche ist größer als der aktuelle Bildschirm.
+2.  Die Inhaltsfläche passt, das vollständige native Fenster ragt durch Rahmen oder Position trotzdem über den sichtbaren Bereich hinaus.
 
 ### Was passiert mit dem Layout?
 
@@ -1017,3 +1101,60 @@ Die Prüfung verwendet immer den **primären Bildschirm**. Sie stellt nicht die 
 Die automatische Größenbegrenzung gilt derzeit außerdem nur für das Hauptfenster. Das Einstellungsfenster, das separate Cluster- und QSO-Monitorfenster sowie weitere Zusatzfenster verwenden weiterhin ihre jeweils gespeicherten Größen, ohne dieselbe zusätzliche Prüfung gegen den primären Bildschirm.
 
 Im Klartext: Die Schutzfunktion verhindert vor allem, dass das zentrale Hauptfenster nach einem Wechsel auf einen kleineren Bildschirm unbenutzbar startet. Sie ist keine vollständige Verwaltung aller Fensterpositionen in einem wechselnden Mehrmonitor-Setup.
+
+***
+
+## Sprache der Oberfläche (ab v1.50)
+
+Die Oberfläche spricht Deutsch oder Englisch. Die Wahl sitzt im Einstellungsfenster im Reiter
+**GUI**, im letzten Abschnitt **Language**, und gilt **pro Operatorprofil** — an einer
+Mehrmann-Station können zwei Operateure zwei Sprachen haben.
+
+Drei Werte stehen zur Wahl:
+
+| Wert | Bedeutung |
+|---|---|
+| **Systemsprache** | die Sprache des Betriebssystems; ist das keine, für die Texte vorliegen, dann Englisch |
+| **DE** | Deutsch |
+| **EN** | Englisch |
+
+**Ein Wechsel wirkt sofort in allen offenen Fenstern** — Hauptfenster, Einstellungen, Karte und
+Monitor zugleich, ohne Neustart und ohne ein Fenster zu schließen. Dauerhaft wird die Wahl wie
+jede andere Einstellung mit **Einstellungen speichern**.
+
+### Was nicht übersetzt wird, und warum
+
+Drei Sorten Text bleiben unverändert, in jeder Sprache:
+
+*   **Alles, was an den ON4KST-Server geht.** Protokollbefehle und Chat-Befehle wie `/CQ` oder
+    `/AWAY` würden übersetzt die Verbindung brechen oder vom Server nicht verstanden.
+*   **Alles, was an andere Funker geht.** Deine Bakentexte, Antworttexte, Textbausteine und
+    Kurztasten bleiben so, wie du sie eingetragen hast. Sie stehen in der gespeicherten
+    Konfiguration deines Profils; sie zu übersetzen würde bestehende Profile verändern.
+*   **Funkerkürzel in der Oberfläche.** QRA, QRG, QTF, QRB, Tropo, LOC, wkd, NOT QRV, LOS,
+    Fresnel, Sked — die sind international und lesen sich in beiden Sprachen gleich.
+
+Drei Tests wachen darüber, und zwar an der Ausgabe statt an der Textdatei: die Protokollrahmen
+werden unter drei Locales gebaut und verglichen, sämtliche Vorgabewerte der Konfiguration
+werden über Reflexion verglichen, und kein Wert in einer Übersetzungsdatei darf ein
+Protokollbefehl sein.
+
+### Eine Sprache beitragen
+
+Die Texte liegen als gewöhnliche Textdateien unter `app-desktop/src/main/i18n/`, eine je
+Sprache. Wer eine weitere beitragen will, kopiert `strings_en.properties` nach
+`strings_<code>.properties` und übersetzt die Werte rechts vom Gleichheitszeichen. Kein Kotlin,
+kein Gradle.
+
+**Eine unvollständige Übersetzung ist willkommen** — ein nicht übersetzter Schlüssel erscheint
+englisch statt zu fehlen. Eine *fehlerhafte* bricht dagegen den Bau ab: ein Schlüssel, den die
+englische Grundlage nicht kennt, oder ein Platzhalter wie `{0}`, der in der Übersetzung fehlt
+und damit stillschweigend Daten verschluckt.
+
+`./gradlew :app-desktop:classes` baut und meldet jeden Fehler mit dem Dateinamen. Was noch
+fehlt, schreibt der Bau als Arbeitsblatt nach
+`app-desktop/build/generated/i18n/todo/strings_<code>.todo.properties` — die fehlenden
+Schlüssel mit dem englischen Text als Wert, zum Ausfüllen.
+
+Deutsch wird durch einen Test auf Vollständigkeit gehalten, weil es ausgeliefert wird. Eine
+beigetragene Sprache nicht.

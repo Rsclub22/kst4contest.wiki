@@ -4,7 +4,7 @@
 
 KST4Contest imports worked stations from the logging application and derives the global Worked status, per-band Worked marks and – where a locator is available – worked grid squares. Three input paths are available: the file-based Simplelogfile interpreter, the general QSO UDP listener and the dedicated Win-Test network listener.
 
----
+***
 
 ![Log Sync Settings Window](client_settings_window_logsync.png)
 
@@ -20,7 +20,7 @@ Select the text-file path in the **Log sync** tab. If the file is missing, KST4C
 
 Worked status derived from the Simplelogfile is not stored in the internal SQLite database. The selected file is the durable source and is read again after every restart. The interpreter only adds positive Worked marks; it does not remove an existing mark during the current application session and does not reset automatically for a new contest. A manual database reset does not change or empty the Simplelogfile either. Callsigns contained in it are marked as worked again when the file is next evaluated within one minute. Before each contest, verify that the logging application is writing the current contest log to this exact file.
 
----
+***
 
 ## Method 2: Network Listener for QSO UDP Packets – Recommended
 
@@ -32,7 +32,7 @@ KST4Contest must be running when the packet is transmitted. Some logging applica
 
 **Default port:** `12060`
 
----
+***
 
 ## Supported Logging Software
 
@@ -43,9 +43,10 @@ KST4Contest must be running when the packet is transmitted. Some logging applica
 UCXLog sends QSO UDP packets and transceiver frequency packets.
 
 **Settings in UCXLog:**
-- Enable UDP broadcast
-- Enter the IP address of the KST4Contest computer (for local operation: `127.0.0.1`)
-- Port: 12060 (default)
+
+*   Enable UDP broadcast
+*   Enter the IP address of the KST4Contest computer (for local operation: `127.0.0.1`)
+*   Port: 12060 (default)
 
 Note the green-highlighted fields in the UCXLog settings: IP and port must be filled in.
 
@@ -58,8 +59,9 @@ Note for multi-setup (2 computers, 2 radios, one KST4Contest instance): Both log
 **Special feature**: QARTest can send the **complete log** to KST4Contest (button "Invia log completo" in the QARTest settings). This means QSOs logged before KST4Contest was started are also captured.
 
 **Settings in QARTest:**
-- Configure UDP broadcast and IP/port as with UCXLog
-- Use "Invia log completo" for a full log upload
+
+*   Configure UDP broadcast and IP/port as with UCXLog
+*   Use "Invia log completo" for a full log upload
 
 *(„Buona funzionalità caro IK3QAR!" – DO5AMF)*
 
@@ -68,10 +70,11 @@ Note for multi-setup (2 computers, 2 radios, one KST4Contest instance): Both log
 **Settings in N1MM+:**
 
 In N1MM+ under `Config → Configure Ports, Mode Control, Winkey, etc. → Broadcast Data`:
-- Enable `Radio Info` (for TRX sync / QRG)
-- Enable `Contact Info` (for QSO sync)
-- IP: `127.0.0.1` (or IP of the KST4Contest computer)
-- Port: 12060
+
+*   Enable `Radio Info` (for TRX sync / QRG)
+*   Enable `Contact Info` (for QSO sync)
+*   IP: `127.0.0.1` (or IP of the KST4Contest computer)
+*   Port: 12060
 
 For the built-in DX cluster server: configure N1MM+ as a DX cluster client (server: `127.0.0.1`, port as set in KST4Contest).
 
@@ -80,9 +83,10 @@ For the built-in DX cluster server: configure N1MM+ as a DX cluster client (serv
 ![DXLog.net Configuration](dxlog_net_logsync.png)
 
 **Settings in DXLog.net:**
-- Enable UDP broadcast
-- Enter the IP of the KST4Contest computer (green-highlighted fields)
-- Port: 12060
+
+*   Enable UDP broadcast
+*   Enter the IP of the KST4Contest computer (green-highlighted fields)
+*   Port: 12060
 
 When broadcasting the complete logbook, DXLog.net uses `contactreplace` instead of `contactinfo`. KST4Contest processes both packet types. Older QSOs can therefore be imported by starting a complete-log broadcast while KST4Contest is running.
 
@@ -94,9 +98,9 @@ Win-Test is connected through a dedicated UDP listener for the native Win-Test n
 
 For a new QSO, KST4Contest imports:
 
-- the logged callsign,
-- the native Win-Test band ID, and
-- a valid locator where one is included in the packet.
+*   the logged callsign,
+*   the native Win-Test band ID, and
+*   a valid locator where one is included in the packet.
 
 Band IDs for 50 and 70 MHz are processed in the same way as the VHF, UHF and SHF bands. The callsign is marked as worked globally and on the detected band. If a locator is also available, its four-character grid square is stored for that band.
 
@@ -108,9 +112,9 @@ Win-Test broadcasts every new QSO. QSOs logged before KST4Contest was started ar
 
 The recovery needs no dedicated setting and no operating step:
 
-- Win-Test announces with `IHAVE` which QSO numbers of which log it holds.
-- KST4Contest requests the missing ranges with `NEEDQSO`, at most 50 QSOs per request.
-- Win-Test answers with ordinary `ADDQSO` packets. They are processed exactly like a QSO logged live.
+*   Win-Test announces with `IHAVE` which QSO numbers of which log it holds.
+*   KST4Contest requests the missing ranges with `NEEDQSO`, at most 50 QSOs per request.
+*   Win-Test answers with ordinary `ADDQSO` packets. They are processed exactly like a QSO logged live.
 
 Stations already worked therefore appear as worked even when KST4Contest is started during the contest. The recovery stays active afterwards and also picks up individual packets lost during operation. Known QSOs are recognised and not stored again.
 
@@ -126,9 +130,9 @@ Pressing **Create sked** first creates an internal KST4Contest sked. If the Win-
 
 The QRG is selected in the following order:
 
-1. KST4Contest looks for the most recent QRG of the remote station on the explicitly selected band. The QRG must be no more than 30 minutes old. Active variants of the same base callsign are evaluated together.
-2. If no such QRG is available, KST4Contest checks the local QRG of the chat category in which the sked was created. It is only used if it can be parsed and actually belongs to the selected band.
-3. If neither source provides a matching QRG, no `ADDSKED` packet is sent.
+1.  KST4Contest looks for the most recent QRG of the remote station on the explicitly selected band. The QRG must be no more than 30 minutes old. Active variants of the same base callsign are evaluated together.
+2.  If no such QRG is available, KST4Contest checks the local QRG of the chat category in which the sked was created. It is only used if it can be parsed and actually belongs to the selected band.
+3.  If neither source provides a matching QRG, no `ADDSKED` packet is sent.
 
 A fixed replacement frequency such as `144.300` is deliberately not used. During a contest, a technically successful handover containing the wrong band or QRG is worse than a visibly omitted handover.
 
@@ -161,16 +165,16 @@ The handover consists of the Win-Test packets `LOCKSKED`, `ADDSKED` and `UNLOCKS
 
 In the **Log sync** tab:
 
-- `Receive Win-Test network based UDP log messages`
-- `UDP-Port for Win-Test listener`, default `9871`
-- `KST station name in Win-Test network (src of SKED packets)`
-- `Win-Test network broadcast address`
+*   `Receive Win-Test network based UDP log messages`
+*   `UDP-Port for Win-Test listener`, default `9871`
+*   `KST station name in Win-Test network (src of SKED packets)`
+*   `Win-Test network broadcast address`
 
 In the **TRX sync** tab:
 
-- `Win-Test STATUS QRG Sync`
-- `Use pass frequency from Win-Test STATUS`
-- `Win-Test station name filter`
+*   `Win-Test STATUS QRG Sync`
+*   `Use pass frequency from Win-Test STATUS`
+*   `Win-Test station name filter`
 
 The Win-Test network must be enabled in Win-Test. The station name should identify the sending KST4Contest instance unambiguously within the Win-Test network.
 
@@ -179,8 +183,6 @@ KST4Contest determines the broadcast address itself: the source address of the r
 This matters because Win-Test only reacts to broadcasts, and an address in a network that does not exist raises no error: the packet is routed away silently. An outdated entry, for instance from a different network, therefore used to disable both the sked handover and the log recovery.
 
 Detailed settings: [Win-Test Network Listener](en-Configuration#win-test-network-listener-from-v131)
-
-
 
 ## TRX Frequency Synchronisation
 
@@ -191,28 +193,31 @@ In addition to QSO synchronisation, UCXLog and other programs also transmit the 
 **Result**: An enabled interface updates `MYQRG` when it actually supplies valid frequency packets. Enabling an interface does not create a QRG on its own. If no suitable packets arrive, check the interface or disable both automatic sources and maintain the QRG manually.
 
 **Sources for your own QRG (MYQRG):**
-- UCXLog, N1MM+, DXLog.net, QARTest via UDP port 12060
-- Win-Test STATUS packet (optional, configurable in the "TRX Synchronisation" tab under "Win-Test STATUS QRG Sync")
-- Manual entry in the QRG field
+
+*   UCXLog, N1MM+, DXLog.net, QARTest via UDP port 12060
+*   Win-Test STATUS packet (optional, configurable in the "TRX Synchronisation" tab under "Win-Test STATUS QRG Sync")
+*   Manual entry in the QRG field
 
 > **Note for multi-setup**: With two logging programs on two computers, only **one** should send frequency packets. KST4Contest cannot distinguish between sources and processes all incoming packets.
 
----
+***
 
 ## Multi-Setup: 2 Radios, 2 Computers
 
 For DM5M-style setups (2 radios, 2 computers, one KST4Contest instance or two separate):
 
 **Option A – One shared KST4Contest instance:**
-- Both logging programs send QSO packets to the IP of the KST4Contest computer
-- Only one logging program sends frequency packets (recommended: the VHF logging program)
+
+*   Both logging programs send QSO packets to the IP of the KST4Contest computer
+*   Only one logging program sends frequency packets (recommended: the VHF logging program)
 
 **Option B – Two separate KST4Contest instances (recommended):**
-- Each logging program communicates with its own KST4Contest instance via `127.0.0.1`
-- Two separate chat logins
-- Better separation and fewer conflicts
 
----
+*   Each logging program communicates with its own KST4Contest instance via `127.0.0.1`
+*   Two separate chat logins
+*   Better separation and fewer conflicts
+
+***
 
 ## Internal Database
 
